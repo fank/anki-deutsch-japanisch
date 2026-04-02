@@ -1,0 +1,39 @@
+name: Build and Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build decks
+        run: make all
+
+      - name: Upload Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            output/deutsch_a1_japanisch.apkg
+            output/deutsch_a2_japanisch.apkg
+          body: |
+            ## ドイツ語 Anki Decks for Japanese Speakers
+
+            ### Downloads
+            - **A1** (初級): `deutsch_a1_japanisch.apkg`
+            - **A2** (初中級): `deutsch_a2_japanisch.apkg`
+
+            Import into Anki: File → Import → select the `.apkg` file.
