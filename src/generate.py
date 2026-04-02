@@ -2,15 +2,19 @@
 """
 Shared Anki deck generator.
 
+Reads card data from CSV files and deck config from JSON,
+generates TTS audio, and builds .apkg decks.
+
 Usage:
     python src/generate.py a1    # Build A1 deck
     python src/generate.py a2    # Build A2 deck
     python src/generate.py all   # Build both
 """
 
+import csv
 import genanki
 import hashlib
-import importlib
+import json
 import os
 import sys
 import time
@@ -26,24 +30,31 @@ TEMPLATE_DIR = os.path.join(SRC_DIR, "templates")
 OUTPUT_DIR = os.path.join(ROOT_DIR, "output")
 
 
-def read_template(name: str) -> str:
-    """Read an HTML template file from src/templates/."""
-    path = os.path.join(TEMPLATE_DIR, name)
-    with open(path, "r", encoding="utf-8") as f:
+def read_template(name):
+    with open(os.path.join(TEMPLATE_DIR, name), "r", encoding="utf-8") as f:
         return f.read()
 
 
-def read_css() -> str:
-    """Read the shared stylesheet."""
+def read_css():
     return read_template("style.css")
+
+
+def read_csv_file(path):
+    with open(path, "r", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def read_config(level):
+    path = os.path.join(SRC_DIR, level, "config.json")
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
 
 
 # ============================================================
 # Audio generation
 # ============================================================
-def make_audio(text: str, audio_dir: str, prefix: str, audio_files: list) -> str:
-    """Generate a TTS audio file and return an Anki [sound:...] tag."""
-    clean = text.replace("...", "").replace("…", "").replace("/", " ").strip()
+def make_audio(text, audio_dir, prefix, audio_files):
+    clean = text.replace("...", "").replace("\u2026", "").replace("/", " ").strip()
     if not clean or clean == "-":
         return ""
 
@@ -55,9 +66,9 @@ def make_audio(text: str, audio_dir: str, prefix: str, audio_files: list) -> str
         try:
             tts = gTTS(clean, lang="de")
             tts.save(filepath)
-            time.sleep(0.15)  # Rate limiting
+            time.sleep(0.15)
         except Exception as e:
-            print(f"  ⚠ Audio failed for '{clean}': {e}")
+            print(f"  \u26a0 Audio failed for '{clean}': {e}")
             return ""
 
     if filepath not in audio_files:
@@ -68,28 +79,24 @@ def make_audio(text: str, audio_dir: str, prefix: str, audio_files: list) -> str
 # ============================================================
 # Deck builder
 # ============================================================
-def build_deck(level: str) -> None:
-    """Build an Anki deck for the given level (a1 or a2)."""
-    # Import the data module for this level
+def build_deck(level):
+    cfg = read_config(level)
     level_dir = os.path.join(SRC_DIR, level)
-    sys.path.insert(0, level_dir)
-    data = importlib.import_module("data")
-    sys.path.pop(0)
-
-    cfg = data.DECK_CONFIG
     audio_dir = os.path.join(level_dir, "media")
     os.makedirs(audio_dir, exist_ok=True)
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    audio_files: list[str] = []
+    audio_files = []
     audio_prefix = f"de_{level}"
 
-    # Load templates
+    vocab_rows = read_csv_file(os.path.join(level_dir, "vocab.csv"))
+    phrase_rows = read_csv_file(os.path.join(level_dir, "phrases.csv"))
+
     css = read_css()
 
     vocab_model = genanki.Model(
         cfg["model_vocab_id"],
-        f'German {level.upper()} Vocabulary (JP) + Audio',
+        f"German {level.upper()} Vocabulary (JP) + Audio",
         fields=[
             {"name": "German"}, {"name": "Article"}, {"name": "Plural"},
             {"name": "Japanese"}, {"name": "Reading"}, {"name": "PartOfSpeech"},
@@ -98,34 +105,22 @@ def build_deck(level: str) -> None:
             {"name": "ExampleAudio"},
         ],
         templates=[
-            {
-                "name": "DE → JP",
-                "qfmt": read_template("vocab_front.html"),
-                "afmt": read_template("vocab_back.html"),
-            },
-            {
-                "name": "JP → DE",
-                "qfmt": read_template("vocab_reverse_front.html"),
-                "afmt": read_template("vocab_reverse_back.html"),
-            },
+            {"name": "DE \u2192 JP", "qfmt": read_template("vocab_front.html"), "afmt": read_template("vocab_back.html")},
+            {"name": "JP \u2192 DE", "qfmt": read_template("vocab_reverse_front.html"), "afmt": read_template("vocab_reverse_back.html")},
         ],
         css=css,
     )
 
     phrase_model = genanki.Model(
         cfg["model_phrase_id"],
-        f'German {level.upper()} Phrases (JP) + Audio',
+        f"German {level.upper()} Phrases (JP) + Audio",
         fields=[
             {"name": "German"}, {"name": "Japanese"}, {"name": "Reading"},
             {"name": "GrammarNote"}, {"name": "Topic"}, {"name": "Level"},
             {"name": "Audio"},
         ],
         templates=[
-            {
-                "name": "DE → JP",
-                "qfmt": read_template("phrase_front.html"),
-                "afmt": read_template("phrase_back.html"),
-            },
+            {"name": "DE \u2192 JP", "qfmt": read_template("phrase_front.html"), "afmt": read_template("phrase_back.html")},
         ],
         css=css,
     )
@@ -134,65 +129,61 @@ def build_deck(level: str) -> None:
     deck.description = cfg["description"]
 
     note_count = 0
-
-    # Process vocabulary
-    print(f"\n🎙️  Building {level.upper()} deck...")
     current_topic = ""
 
-    for v in data.VOCAB:
-        german, article, plural, japanese, reading, pos, ex_de, ex_jp, grammar, topic = v
+    print(f"\n\U0001f3a7 Building {level.upper()} deck...")
+
+    for row in vocab_rows:
+        topic = row["topic"]
         if topic != current_topic:
             current_topic = topic
-            print(f"  📖 {topic}")
+            print(f"  \U0001f4d6 {topic}")
 
+        german = row["german"]
+        article = row["article"]
         tts_text = f"{article} {german}".strip() if article else german
         audio = make_audio(tts_text, audio_dir, audio_prefix, audio_files)
-        ex_audio = make_audio(ex_de, audio_dir, audio_prefix, audio_files) if ex_de else ""
+        ex_audio = make_audio(row["example_de"], audio_dir, audio_prefix, audio_files) if row["example_de"] else ""
 
         tag = topic.replace(" ", "_").replace("&", "und")
         note = genanki.Note(
             model=vocab_model,
-            fields=[german, article, plural, japanese, reading, pos,
-                    ex_de, ex_jp, grammar, topic, level, audio, ex_audio],
+            fields=[german, article, row["plural"], row["japanese"], row["reading"],
+                    row["pos"], row["example_de"], row["example_jp"],
+                    row["grammar_note"], topic, level, audio, ex_audio],
             tags=[tag],
         )
         deck.add_note(note)
         note_count += 1
 
-    # Process phrases
-    for p in data.PHRASES:
-        german, japanese, reading, grammar, topic = p
+    for row in phrase_rows:
+        topic = row["topic"]
         if topic != current_topic:
             current_topic = topic
-            print(f"  📖 {topic}")
+            print(f"  \U0001f4d6 {topic}")
 
-        audio = make_audio(german, audio_dir, audio_prefix, audio_files)
+        audio = make_audio(row["german"], audio_dir, audio_prefix, audio_files)
 
         tag = topic.replace(" ", "_").replace("&", "und")
         note = genanki.Note(
             model=phrase_model,
-            fields=[german, japanese, reading, grammar, topic, level, audio],
+            fields=[row["german"], row["japanese"], row["reading"],
+                    row["grammar_note"], topic, level, audio],
             tags=[tag],
         )
         deck.add_note(note)
         note_count += 1
 
-    # Package
     output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
     package = genanki.Package(deck)
     package.media_files = audio_files
     package.write_to_file(output_path)
 
     file_size = os.path.getsize(output_path)
-    print(f"\n  ✅ {level.upper()} deck created: {output_path}")
-    print(f"  📝 Notes: {note_count}")
-    print(f"  🎙️  Audio files: {len(audio_files)}")
-    print(f"  📦 Size: {file_size / 1024 / 1024:.1f} MB")
+    print(f"\n  \u2705 {level.upper()} deck: {output_path}")
+    print(f"  \U0001f4dd Notes: {note_count}  |  \U0001f3a7 Audio: {len(audio_files)}  |  \U0001f4e6 {file_size / 1024 / 1024:.1f} MB")
 
 
-# ============================================================
-# CLI
-# ============================================================
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "all"):
         print("Usage: python src/generate.py <a1|a2|all>")
@@ -200,11 +191,9 @@ def main():
 
     target = sys.argv[1]
     levels = ["a1", "a2"] if target == "all" else [target]
-
     for level in levels:
         build_deck(level)
-
-    print("\n🎉 Done!")
+    print("\n\U0001f389 Done!")
 
 
 if __name__ == "__main__":

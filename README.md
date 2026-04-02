@@ -80,18 +80,15 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
 ├── src/
 │   ├── generate.py          # Shared build logic
 │   ├── templates/            # Card HTML templates & CSS
-│   │   ├── style.css
-│   │   ├── vocab_front.html
-│   │   ├── vocab_back.html
-│   │   ├── vocab_reverse_front.html
-│   │   ├── vocab_reverse_back.html
-│   │   ├── phrase_front.html
-│   │   └── phrase_back.html
 │   ├── a1/
-│   │   ├── data.py           # A1 card data
+│   │   ├── vocab.csv         # A1 vocabulary (editable in any spreadsheet)
+│   │   ├── phrases.csv       # A1 phrases
+│   │   ├── config.json       # Deck metadata (IDs, name, description)
 │   │   └── media/            # A1 audio files
 │   └── a2/
-│       ├── data.py           # A2 card data
+│       ├── vocab.csv         # A2 vocabulary
+│       ├── phrases.csv       # A2 phrases
+│       ├── config.json
 │       └── media/            # A2 audio files
 ├── Makefile
 ├── requirements.txt
@@ -99,21 +96,19 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
     └── release.yml           # CI: tag → build → GitHub Release
 ```
 
+Card data lives in CSV files — editable in Excel, Google Sheets, or any text editor. Just add a row to add a card.
+
 ## 🔨 Building from Source
 
 ```bash
-# Install dependencies
 pip install -r requirements.txt
 
-# Build both decks
-make all
-
-# Or build individually
-make a1
-make a2
+make all    # Build both decks
+make a1     # Build A1 only
+make a2     # Build A2 only
 ```
 
-Output goes to `output/`. Audio files are cached in `src/a1/media/` and `src/a2/media/` — subsequent builds skip existing audio.
+Output goes to `output/`. Audio files are cached in `src/*/media/` — subsequent builds skip existing audio.
 
 ## 📱 Importing
 
