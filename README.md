@@ -1,0 +1,126 @@
+# 🇩🇪🇯🇵 Anki Deutsch für Japanischsprachige
+
+**ドイツ語学習用Ankiデッキ（日本語話者向け）— German Anki Decks for Japanese Speakers**
+
+Comprehensive Anki flashcard decks for learning German at A1 and A2 levels, specifically designed for native Japanese speakers. All cards include German audio pronunciation.
+
+## 📥 Download
+
+Grab the pre-built `.apkg` files from the [Releases](../../releases) page and import them into Anki.
+
+## 📦 Decks
+
+### A1 — 初級 (Anfänger) · 349 notes · 550+ cards
+
+| # | Topic | 内容 |
+|---|-------|------|
+| 1 | あいさつ | Greetings & basic phrases |
+| 2 | 自己紹介 | Self-introduction |
+| 3 | 数字 | Numbers 0–1000 |
+| 4 | 基本動詞 | Core verbs & modal verbs |
+| 5 | 人称代名詞 | Personal pronouns |
+| 6 | 家族 | Family |
+| 7 | 食べ物・飲み物 | Food & drink |
+| 8 | 形容詞 | Basic adjectives |
+| 9 | 時間・曜日・月 | Time, days, months |
+| 10 | 場所・方向 | Places & directions |
+| 11 | 色 | Colors |
+| 12 | 日常生活 | Daily routines & separable verbs |
+| 13 | 買い物 | Shopping phrases |
+| 14 | 天気 | Weather |
+| 15 | 体・健康 | Body & health |
+| 16 | 疑問詞 | W-questions |
+| 17 | 前置詞 | Prepositions with case info |
+| 18 | 重要フレーズ | Essential phrases |
+| 19 | 否定表現 | Negation (nicht/kein) |
+| 20 | 所有冠詞 | Possessive articles |
+| 21 | 重要名詞 | Core nouns + grammar summary |
+
+### A2 — 初中級 (Grundstufe) · 406 notes · 600+ cards
+
+| # | Topic | 内容 |
+|---|-------|------|
+| 1 | 現在完了形 | Perfekt (haben/sein + past participle) |
+| 2 | 過去形 | Präteritum (sein/haben/modals) |
+| 3 | 接続詞・副文 | Subordinate clauses (weil, dass, wenn, ob…) |
+| 4 | 再帰動詞 | Reflexive verbs |
+| 5 | 比較級・最上級 | Comparatives & superlatives |
+| 6 | 3格（与格） | Dative case & dative verbs |
+| 7 | 旅行・交通 | Travel & transport |
+| 8 | 仕事・職業 | Work & professions |
+| 9 | 住居 | Housing & furniture |
+| 10 | 服・買い物 | Clothing & shopping |
+| 11 | 健康・医者 | Health & doctor visits |
+| 12 | 趣味・余暇 | Hobbies & leisure |
+| 13 | 感情・性格 | Feelings & personality |
+| 14 | 教育 | Education |
+| 15 | メディア・通信 | Media & communication |
+| 16 | 自然・環境 | Nature & environment |
+| 17 | 重要動詞 | Essential A2 verbs |
+| 18 | zu不定詞・受動態 | Infinitive clauses & passive voice |
+| 19 | お祝い・行事 | Celebrations & holidays |
+| 20 | フォーマルな表現 | Formal writing & letters |
+| 21 | 形容詞・副詞 | A2 adjectives & adverbs |
+| 22 | 文法ポイント | Grammar summary cards |
+
+## 🎴 Card Features
+
+- **Bidirectional vocabulary**: DE→JP (listening) and JP→DE (production)
+- **German audio** on every card via TTS
+- **Katakana readings** for pronunciation guidance
+- **Color-coded articles**: 🔵 der · 🔴 die · 🟢 das
+- **Grammar notes** in Japanese (conjugations, case requirements, etc.)
+- **Plural forms** for all nouns
+- **Example sentences** with Japanese translations
+- **Topic tags**: blue for A1, orange for A2
+
+## 🏗️ Project Structure
+
+```
+├── src/
+│   ├── generate.py          # Shared build logic
+│   ├── templates/            # Card HTML templates & CSS
+│   │   ├── style.css
+│   │   ├── vocab_front.html
+│   │   ├── vocab_back.html
+│   │   ├── vocab_reverse_front.html
+│   │   ├── vocab_reverse_back.html
+│   │   ├── phrase_front.html
+│   │   └── phrase_back.html
+│   ├── a1/
+│   │   ├── data.py           # A1 card data
+│   │   └── media/            # A1 audio files
+│   └── a2/
+│       ├── data.py           # A2 card data
+│       └── media/            # A2 audio files
+├── Makefile
+├── requirements.txt
+└── .github/workflows/
+    └── release.yml           # CI: tag → build → GitHub Release
+```
+
+## 🔨 Building from Source
+
+```bash
+# Install dependencies
+pip install -r requirements.txt
+
+# Build both decks
+make all
+
+# Or build individually
+make a1
+make a2
+```
+
+Output goes to `output/`. Audio files are cached in `src/a1/media/` and `src/a2/media/` — subsequent builds skip existing audio.
+
+## 📱 Importing
+
+1. Download `.apkg` from [Releases](../../releases) (or build from source)
+2. Open Anki → File → Import → select the file
+3. A1 and A2 use separate deck IDs — both can be imported simultaneously
+
+## 📄 License
+
+MIT
