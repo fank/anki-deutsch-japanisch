@@ -2,7 +2,7 @@
 """
 Shared Anki deck generator.
 
-Reads card data from CSV files and deck config from JSON,
+Reads card data from notes.csv (Anki-native TSV) and deck config from JSON,
 generates TTS audio, and builds .apkg decks.
 
 Usage:
@@ -39,15 +39,45 @@ def read_css():
     return read_template("style.css")
 
 
-def read_csv_file(path):
-    with open(path, "r", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
-
-
 def read_config(level):
-    path = os.path.join(SRC_DIR, level, "config.json")
-    with open(path, "r", encoding="utf-8") as f:
+    with open(os.path.join(SRC_DIR, level, "config.json"), "r", encoding="utf-8") as f:
         return json.load(f)
+
+
+def read_notes(level):
+    """Read notes.csv (Anki-native TSV) and return (vocab_rows, phrase_rows)."""
+    path = os.path.join(SRC_DIR, level, "notes.csv")
+    vocab = []
+    phrases = []
+
+    with open(path, "r", encoding="utf-8") as f:
+        # Skip Anki directive lines (start with #)
+        rows = []
+        for line in f:
+            if not line.startswith("#"):
+                rows.append(line.rstrip("\n"))
+
+    reader = csv.reader(rows, delimiter="\t")
+    for row in reader:
+        if not row:
+            continue
+        notetype = row[0]
+        # Columns: notetype, deck, german, article, plural, japanese, reading,
+        #          pos, example_de, example_jp, grammar_note, topic, (reserved), tags
+        if notetype == "Vocabulary":
+            vocab.append({
+                "german": row[2], "article": row[3], "plural": row[4],
+                "japanese": row[5], "reading": row[6], "pos": row[7],
+                "example_de": row[8], "example_jp": row[9],
+                "grammar_note": row[10], "topic": row[11],
+            })
+        elif notetype == "Phrase":
+            phrases.append({
+                "german": row[2], "japanese": row[5], "reading": row[6],
+                "grammar_note": row[10], "topic": row[11],
+            })
+
+    return vocab, phrases
 
 
 # ============================================================
@@ -88,11 +118,9 @@ def build_deck(level):
 
     audio_files = []
     audio_prefix = f"de_{level}"
-
-    vocab_rows = read_csv_file(os.path.join(level_dir, "vocab.csv"))
-    phrase_rows = read_csv_file(os.path.join(level_dir, "phrases.csv"))
-
     css = read_css()
+
+    vocab_rows, phrase_rows = read_notes(level)
 
     vocab_model = genanki.Model(
         cfg["model_vocab_id"],
@@ -131,7 +159,7 @@ def build_deck(level):
     note_count = 0
     current_topic = ""
 
-    print(f"\n\U0001f3a7 Building {level.upper()} deck...")
+    print(f"\n\U0001f3a7 Building {level.upper()} deck from notes.csv...")
 
     for row in vocab_rows:
         topic = row["topic"]
@@ -139,8 +167,7 @@ def build_deck(level):
             current_topic = topic
             print(f"  \U0001f4d6 {topic}")
 
-        german = row["german"]
-        article = row["article"]
+        german, article = row["german"], row["article"]
         tts_text = f"{article} {german}".strip() if article else german
         audio = make_audio(tts_text, audio_dir, audio_prefix, audio_files)
         ex_audio = make_audio(row["example_de"], audio_dir, audio_prefix, audio_files) if row["example_de"] else ""
@@ -163,7 +190,6 @@ def build_deck(level):
             print(f"  \U0001f4d6 {topic}")
 
         audio = make_audio(row["german"], audio_dir, audio_prefix, audio_files)
-
         tag = topic.replace(" ", "_").replace("&", "und")
         note = genanki.Note(
             model=phrase_model,

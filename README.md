@@ -78,16 +78,14 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
 
 ```
 ├── src/
-│   ├── generate.py          # Shared build logic
+│   ├── generate.py          # Build logic: notes.csv + audio → .apkg
 │   ├── templates/            # Card HTML templates & CSS
 │   ├── a1/
-│   │   ├── vocab.csv         # A1 vocabulary (editable in any spreadsheet)
-│   │   ├── phrases.csv       # A1 phrases
+│   │   ├── notes.csv         # A1 card data (Anki-native TSV format)
 │   │   ├── config.json       # Deck metadata (IDs, name, description)
 │   │   └── media/            # A1 audio files
 │   └── a2/
-│       ├── vocab.csv         # A2 vocabulary
-│       ├── phrases.csv       # A2 phrases
+│       ├── notes.csv         # A2 card data
 │       ├── config.json
 │       └── media/            # A2 audio files
 ├── Makefile
@@ -96,7 +94,7 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
     └── release.yml           # CI: tag → build → GitHub Release
 ```
 
-Card data lives in CSV files — editable in Excel, Google Sheets, or any text editor. Just add a row to add a card.
+Card data lives in `notes.csv` — a single tab-separated file per level using Anki's native export format. Editable in any spreadsheet or text editor.
 
 ## 🔨 Building from Source
 
