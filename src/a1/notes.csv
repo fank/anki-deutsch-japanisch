@@ -3,243 +3,6 @@
 #notetype column:1
 #deck column:2
 #tags column:14
-Vocabulary	ドイツ語 A1::4. 基本動詞	sein			〜である / いる	ザイン	動詞	Ich bin müde.	私は疲れている。	不規則動詞: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	haben			持っている	ハーベン	動詞	Ich habe einen Hund.	私は犬を飼っている。	不規則: ich habe, du hast, er/sie hat, wir haben	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	machen			する・作る	マッヘン	動詞	Was machst du?	何してるの？	規則動詞の活用: ich mache, du machst, er/sie macht	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	gehen			行く・歩く	ゲーエン	動詞	Ich gehe nach Hause.	家に帰ります。	nach Hause = 家へ（方向）/ zu Hause = 家に（場所）	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	kommen			来る	コメン	動詞	Woher kommen Sie?	ご出身はどちらですか？		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	wohnen			住む	ヴォーネン	動詞	Ich wohne in Berlin.	ベルリンに住んでいます。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	sprechen			話す	シュプレッヒェン	動詞	Sprechen Sie Deutsch?	ドイツ語を話しますか？	幹母音変化: ich spreche, du sprichst, er/sie spricht	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	lernen			学ぶ	レルネン	動詞	Ich lerne Deutsch.	ドイツ語を勉強しています。	規則動詞	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	arbeiten			働く	アルバイテン	動詞	Ich arbeite bei Siemens.	ジーメンスで働いています。	語幹が-tで終わる→ du arbeitest, er/sie arbeitet（eが入る）	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	essen			食べる	エッセン	動詞	Was essen Sie gern?	何を食べるのが好きですか？	幹母音変化: ich esse, du isst, er/sie isst	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	trinken			飲む	トリンケン	動詞	Ich trinke Kaffee.	コーヒーを飲みます。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	lesen			読む	レーゼン	動詞	Ich lese ein Buch.	本を読んでいます。	幹母音変化: du liest, er/sie liest	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	schreiben			書く	シュライベン	動詞	Ich schreibe eine E-Mail.	メールを書いています。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	fahren			（乗り物で）行く・運転する	ファーレン	動詞	Ich fahre mit dem Bus.	バスで行きます。	幹母音変化: du fährst, er/sie fährt（a→ä）	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	kaufen			買う	カウフェン	動詞	Ich kaufe Brot.	パンを買います。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	kochen			料理する	コッヘン	動詞	Ich koche gern.	料理するのが好きです。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	schlafen			眠る	シュラーフェン	動詞	Ich schlafe acht Stunden.	8時間寝ます。	幹母音変化: du schläfst, er/sie schläft	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	spielen			遊ぶ・演奏する	シュピーレン	動詞	Die Kinder spielen draußen.	子供たちが外で遊んでいる。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	brauchen			必要とする	ブラウヘン	動詞	Ich brauche Hilfe.	助けが必要です。		4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	möchten			〜したい（丁寧）	メヒテン	動詞	Ich möchte einen Kaffee.	コーヒーをいただきたいのですが。	mögen の接続法II。非常によく使う丁寧表現。ich möchte, du möchtest	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	können			〜できる	ケネン	話法の助動詞	Können Sie mir helfen?	手伝っていただけますか？	話法の助動詞: ich kann, du kannst, er/sie kann. 文末に不定詞。	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	müssen			〜しなければならない	ミュッセン	話法の助動詞	Ich muss arbeiten.	仕事をしなければなりません。	話法の助動詞: ich muss, du musst	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	wollen			〜したい	ヴォレン	話法の助動詞	Ich will nach Hause gehen.	家に帰りたい。	möchtenより直接的。ich will, du willst	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::4. 基本動詞	dürfen			〜してもよい	デュルフェン	話法の助動詞	Darf ich hier rauchen?	ここでタバコを吸ってもいいですか？	許可を求める。ich darf, du darfst	4. 基本動詞		4._基本動詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	ich			私	イッヒ	代名詞			1人称単数	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	du			きみ（親称）	ドゥー	代名詞			2人称単数・親しい相手に	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	er			彼	エア	代名詞			3人称単数男性。男性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	sie			彼女	ズィー	代名詞			3人称単数女性。女性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	es			それ	エス	代名詞			3人称単数中性。中性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	wir			私たち	ヴィア	代名詞			1人称複数	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	ihr			きみたち	イーア	代名詞			2人称複数	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	sie			彼ら・彼女ら	ズィー	代名詞			3人称複数。小文字のsie	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::5. 人称代名詞	Sie			あなた（敬称）	ズィー	代名詞			常に大文字。単数でも複数でも使える。動詞はsie（複数）と同じ活用。	5. 人称代名詞		5._人称代名詞
-Vocabulary	ドイツ語 A1::6. 家族	Familie	die	die Familien	家族	ファミリエ	名詞			ドイツ語の名詞は必ず大文字で始まる。冠詞で性がわかる: der=男性, die=女性, das=中性	6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Vater	der	die Väter	父	ファーター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Mutter	die	die Mütter	母	ムッター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Eltern	die	(複数のみ)	両親	エルターン	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Sohn	der	die Söhne	息子	ゾーン	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Tochter	die	die Töchter	娘	トホター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Kind	das	die Kinder	子供	キント	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Bruder	der	die Brüder	兄弟	ブルーダー	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Schwester	die	die Schwestern	姉妹	シュヴェスター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Großvater	der	die Großväter	祖父	グロースファーター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Großmutter	die	die Großmütter	祖母	グロースムッター	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Mann	der	die Männer	夫・男性	マン	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Frau	die	die Frauen	妻・女性	フラウ	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Freund	der	die Freunde	友人（男）・彼氏	フロイント	名詞				6. 家族		6._家族
-Vocabulary	ドイツ語 A1::6. 家族	Freundin	die	die Freundinnen	友人（女）・彼女	フロインディン	名詞			多くの男性名詞に -in をつけると女性形になる: Freund → Freundin, Lehrer → Lehrerin	6. 家族		6._家族
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Brot	das	die Brote	パン	ブロート	名詞	Ich kaufe Brot.	パンを買います。		7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Brötchen	das	die Brötchen	小型パン・ロールパン	ブレートヒェン	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Butter	die		バター	ブッター	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Käse	der		チーズ	ケーゼ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Wurst	die	die Würste	ソーセージ	ヴルスト	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Ei	das	die Eier	卵	アイ	名詞	Ich esse ein Ei.	卵を1つ食べます。		7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Fleisch	das		肉	フライシュ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Fisch	der	die Fische	魚	フィッシュ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Reis	der		お米	ライス	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Nudeln	die	(複数形)	パスタ・麺	ヌーデルン	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Kartoffel	die	die Kartoffeln	じゃがいも	カルトッフェル	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Gemüse	das		野菜	ゲミューゼ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Obst	das		果物	オープスト	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Apfel	der	die Äpfel	りんご	アプフェル	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Suppe	die	die Suppen	スープ	ズッペ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Salat	der	die Salate	サラダ	ザラート	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Kuchen	der	die Kuchen	ケーキ	クーヘン	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Wasser	das		水	ヴァッサー	名詞	Ein Glas Wasser, bitte.	水を一杯ください。		7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Kaffee	der		コーヒー	カフェー	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Tee	der	die Tees	お茶	テー	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Milch	die		牛乳	ミルヒ	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Saft	der	die Säfte	ジュース	ザフト	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Bier	das	die Biere	ビール	ビーア	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::7. 食べ物・飲み物	Wein	der	die Weine	ワイン	ヴァイン	名詞				7. 食べ物・飲み物		7._食べ物・飲み物
-Vocabulary	ドイツ語 A1::8. 形容詞	gut			良い	グート	形容詞	Sehr gut!	とても良い！	反対: schlecht	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	schlecht			悪い	シュレヒト	形容詞	Das Wetter ist schlecht.	天気が悪い。	反対: gut	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	groß			大きい・背が高い	グロース	形容詞	Das Haus ist groß.	その家は大きい。	反対: klein	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	klein			小さい	クライン	形容詞	Das Kind ist klein.	その子供は小さい。	反対: groß	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	neu			新しい	ノイ	形容詞	Das ist mein neues Auto.	これは私の新しい車です。	反対: alt	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	alt			古い・年をとった	アルト	形容詞	Er ist alt.	彼は年をとっている。	反対: neu / jung	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	jung			若い	ユング	形容詞	Sie ist jung.	彼女は若い。	反対: alt	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	schön			美しい・素敵な	シェーン	形容詞	Das ist schön!	素敵ですね！		8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	kalt			寒い・冷たい	カルト	形容詞	Es ist kalt.	寒いです。	反対: warm / heiß	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	warm			暖かい	ヴァルム	形容詞	Es ist warm.	暖かいです。	反対: kalt	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	heiß			暑い・熱い	ハイス	形容詞	Der Kaffee ist heiß.	コーヒーが熱い。		8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	schnell			速い	シュネル	形容詞	Das Auto ist schnell.	その車は速い。	反対: langsam	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	langsam			遅い	ラングザム	形容詞	Bitte sprechen Sie langsam.	ゆっくり話してください。	反対: schnell	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	teuer			高い（値段）	トイアー	形容詞	Das ist zu teuer.	高すぎます。	反対: billig / günstig	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	billig			安い	ビリッヒ	形容詞			反対: teuer。günstig の方が上品な言い方	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	richtig			正しい	リヒティッヒ	形容詞	Das ist richtig.	それは正しい。	反対: falsch	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	falsch			間違った	ファルシュ	形容詞	Das ist falsch.	それは間違いです。	反対: richtig	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	lecker			おいしい	レッカー	形容詞	Das Essen ist lecker.	料理がおいしい。		8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	müde			疲れた	ミューデ	形容詞	Ich bin müde.	疲れています。		8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	hungrig			お腹がすいた	フングリッヒ	形容詞	Ich bin hungrig.	お腹がすいています。	Ich habe Hunger. のほうがよく使う	8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::8. 形容詞	fertig			準備ができた・終わった	フェルティッヒ	形容詞	Ich bin fertig.	終わりました。		8. 形容詞		8._形容詞
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Montag	der		月曜日	モンターク	名詞			曜日はすべて男性名詞（der）。am Montag = 月曜日に	9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Dienstag	der		火曜日	ディーンスターク	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Mittwoch	der		水曜日	ミットヴォッホ	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Donnerstag	der		木曜日	ドナースターク	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Freitag	der		金曜日	フライターク	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Samstag	der		土曜日	ザムスターク	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Sonntag	der		日曜日	ゾンターク	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Januar	der		1月	ヤヌアー	名詞			月はすべて男性名詞。im Januar = 1月に（im = in dem）	9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Februar	der		2月	フェーブルアー	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	März	der		3月	メルツ	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	April	der		4月	アプリル	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Mai	der		5月	マイ	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Juni	der		6月	ユーニ	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Juli	der		7月	ユーリ	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	August	der		8月	アウグスト	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	September	der		9月	ゼプテンバー	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Oktober	der		10月	オクトーバー	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	November	der		11月	ノヴェンバー	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	Dezember	der		12月	デツェンバー	名詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	heute			今日	ホイテ	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	morgen			明日	モルゲン	副詞			der Morgen（朝）と区別！小文字=明日、大文字=朝	9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	gestern			昨日	ゲスターン	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	jetzt			今	イェッツト	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	immer			いつも	イマー	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	oft			よく・しばしば	オフト	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	manchmal			時々	マンヒマル	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	nie			一度も〜ない	ニー	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	früh			早い	フリュー	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::9. 時間・曜日・月	spät			遅い	シュペート	副詞				9. 時間・曜日・月		9._時間・曜日・月
-Vocabulary	ドイツ語 A1::10. 場所・方向	Haus	das	die Häuser	家	ハウス	名詞	Ich bin zu Hause.	家にいます。	zu Hause = 家に（場所）/ nach Hause = 家へ（方向）	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Wohnung	die	die Wohnungen	住居・アパート	ヴォーヌング	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Straße	die	die Straßen	通り・道	シュトラーセ	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Stadt	die	die Städte	街・都市	シュタット	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Schule	die	die Schulen	学校	シューレ	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Universität	die	die Universitäten	大学	ウニヴェルズィテート	名詞			略: Uni	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Krankenhaus	das	die Krankenhäuser	病院	クランケンハウス	名詞			krank（病気）+ Haus（家）	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Supermarkt	der	die Supermärkte	スーパー	ズーパーマルクト	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Bahnhof	der	die Bahnhöfe	駅	バーンホーフ	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Flughafen	der	die Flughäfen	空港	フルークハーフェン	名詞			fliegen（飛ぶ）+ Hafen（港）	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Restaurant	das	die Restaurants	レストラン	レストラン	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Arzt	der	die Ärzte	医者	アルツト	名詞	Ich gehe zum Arzt.	医者に行きます。	zum = zu dem。女性形: die Ärztin	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Apotheke	die	die Apotheken	薬局	アポテーケ	名詞			ドイツでは薬局でしか薬が買えない	10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Post	die		郵便局	ポスト	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::10. 場所・方向	Bank	die	die Banken	銀行	バンク	名詞				10. 場所・方向		10._場所・方向
-Vocabulary	ドイツ語 A1::11. 色	rot			赤	ロート	形容詞			述語としては無変化: Das Auto ist rot. 名詞の前では格変化する: ein rotes Auto	11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	blau			青	ブラウ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	grün			緑	グリューン	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	gelb			黄色	ゲルプ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	weiß			白	ヴァイス	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	schwarz			黒	シュヴァルツ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	grau			灰色	グラウ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	braun			茶色	ブラウン	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	orange			オレンジ	オランジュ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	rosa			ピンク	ローザ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::11. 色	lila			紫	リラ	形容詞				11. 色		11._色
-Vocabulary	ドイツ語 A1::12. 日常生活	aufstehen			起きる	アウフシュテーエン	分離動詞	Ich stehe um 7 Uhr auf.	7時に起きます。	分離動詞: auf|stehen。定動詞文では前綴りが文末に。	12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	frühstücken			朝食を食べる	フリューシュトゥッケン	動詞	Ich frühstücke um 8 Uhr.	8時に朝食を食べます。		12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	anfangen			始める・始まる	アンファンゲン	分離動詞	Die Arbeit fängt um 9 Uhr an.	仕事は9時に始まります。	分離動詞: an|fangen。幹母音変化: du fängst an	12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	aufhören			やめる・終わる	アウフヘーレン	分離動詞	Ich höre um 18 Uhr auf.	18時に仕事を終えます。		12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	einkaufen			買い物をする	アインカウフェン	分離動詞	Ich kaufe im Supermarkt ein.	スーパーで買い物します。		12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	fernsehen			テレビを見る	フェルンゼーエン	分離動詞	Ich sehe abends fern.	夕方テレビを見ます。	fern|sehen: du siehst fern	12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	anrufen			電話する	アンルーフェン	分離動詞	Ich rufe dich morgen an.	明日電話するね。		12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	duschen			シャワーを浴びる	ドゥッシェン	動詞	Ich dusche morgens.	朝シャワーを浴びます。		12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	putzen			掃除する	プッツェン	動詞	Ich putze die Wohnung.	部屋を掃除します。	Zähne putzen = 歯を磨く	12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::12. 日常生活	waschen			洗う	ヴァッシェン	動詞	Ich wasche die Wäsche.	洗濯をします。	幹母音変化: du wäschst。sich waschen = 体を洗う	12. 日常生活		12._日常生活
-Vocabulary	ドイツ語 A1::13. 買い物	Geld	das		お金	ゲルト	名詞				13. 買い物		13._買い物
-Vocabulary	ドイツ語 A1::13. 買い物	Euro	der	die Euro(s)	ユーロ	オイロ	名詞				13. 買い物		13._買い物
-Vocabulary	ドイツ語 A1::13. 買い物	Cent	der	die Cent(s)	セント	ツェント	名詞				13. 買い物		13._買い物
-Vocabulary	ドイツ語 A1::13. 買い物	Geschäft	das	die Geschäfte	お店	ゲシェフト	名詞				13. 買い物		13._買い物
-Vocabulary	ドイツ語 A1::13. 買い物	Preis	der	die Preise	値段	プライス	名詞				13. 買い物		13._買い物
-Vocabulary	ドイツ語 A1::14. 天気	Wetter	das		天気	ヴェッター	名詞				14. 天気		14._天気
-Vocabulary	ドイツ語 A1::14. 天気	Sonne	die		太陽	ゾネ	名詞				14. 天気		14._天気
-Vocabulary	ドイツ語 A1::14. 天気	Regen	der		雨	レーゲン	名詞				14. 天気		14._天気
-Vocabulary	ドイツ語 A1::14. 天気	Schnee	der		雪	シュネー	名詞				14. 天気		14._天気
-Vocabulary	ドイツ語 A1::14. 天気	Wind	der	die Winde	風	ヴィント	名詞				14. 天気		14._天気
-Vocabulary	ドイツ語 A1::15. 体・健康	Kopf	der	die Köpfe	頭	コプフ	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Auge	das	die Augen	目	アウゲ	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Ohr	das	die Ohren	耳	オーア	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Nase	die	die Nasen	鼻	ナーゼ	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Mund	der	die Münder	口	ムント	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Hand	die	die Hände	手	ハント	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Fuß	der	die Füße	足	フース	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Bauch	der	die Bäuche	お腹	バウフ	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::15. 体・健康	Rücken	der	die Rücken	背中	リュッケン	名詞				15. 体・健康		15._体・健康
-Vocabulary	ドイツ語 A1::16. 疑問詞	was			何	ヴァス	疑問詞			Was ist das? = これは何ですか？	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wer			誰	ヴェーア	疑問詞			Wer ist das? = あれは誰ですか？	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wo			どこ	ヴォー	疑問詞			場所を聞く	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	woher			どこから	ヴォーヘア	疑問詞			出身を聞く: Woher kommen Sie?	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wohin			どこへ	ヴォーヒン	疑問詞			方向を聞く: Wohin gehen Sie?	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wann			いつ	ヴァン	疑問詞			Wann kommst du? = いつ来る？	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wie			どのように・どう	ヴィー	疑問詞			Wie heißen Sie? / Wie geht's?	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wie viel			どれくらい（量）	ヴィー フィール	疑問詞			不可算名詞に: Wie viel Geld?	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	wie viele			いくつ（数）	ヴィー フィーレ	疑問詞			可算名詞に: Wie viele Kinder?	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	warum			なぜ	ヴァルム	疑問詞			Warum lernst du Deutsch? = なぜドイツ語を学ぶの？	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::16. 疑問詞	welch-			どの	ヴェルヒ	疑問詞			性・格に応じて語尾変化: welcher/welche/welches	16. 疑問詞		16._疑問詞
-Vocabulary	ドイツ語 A1::17. 前置詞	in			〜の中に	イン	前置詞	Ich bin in der Schule.	学校にいます。	3格（場所: どこに？）と4格（方向: どこへ？）の両方を取る「交替前置詞」	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	auf			〜の上に	アウフ	前置詞	Das Buch liegt auf dem Tisch.	本がテーブルの上にある。	交替前置詞	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	an			〜のそばに・〜に接して	アン	前置詞	Das Bild hängt an der Wand.	絵が壁にかかっている。	交替前置詞	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	mit			〜と一緒に・〜で	ミット	前置詞	Ich fahre mit dem Bus.	バスで行きます。	常に3格を取る。mit dem = 男性/中性3格	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	von			〜から・〜の	フォン	前置詞	Ich komme von der Arbeit.	仕事から帰ってきた。	常に3格	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	zu			〜へ（人・場所）	ツー	前置詞	Ich gehe zum Arzt.	医者に行きます。	常に3格。zum = zu dem, zur = zu der	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	nach			〜へ（国・都市）	ナーハ	前置詞	Ich fliege nach Japan.	日本に飛びます。	冠詞なしの地名に使う。nach Hause = 家へ	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	aus			〜から（出身・出る）	アウス	前置詞	Ich komme aus Japan.	日本出身です。	常に3格	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	für			〜のために	フュア	前置詞	Das ist für dich.	これは君のためだよ。	常に4格	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::17. 前置詞	um			〜時に・〜のまわりに	ウム	前置詞	Um 8 Uhr.	8時に。	常に4格	17. 前置詞		17._前置詞
-Vocabulary	ドイツ語 A1::19. 否定表現	nicht			〜ない（動詞・形容詞の否定）	ニヒト	否定詞			Ich komme nicht. = 行きません。文末か動詞の前に置く	19. 否定表現		19._否定表現
-Vocabulary	ドイツ語 A1::19. 否定表現	kein			〜がない（名詞の否定）	カイン	否定詞			不定冠詞 ein の否定形。Ich habe kein Geld. = お金がない。性・格に応じて変化: kein/keine/keinen	19. 否定表現		19._否定表現
-Vocabulary	ドイツ語 A1::19. 否定表現	nichts			何も〜ない	ニヒツ	否定詞			Ich verstehe nichts. = 何もわかりません。	19. 否定表現		19._否定表現
-Vocabulary	ドイツ語 A1::19. 否定表現	niemand			誰も〜ない	ニーマント	否定詞			Niemand ist da. = 誰もいません。	19. 否定表現		19._否定表現
-Vocabulary	ドイツ語 A1::20. 所有冠詞	mein			私の	マイン	所有冠詞			ich → mein。mein Vater, meine Mutter, mein Kind	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	dein			きみの	ダイン	所有冠詞			du → dein	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	sein			彼の・その（男性/中性）	ザイン	所有冠詞			er/es → sein	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	ihr			彼女の・その（女性）	イーア	所有冠詞			sie(単) → ihr	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	unser			私たちの	ウンザー	所有冠詞			wir → unser	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	euer			きみたちの	オイアー	所有冠詞			ihr → euer。euer の活用注意: eure（女性1格）	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	ihr			彼らの	イーア	所有冠詞			sie(複) → ihr	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::20. 所有冠詞	Ihr			あなたの（敬称）	イーア	所有冠詞			Sie → Ihr（大文字）。常に大文字で書く	20. 所有冠詞		20._所有冠詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Mensch	der	die Menschen	人間	メンシュ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Leute	die	(複数のみ)	人々	ロイテ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Name	der	die Namen	名前	ナーメ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Sprache	die	die Sprachen	言語	シュプラーヘ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Land	das	die Länder	国・土地	ラント	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Arbeit	die	die Arbeiten	仕事	アルバイト	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Beruf	der	die Berufe	職業	ベルーフ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Auto	das	die Autos	車	アウト	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Bus	der	die Busse	バス	ブス	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Zug	der	die Züge	電車	ツーク	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Buch	das	die Bücher	本	ブーフ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Handy	das	die Handys	携帯電話	ヘンディ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Computer	der	die Computer	パソコン	コンピューター	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Zimmer	das	die Zimmer	部屋	ツィマー	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Tisch	der	die Tische	テーブル	ティッシュ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Stuhl	der	die Stühle	椅子	シュトゥール	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Tür	die	die Türen	ドア	テューア	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Fenster	das	die Fenster	窓	フェンスター	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Brief	der	die Briefe	手紙	ブリーフ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Zeitung	die	die Zeitungen	新聞	ツァイトゥング	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Musik	die		音楽	ムズィーク	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Film	der	die Filme	映画	フィルム	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Urlaub	der	die Urlaube	休暇	ウアラウプ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Ticket	das	die Tickets	チケット	ティケット	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Problem	das	die Probleme	問題	プロブレーム	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Frage	die	die Fragen	質問	フラーゲ	名詞				21. 重要名詞		21._重要名詞
-Vocabulary	ドイツ語 A1::21. 重要名詞	Antwort	die	die Antworten	回答	アントヴォルト	名詞				21. 重要名詞		21._重要名詞
 Phrase	ドイツ語 A1::1. あいさつ	Hallo			こんにちは	ハロー				カジュアルなあいさつ。いつでも使える。	1. あいさつ		1._あいさつ
 Phrase	ドイツ語 A1::1. あいさつ	Guten Morgen			おはようございます	グーテン モルゲン				朝のあいさつ（〜10時頃まで）	1. あいさつ		1._あいさつ
 Phrase	ドイツ語 A1::1. あいさつ	Guten Tag			こんにちは	グーテン ターク				日中のフォーマルなあいさつ	1. あいさつ		1._あいさつ
@@ -300,69 +63,510 @@ Phrase	ドイツ語 A1::3. 数字	achtzig			80	アハツィヒ					3. 数字		3.
 Phrase	ドイツ語 A1::3. 数字	neunzig			90	ノインツィヒ					3. 数字		3._数字
 Phrase	ドイツ語 A1::3. 数字	hundert			100	フンダート					3. 数字		3._数字
 Phrase	ドイツ語 A1::3. 数字	tausend			1000	タウゼント					3. 数字		3._数字
-Phrase	ドイツ語 A1::9. 時間・曜日・月	Wie spät ist es?			何時ですか？	ヴィー シュペート イスト エス				時間を聞く定型表現	9. 時間・曜日・月		9._時間・曜日・月
-Phrase	ドイツ語 A1::9. 時間・曜日・月	Es ist drei Uhr.			3時です。	エス イスト ドライ ウーア				Uhr = 時。数字 + Uhr で時刻を表す	9. 時間・曜日・月		9._時間・曜日・月
-Phrase	ドイツ語 A1::9. 時間・曜日・月	Um acht Uhr.			8時に。	ウム アハト ウーア				um + 時刻 = 〜時に	9. 時間・曜日・月		9._時間・曜日・月
-Phrase	ドイツ語 A1::10. 場所・方向	links			左	リンクス					10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	rechts			右	レヒツ					10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	geradeaus			まっすぐ	ゲラーデアウス					10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	hier			ここ	ヒーア					10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	dort			あそこ	ドルト					10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	Wo ist ...?			…はどこですか？	ヴォー イスト				場所を聞く基本表現	10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::10. 場所・方向	Wie komme ich zum Bahnhof?			駅にはどう行けばいいですか？	ヴィー コメ イッヒ ツム バーンホーフ				zum = zu dem（男性/中性3格）、zur = zu der（女性3格）	10. 場所・方向		10._場所・方向
-Phrase	ドイツ語 A1::13. 買い物	Was kostet das?			これはいくらですか？	ヴァス コステット ダス				kosten = （値段が）かかる	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Wie viel kostet das?			いくらですか？	ヴィー フィール コステット ダス				wie viel = どれくらい	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Das kostet fünf Euro.			5ユーロです。	ダス コステット フュンフ オイロ					13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Ich hätte gern ...			…をいただきたいのですが	イッヒ ヘッテ ゲルン				買い物やレストランでの丁寧な注文表現	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Haben Sie ...?			…はありますか？	ハーベン ズィー					13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Ich nehme das.			これにします。	イッヒ ネーメ ダス				nehmen = 取る（du nimmst, er nimmt）	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Die Rechnung, bitte.			お会計をお願いします。	ディー レヒヌング ビッテ				レストランで使う	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::13. 買い物	Kann ich mit Karte zahlen?			カードで払えますか？	カン イッヒ ミット カルテ ツァーレン				zahlen = 支払う	13. 買い物		13._買い物
-Phrase	ドイツ語 A1::14. 天気	Wie ist das Wetter?			天気はどうですか？	ヴィー イスト ダス ヴェッター					14. 天気		14._天気
-Phrase	ドイツ語 A1::14. 天気	Es regnet.			雨が降っています。	エス レグネト				regnen = 雨が降る。非人称主語 es	14. 天気		14._天気
-Phrase	ドイツ語 A1::14. 天気	Es schneit.			雪が降っています。	エス シュナイト				schneien = 雪が降る	14. 天気		14._天気
-Phrase	ドイツ語 A1::14. 天気	Die Sonne scheint.			太陽が照っています。	ディー ゾネ シャイント					14. 天気		14._天気
-Phrase	ドイツ語 A1::14. 天気	Es ist bewölkt.			曇っています。	エス イスト ベヴェルクト					14. 天気		14._天気
-Phrase	ドイツ語 A1::14. 天気	Es ist windig.			風が強いです。	エス イスト ヴィンディッヒ					14. 天気		14._天気
-Phrase	ドイツ語 A1::15. 体・健康	Ich bin krank.			病気です。	イッヒ ビン クランク				krank = 病気の	15. 体・健康		15._体・健康
-Phrase	ドイツ語 A1::15. 体・健康	Ich habe Kopfschmerzen.			頭が痛いです。	イッヒ ハーベ コプフシュメルツェン				Schmerzen = 痛み。体の部位 + schmerzen: Bauchschmerzen（腹痛）	15. 体・健康		15._体・健康
-Phrase	ドイツ語 A1::15. 体・健康	Ich habe Fieber.			熱があります。	イッヒ ハーベ フィーバー					15. 体・健康		15._体・健康
-Phrase	ドイツ語 A1::15. 体・健康	Ich brauche einen Arzt.			医者が必要です。	イッヒ ブラウヘ アイネン アルツト				einen = 不定冠詞4格（男性）。brauchen は4格を取る	15. 体・健康		15._体・健康
-Phrase	ドイツ語 A1::15. 体・健康	Gute Besserung!			お大事に！	グーテ ベッサルング				病気の人への定型表現	15. 体・健康		15._体・健康
-Phrase	ドイツ語 A1::18. 重要フレーズ	Ich verstehe nicht.			わかりません。	イッヒ フェアシュテーエ ニヒト				verstehen = 理解する	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Können Sie das wiederholen?			もう一度言っていただけますか？	ケネン ズィー ダス ヴィーダーホーレン					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Wie sagt man ... auf Deutsch?			ドイツ語で…は何と言いますか？	ヴィー ザークト マン アウフ ドイチュ				man = 不定代名詞（一般的な人）	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Was bedeutet ...?			…はどういう意味ですか？	ヴァス ベドイテット				bedeuten = 意味する	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Sprechen Sie Englisch?			英語を話しますか？	シュプレッヒェン ズィー エングリッシュ					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Ich bin Japaner.			私は日本人です。（男性）	イッヒ ビン ヤーパーナー				女性: Ich bin Japanerin. 国籍は無冠詞	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Ich bin Japanerin.			私は日本人です。（女性）	イッヒ ビン ヤーパーネリン					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Das ist toll!			すごい！	ダス イスト トル				toll = すごい・素晴らしい	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Kein Problem.			問題ないよ。	カイン プロブレーム				kein = 否定冠詞（〜がない）	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Alles klar.			了解。/ わかった。	アレス クラー				klar = 明確な	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Genau!			その通り！	ゲナウ				ドイツ人がとてもよく使う相槌	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Stimmt!			その通り！	シュティムト				stimmen = 正しい・合っている	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Natürlich!			もちろん！	ナテューリッヒ					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Vielleicht.			たぶん。	フィーライヒト					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Schade!			残念！	シャーデ					18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Herzlichen Glückwunsch!			おめでとうございます！	ヘルツリッヒェン グリュックヴンシュ				誕生日や合格などに	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Prost!			乾杯！	プロースト				ビールを飲むとき。ワインの場合は Zum Wohl!	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::18. 重要フレーズ	Guten Appetit!			いただきます（に相当）	グーテン アペティート				食事の前に言う	18. 重要フレーズ		18._重要フレーズ
-Phrase	ドイツ語 A1::文法ポイント	ドイツ語の語順: 定動詞第二位			"平叙文では動詞が常に2番目の位置に来る。
-例: Ich lerne Deutsch. / Morgen lerne ich Deutsch.
-（明日、私はドイツ語を勉強する）
-※主語が最初でなくても動詞は2番目！"					V2語順（Verbzweitstellung）。日本語と大きく違うポイント。疑問文では動詞が1番目に来る。	文法ポイント		文法ポイント
-Phrase	ドイツ語 A1::文法ポイント	冠詞の変化（1格と4格）			"1格（主語）: der / die / das / die(複)
-4格（目的語）: den / die / das / die(複)
-※男性名詞だけ der→den に変わる！
-例: Der Mann kauft den Kuchen."					まずは1格と4格だけ覚えれば大丈夫。不定冠詞: ein→einen（男性4格）	文法ポイント		文法ポイント
-Phrase	ドイツ語 A1::文法ポイント	規則動詞の現在形活用			"語幹 + 語尾
-ich -e / du -st / er,sie,es -t
-wir -en / ihr -t / sie,Sie -en
-例: lernen → ich lerne, du lernst, er lernt"					語幹が -t, -d で終わる場合、du/er/ihr に e が入る: arbeiten → du arbeitest	文法ポイント		文法ポイント
-Phrase	ドイツ語 A1::文法ポイント	分離動詞 (Trennbare Verben)			"前綴り + 動詞 の組み合わせ。定動詞文では前綴りが文末へ。
-例: aufstehen（起きる）
-Ich stehe um 7 Uhr auf.
-※助動詞がある場合は分離しない: Ich muss aufstehen."					よくある前綴り: an-, auf-, aus-, ein-, mit-, zu-, zurück-	文法ポイント		文法ポイント
-Phrase	ドイツ語 A1::文法ポイント	話法の助動詞 (Modalverben)			"können, müssen, wollen, dürfen, sollen, möchten
-語順: 話法の助動詞が2番目、本動詞が文末（不定詞）
-例: Ich kann Deutsch sprechen."					möchten は A1 で最も重要。注文するときに使う: Ich möchte einen Kaffee.	文法ポイント		文法ポイント
+Vocabulary	ドイツ語 A1::4. 基本動詞	sein			〜である / いる	ザイン	動詞	Ich bin müde.	私は疲れている。	不規則動詞: ich bin, du bist, er/sie ist, wir sind, ihr seid, sie/Sie sind	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	haben			持っている	ハーベン	動詞	Ich habe einen Hund.	私は犬を飼っている。	不規則: ich habe, du hast, er/sie hat, wir haben	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	machen			する・作る	マッヘン	動詞	Was machst du?	何してるの？	規則動詞の活用: ich mache, du machst, er/sie macht	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	gehen			行く・歩く	ゲーエン	動詞	Ich gehe nach Hause.	家に帰ります。	nach Hause = 家へ（方向）/ zu Hause = 家に（場所）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	kommen			来る	コメン	動詞	Woher kommen Sie?	ご出身はどちらですか？		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	wohnen			住む	ヴォーネン	動詞	Ich wohne in Berlin.	ベルリンに住んでいます。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	sprechen			話す	シュプレッヒェン	動詞	Sprechen Sie Deutsch?	ドイツ語を話しますか？	幹母音変化: ich spreche, du sprichst, er/sie spricht	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	lernen			学ぶ	レルネン	動詞	Ich lerne Deutsch.	ドイツ語を勉強しています。	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	arbeiten			働く	アルバイテン	動詞	Ich arbeite bei Siemens.	ジーメンスで働いています。	語幹が-tで終わる→ du arbeitest, er/sie arbeitet（eが入る）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	essen			食べる	エッセン	動詞	Was essen Sie gern?	何を食べるのが好きですか？	幹母音変化: ich esse, du isst, er/sie isst	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	trinken			飲む	トリンケン	動詞	Ich trinke Kaffee.	コーヒーを飲みます。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	lesen			読む	レーゼン	動詞	Ich lese ein Buch.	本を読んでいます。	幹母音変化: du liest, er/sie liest	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	schreiben			書く	シュライベン	動詞	Ich schreibe eine E-Mail.	メールを書いています。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	fahren			（乗り物で）行く・運転する	ファーレン	動詞	Ich fahre mit dem Bus.	バスで行きます。	幹母音変化: du fährst, er/sie fährt（a→ä）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	kaufen			買う	カウフェン	動詞	Ich kaufe Brot.	パンを買います。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	kochen			料理する	コッヘン	動詞	Ich koche gern.	料理するのが好きです。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	schlafen			眠る	シュラーフェン	動詞	Ich schlafe acht Stunden.	8時間寝ます。	幹母音変化: du schläfst, er/sie schläft	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	spielen			遊ぶ・演奏する	シュピーレン	動詞	Die Kinder spielen draußen.	子供たちが外で遊んでいる。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	brauchen			必要とする	ブラウヘン	動詞	Ich brauche Hilfe.	助けが必要です。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	möchten			〜したい（丁寧）	メヒテン	動詞	Ich möchte einen Kaffee.	コーヒーをいただきたいのですが。	mögen の接続法II。非常によく使う丁寧表現。ich möchte, du möchtest	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	können			〜できる	ケネン	話法の助動詞	Können Sie mir helfen?	手伝っていただけますか？	話法の助動詞: ich kann, du kannst, er/sie kann. 文末に不定詞。	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	müssen			〜しなければならない	ミュッセン	話法の助動詞	Ich muss arbeiten.	仕事をしなければなりません。	話法の助動詞: ich muss, du musst	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	wollen			〜したい	ヴォレン	話法の助動詞	Ich will nach Hause gehen.	家に帰りたい。	möchtenより直接的。ich will, du willst	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	dürfen			〜してもよい	デュルフェン	話法の助動詞	Darf ich hier rauchen?	ここでタバコを吸ってもいいですか？	許可を求める。ich darf, du darfst	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	heißen			〜という名前である	ハイセン	動詞	Ich heiße Anna.	私の名前はアンナです。	ich heiße, du heißt, er/sie heißt	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	helfen			助ける・手伝う	ヘルフェン	動詞	Können Sie mir helfen?	手伝っていただけますか？	幹母音変化: du hilfst, er/sie hilft。3格を取る	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	geben			あげる・与える	ゲーベン	動詞	Geben Sie mir bitte das Buch.	その本をください。	幹母音変化: du gibst, er/sie gibt。es gibt = 〜がある	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	sehen			見る	ゼーエン	動詞	Ich sehe einen Film.	映画を見ます。	幹母音変化: du siehst, er/sie sieht	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	hören			聞く	ヘーレン	動詞	Ich höre Musik.	音楽を聴きます。	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	nehmen			取る	ネーメン	動詞	Ich nehme den Kaffee.	コーヒーにします。	幹母音変化: du nimmst, er/sie nimmt	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	finden			見つける・思う	フィンデン	動詞	Ich finde das gut.	それはいいと思います。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	sagen			言う	ザーゲン	動詞	Was sagen Sie dazu?	それについてどう思いますか？	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	wissen			知っている	ヴィッセン	動詞	Ich weiß es nicht.	わかりません。	不規則: ich weiß, du weißt, er/sie weiß	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	kennen			知っている（人・場所）	ケネン	動詞	Kennen Sie Berlin?	ベルリンをご存知ですか？	wissen = 事実を知る / kennen = 人や場所を知る	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	sollen			〜すべき	ゾレン	話法の助動詞	Was soll ich machen?	何をすればいいですか？	話法の助動詞: ich soll, du sollst	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	werden			〜になる	ヴェルデン	動詞	Es wird kalt.	寒くなってきた。	不規則: ich werde, du wirst, er/sie wird	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	laufen			走る・歩く	ラウフェン	動詞	Die Kinder laufen im Park.	子供たちが公園を走っている。	幹母音変化: du läufst, er/sie läuft	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	halten			止まる・持つ	ハルテン	動詞	Der Bus hält hier.	バスはここに止まります。	幹母音変化: du hältst, er/sie hält	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	bringen			持ってくる	ブリンゲン	動詞	Bringen Sie mir bitte Wasser.	水を持ってきてください。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	fragen			聞く・質問する	フラーゲン	動詞	Darf ich Sie etwas fragen?	何かお聞きしてもいいですか？	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	suchen			探す	ズーヘン	動詞	Ich suche den Bahnhof.	駅を探しています。	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	warten			待つ	ヴァルテン	動詞	Warten Sie bitte.	お待ちください。	warten auf + 4格 = 〜を待つ	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	treffen			会う	トレッフェン	動詞	Ich treffe meine Freunde.	友達に会います。	幹母音変化: du triffst, er/sie trifft	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	stehen			立っている	シュテーエン	動詞	Das Auto steht vor dem Haus.	車が家の前にある。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	sitzen			座っている	ズィッツェン	動詞	Er sitzt auf dem Stuhl.	彼は椅子に座っている。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	liegen			横たわっている	リーゲン	動詞	Das Buch liegt auf dem Tisch.	本がテーブルの上にある。	場所を示す（位置）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	legen			置く（横に）	レーゲン	動詞	Ich lege das Buch auf den Tisch.	テーブルの上に本を置く。	方向を示す（移動）。liegen（ある）⇔ legen（置く）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	stellen			置く（立てて）	シュテレン	動詞	Ich stelle die Flasche auf den Tisch.	テーブルの上にボトルを立てる。	stehen（立っている）⇔ stellen（立てる）	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	öffnen			開ける	エフネン	動詞	Bitte öffnen Sie das Fenster.	窓を開けてください。	規則動詞	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	schließen			閉める	シュリーセン	動詞	Bitte schließen Sie die Tür.	ドアを閉めてください。		4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	fehlen			欠けている・足りない	フェーレン	動詞	Was fehlt Ihnen?	どうされましたか？	3格を取る。医者での定型表現	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::4. 基本動詞	gehören			〜に属する	ゲヘーレン	動詞	Das gehört mir.	それは私のものです。	3格を取る: gehören + 3格	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Ich <b>lerne</b> Deutsch.	規則動詞の活用		私はドイツ語を勉強する。			Ich lerne Deutsch.		規則動詞: 語幹+語尾。ich -e, du -st, er/sie -t, wir -en	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Du <b>lernst</b> Deutsch.	規則動詞: du形		きみはドイツ語を勉強する。			Du lernst Deutsch.		du形は語幹+st: lernen → lernst	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Er <b>lernt</b> Deutsch.	規則動詞: er/sie形		彼はドイツ語を勉強する。			Er lernt Deutsch.		er/sie/es形は語幹+t: lernen → lernt	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Er <b>fährt</b> nach Berlin.	幹母音変化: a→ä		彼はベルリンへ行く。			Er fährt nach Berlin.		fahren: du fährst, er/sie fährt。a→äの変化	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Sie <b>liest</b> ein Buch.	幹母音変化: e→ie		彼女は本を読む。			Sie liest ein Buch.		lesen: du liest, er/sie liest。e→ieの変化	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Er <b>spricht</b> Deutsch.	幹母音変化: e→i		彼はドイツ語を話す。			Er spricht Deutsch.		sprechen: du sprichst, er/sie spricht。e→iの変化	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Ich <b>kann</b> Deutsch <b>sprechen</b>.	話法の助動詞		私はドイツ語を話せる。			Ich kann Deutsch sprechen.		話法の助動詞は2番目、本動詞（不定詞）は文末	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Du <b>musst</b> um 8 Uhr <b>aufstehen</b>.	話法の助動詞: müssen		きみは8時に起きなければならない。			Du musst um 8 Uhr aufstehen.		müssen + 不定詞。分離動詞は助動詞と使うと分離しない	4. 基本動詞		4._基本動詞
+Sentence	ドイツ語 A1::4. 基本動詞	Ich <b>möchte</b> einen Kaffee <b>bestellen</b>.	話法の助動詞: möchten		コーヒーを注文したいのですが。			Ich möchte einen Kaffee bestellen.		möchten は丁寧な「〜したい」。注文時に最もよく使う	4. 基本動詞		4._基本動詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	ich			私	イッヒ	代名詞			1人称単数	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	du			きみ（親称）	ドゥー	代名詞			2人称単数・親しい相手に	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	er			彼	エア	代名詞			3人称単数男性。男性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	sie			彼女	ズィー	代名詞			3人称単数女性。女性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	es			それ	エス	代名詞			3人称単数中性。中性名詞の代わりにも使う	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	wir			私たち	ヴィア	代名詞			1人称複数	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	ihr			きみたち	イーア	代名詞			2人称複数	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	sie			彼ら・彼女ら	ズィー	代名詞			3人称複数。小文字のsie	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::5. 人称代名詞	Sie			あなた（敬称）	ズィー	代名詞			常に大文字。単数でも複数でも使える。動詞はsie（複数）と同じ活用。	5. 人称代名詞		5._人称代名詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	was			何	ヴァス	疑問詞			Was ist das? = これは何ですか？	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wer			誰	ヴェーア	疑問詞			Wer ist das? = あれは誰ですか？	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wo			どこ	ヴォー	疑問詞			場所を聞く	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	woher			どこから	ヴォーヘア	疑問詞			出身を聞く: Woher kommen Sie?	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wohin			どこへ	ヴォーヒン	疑問詞			方向を聞く: Wohin gehen Sie?	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wann			いつ	ヴァン	疑問詞			Wann kommst du? = いつ来る？	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wie			どのように・どう	ヴィー	疑問詞			Wie heißen Sie? / Wie geht's?	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wie viel			どれくらい（量）	ヴィー フィール	疑問詞			不可算名詞に: Wie viel Geld?	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	wie viele			いくつ（数）	ヴィー フィーレ	疑問詞			可算名詞に: Wie viele Kinder?	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	warum			なぜ	ヴァルム	疑問詞			Warum lernst du Deutsch? = なぜドイツ語を学ぶの？	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::6. 疑問詞	welch-			どの	ヴェルヒ	疑問詞			性・格に応じて語尾変化: welcher/welche/welches	6. 疑問詞		6._疑問詞
+Sentence	ドイツ語 A1::6. 疑問詞	<b>Woher</b> kommst du?	W疑問文		どこの出身？			Woher kommst du?		W疑問文: 疑問詞が1番目、動詞が2番目、主語が3番目	6. 疑問詞		6._疑問詞
+Sentence	ドイツ語 A1::6. 疑問詞	<b>Was</b> kostet das?	W疑問文: was		これはいくらですか？			Was kostet das?		was = 何。動詞が2番目に来る	6. 疑問詞		6._疑問詞
+Sentence	ドイツ語 A1::6. 疑問詞	<b>Wann</b> fängt der Kurs an?	W疑問文 + 分離動詞		コースはいつ始まりますか？			Wann fängt der Kurs an?		疑問文でも分離動詞の前綴りは文末	6. 疑問詞		6._疑問詞
+Vocabulary	ドイツ語 A1::7. 否定表現	nicht			〜ない（動詞・形容詞の否定）	ニヒト	否定詞			Ich komme nicht. = 行きません。文末か動詞の前に置く	7. 否定表現		7._否定表現
+Vocabulary	ドイツ語 A1::7. 否定表現	kein			〜がない（名詞の否定）	カイン	否定詞			不定冠詞 ein の否定形。Ich habe kein Geld. = お金がない。性・格に応じて変化: kein/keine/keinen	7. 否定表現		7._否定表現
+Vocabulary	ドイツ語 A1::7. 否定表現	nichts			何も〜ない	ニヒツ	否定詞			Ich verstehe nichts. = 何もわかりません。	7. 否定表現		7._否定表現
+Vocabulary	ドイツ語 A1::7. 否定表現	niemand			誰も〜ない	ニーマント	否定詞			Niemand ist da. = 誰もいません。	7. 否定表現		7._否定表現
+Sentence	ドイツ語 A1::7. 否定表現	Ich trinke <b>keinen</b> Kaffee.	否定: kein (男性4格)		私はコーヒーを飲まない。			Ich trinke keinen Kaffee.		kein は名詞の否定。男性4格: keinen	7. 否定表現		7._否定表現
+Sentence	ドイツ語 A1::7. 否定表現	Das ist <b>nicht</b> richtig.	否定: nicht		それは正しくない。			Das ist nicht richtig.		nicht は形容詞・動詞の否定。否定する語の前に置く	7. 否定表現		7._否定表現
+Sentence	ドイツ語 A1::7. 否定表現	Ich habe <b>nichts</b> verstanden.	否定: nichts		何も分からなかった。			Ich habe nichts verstanden.		nichts = 何も〜ない	7. 否定表現		7._否定表現
+Vocabulary	ドイツ語 A1::8. 家族	Familie	die	die Familien	家族	ファミリエ	名詞			ドイツ語の名詞は必ず大文字で始まる。冠詞で性がわかる: der=男性, die=女性, das=中性	8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Vater	der	die Väter	父	ファーター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Mutter	die	die Mütter	母	ムッター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Eltern	die	(複数のみ)	両親	エルターン	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Sohn	der	die Söhne	息子	ゾーン	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Tochter	die	die Töchter	娘	トホター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Kind	das	die Kinder	子供	キント	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Bruder	der	die Brüder	兄弟	ブルーダー	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Schwester	die	die Schwestern	姉妹	シュヴェスター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Großvater	der	die Großväter	祖父	グロースファーター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Großmutter	die	die Großmütter	祖母	グロースムッター	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Mann	der	die Männer	夫・男性	マン	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Frau	die	die Frauen	妻・女性	フラウ	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Freund	der	die Freunde	友人（男）・彼氏	フロイント	名詞				8. 家族		8._家族
+Vocabulary	ドイツ語 A1::8. 家族	Freundin	die	die Freundinnen	友人（女）・彼女	フロインディン	名詞			多くの男性名詞に -in をつけると女性形になる: Freund → Freundin, Lehrer → Lehrerin	8. 家族		8._家族
+Vocabulary	ドイツ語 A1::9. 所有冠詞	mein			私の	マイン	所有冠詞			ich → mein。mein Vater, meine Mutter, mein Kind	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	dein			きみの	ダイン	所有冠詞			du → dein	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	sein			彼の・その（男性/中性）	ザイン	所有冠詞			er/es → sein	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	ihr			彼女の・その（女性）	イーア	所有冠詞			sie(単) → ihr	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	unser			私たちの	ウンザー	所有冠詞			wir → unser	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	euer			きみたちの	オイアー	所有冠詞			ihr → euer。euer の活用注意: eure（女性1格）	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	ihr			彼らの	イーア	所有冠詞			sie(複) → ihr	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::9. 所有冠詞	Ihr			あなたの（敬称）	イーア	所有冠詞			Sie → Ihr（大文字）。常に大文字で書く	9. 所有冠詞		9._所有冠詞
+Sentence	ドイツ語 A1::9. 所有冠詞	Das ist <b>mein</b> Bruder.	所有冠詞: mein (男性1格)		これは私の兄弟です。			Das ist mein Bruder.		mein = 私の。男性1格では語尾なし	9. 所有冠詞		9._所有冠詞
+Sentence	ドイツ語 A1::9. 所有冠詞	Wo ist <b>deine</b> Tasche?	所有冠詞: dein (女性1格)		きみのカバンはどこ？			Wo ist deine Tasche?		dein = きみの。女性1格: deine	9. 所有冠詞		9._所有冠詞
+Sentence	ドイツ語 A1::9. 所有冠詞	<b>Sein</b> Auto ist neu.	所有冠詞: sein (中性1格)		彼の車は新しい。			Sein Auto ist neu.		sein = 彼の。中性1格では語尾なし	9. 所有冠詞		9._所有冠詞
+Vocabulary	ドイツ語 A1::10. 職業	Beruf	der	die Berufe	職業	ベルーフ	名詞	Was sind Sie von Beruf?	ご職業は何ですか？		10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Arbeit	die	die Arbeiten	仕事	アルバイト	名詞	Ich gehe zur Arbeit.	仕事に行きます。		10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Lehrer	der	die Lehrer	教師（男）	レーラー	名詞	Er ist Lehrer.	彼は教師です。	女性形: die Lehrerin	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Student	der	die Studenten	大学生（男）	シュトゥデント	名詞	Ich bin Student.	私は大学生です。	女性形: die Studentin。n変化名詞	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Schüler	der	die Schüler	生徒（男）	シューラー	名詞			女性形: die Schülerin	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Chef	der	die Chefs	上司	シェフ	名詞			女性形: die Chefin	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Kollege	der	die Kollegen	同僚（男）	コレーゲ	名詞			女性形: die Kollegin。n変化名詞	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Kunde	der	die Kunden	顧客（男）	クンデ	名詞			女性形: die Kundin。n変化名詞	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Beamte	der	die Beamten	公務員（男）	ベアムテ	名詞			形容詞変化名詞。女性形: die Beamtin	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Verkäufer	der	die Verkäufer	販売員（男）	フェアコイファー	名詞			女性形: die Verkäuferin	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Hausfrau	die	die Hausfrauen	主婦	ハウスフラウ	名詞				10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Job	der	die Jobs	仕事（アルバイトなど）	ジョブ	名詞			カジュアルな「仕事」	10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Stelle	die	die Stellen	職・ポスト	シュテレ	名詞	Ich suche eine Stelle.	仕事を探しています。		10. 職業		10._職業
+Vocabulary	ドイツ語 A1::10. 職業	Firma	die	die Firmen	会社	フィルマ	名詞	Ich arbeite bei einer Firma.	ある会社で働いています。		10. 職業		10._職業
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Brot	das	die Brote	パン	ブロート	名詞	Ich kaufe Brot.	パンを買います。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Brötchen	das	die Brötchen	小型パン・ロールパン	ブレートヒェン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Butter	die		バター	ブッター	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Käse	der		チーズ	ケーゼ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Wurst	die	die Würste	ソーセージ	ヴルスト	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Ei	das	die Eier	卵	アイ	名詞	Ich esse ein Ei.	卵を1つ食べます。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Fleisch	das		肉	フライシュ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Fisch	der	die Fische	魚	フィッシュ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Reis	der		お米	ライス	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Nudeln	die	(複数形)	パスタ・麺	ヌーデルン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Kartoffel	die	die Kartoffeln	じゃがいも	カルトッフェル	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Gemüse	das		野菜	ゲミューゼ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Obst	das		果物	オープスト	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Apfel	der	die Äpfel	りんご	アプフェル	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Suppe	die	die Suppen	スープ	ズッペ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Salat	der	die Salate	サラダ	ザラート	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Kuchen	der	die Kuchen	ケーキ	クーヘン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Wasser	das		水	ヴァッサー	名詞	Ein Glas Wasser, bitte.	水を一杯ください。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Kaffee	der		コーヒー	カフェー	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Tee	der	die Tees	お茶	テー	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Milch	die		牛乳	ミルヒ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Saft	der	die Säfte	ジュース	ザフト	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Bier	das	die Biere	ビール	ビーア	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Wein	der	die Weine	ワイン	ヴァイン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Banane	die	die Bananen	バナナ	バナーネ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Birne	die	die Birnen	梨	ビルネ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Tomate	die	die Tomaten	トマト	トマーテ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Salz	das		塩	ザルツ	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Öl	das	die Öle	油	エール	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Hähnchen	das	die Hähnchen	鶏肉	ヘーンヒェン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Schinken	der	die Schinken	ハム	シンケン	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Getränk	das	die Getränke	飲み物	ゲトレンク	名詞				11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Flasche	die	die Flaschen	ボトル	フラッシェ	名詞	Eine Flasche Wasser, bitte.	水を1本ください。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Glas	das	die Gläser	グラス・コップ	グラース	名詞	Ein Glas Bier, bitte.	ビールを一杯ください。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	Speisekarte	die	die Speisekarten	メニュー	シュパイゼカルテ	名詞	Die Speisekarte, bitte.	メニューをください。		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	kosten			（値段が）かかる	コステン	動詞	Was kostet das?	これはいくらですか？		11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	schmecken			味がする・おいしい	シュメッケン	動詞	Es schmeckt gut.	おいしいです。	3格を取る: Es schmeckt mir.	11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::11. 食べ物・飲み物	bestellen			注文する	ベシュテレン	動詞	Ich möchte bestellen.	注文したいのですが。		11. 食べ物・飲み物		11._食べ物・飲み物
+Sentence	ドイツ語 A1::11. 食べ物・飲み物	Ich kaufe <b>den</b> Kuchen.	男性4格: der→den		私はそのケーキを買う。			Ich kaufe den Kuchen.		男性名詞だけ1格→4格で冠詞が変わる: der→den	11. 食べ物・飲み物		11._食べ物・飲み物
+Sentence	ドイツ語 A1::11. 食べ物・飲み物	Er trinkt <b>einen</b> Kaffee.	男性4格: ein→einen		彼はコーヒーを一杯飲む。			Er trinkt einen Kaffee.		不定冠詞も男性4格: ein→einen	11. 食べ物・飲み物		11._食べ物・飲み物
+Sentence	ドイツ語 A1::11. 食べ物・飲み物	Sie isst <b>das</b> Brot.	中性4格: 変化なし		彼女はそのパンを食べる。			Sie isst das Brot.		中性名詞は4格でも冠詞が変わらない: das→das	11. 食べ物・飲み物		11._食べ物・飲み物
+Sentence	ドイツ語 A1::11. 食べ物・飲み物	Wir brauchen <b>die</b> Kartoffeln.	複数4格: 変化なし		私たちはそのジャガイモが必要だ。			Wir brauchen die Kartoffeln.		複数も4格で冠詞が変わらない: die→die	11. 食べ物・飲み物		11._食べ物・飲み物
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	gut			良い	グート	形容詞	Sehr gut!	とても良い！	反対: schlecht	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	schlecht			悪い	シュレヒト	形容詞	Das Wetter ist schlecht.	天気が悪い。	反対: gut	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	groß			大きい・背が高い	グロース	形容詞	Das Haus ist groß.	その家は大きい。	反対: klein	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	klein			小さい	クライン	形容詞	Das Kind ist klein.	その子供は小さい。	反対: groß	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	neu			新しい	ノイ	形容詞	Das ist mein neues Auto.	これは私の新しい車です。	反対: alt	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	alt			古い・年をとった	アルト	形容詞	Er ist alt.	彼は年をとっている。	反対: neu / jung	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	jung			若い	ユング	形容詞	Sie ist jung.	彼女は若い。	反対: alt	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	schön			美しい・素敵な	シェーン	形容詞	Das ist schön!	素敵ですね！		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	kalt			寒い・冷たい	カルト	形容詞	Es ist kalt.	寒いです。	反対: warm / heiß	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	warm			暖かい	ヴァルム	形容詞	Es ist warm.	暖かいです。	反対: kalt	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	heiß			暑い・熱い	ハイス	形容詞	Der Kaffee ist heiß.	コーヒーが熱い。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	schnell			速い	シュネル	形容詞	Das Auto ist schnell.	その車は速い。	反対: langsam	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	langsam			遅い	ラングザム	形容詞	Bitte sprechen Sie langsam.	ゆっくり話してください。	反対: schnell	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	teuer			高い（値段）	トイアー	形容詞	Das ist zu teuer.	高すぎます。	反対: billig / günstig	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	billig			安い	ビリッヒ	形容詞			反対: teuer。günstig の方が上品な言い方	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	richtig			正しい	リヒティッヒ	形容詞	Das ist richtig.	それは正しい。	反対: falsch	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	falsch			間違った	ファルシュ	形容詞	Das ist falsch.	それは間違いです。	反対: richtig	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	lecker			おいしい	レッカー	形容詞	Das Essen ist lecker.	料理がおいしい。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	müde			疲れた	ミューデ	形容詞	Ich bin müde.	疲れています。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	hungrig			お腹がすいた	フングリッヒ	形容詞	Ich bin hungrig.	お腹がすいています。	Ich habe Hunger. のほうがよく使う	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	fertig			準備ができた・終わった	フェルティッヒ	形容詞	Ich bin fertig.	終わりました。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	böse			怒った・意地悪な	ベーゼ	形容詞	Er ist böse.	彼は怒っている。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	kaputt			壊れた	カプット	形容詞	Das Auto ist kaputt.	車が壊れている。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	kurz			短い	クルツ	形容詞	Der Weg ist kurz.	道は短い。	反対: lang	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	lang			長い	ラング	形容詞	Der Film ist lang.	映画が長い。	反対: kurz	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	laut			うるさい	ラウト	形容詞	Die Musik ist laut.	音楽がうるさい。	反対: leise	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	leise			静かな（音が小さい）	ライゼ	形容詞	Bitte sprechen Sie leise.	静かに話してください。	反対: laut	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	ruhig			静かな・落ち着いた	ルーイッヒ	形容詞	Die Straße ist ruhig.	通りが静かだ。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	hoch			高い（高さ）	ホーホ	形容詞	Das Haus ist hoch.	その家は高い。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	hell			明るい	ヘル	形容詞	Das Zimmer ist hell.	部屋が明るい。	反対: dunkel	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	schwer			重い・難しい	シュヴェーア	形容詞	Die Tasche ist schwer.	カバンが重い。	反対: leicht	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	leicht			軽い・簡単な	ライヒト	形容詞	Die Aufgabe ist leicht.	課題は簡単です。	反対: schwer	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	frei			自由な・空いている	フライ	形容詞	Ist der Platz frei?	この席は空いていますか？		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	wichtig			重要な	ヴィヒティッヒ	形容詞	Das ist sehr wichtig.	それはとても重要です。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	lustig			面白い・楽しい	ルスティッヒ	形容詞	Der Film ist lustig.	映画が面白い。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	ledig			独身の	レーディッヒ	形容詞	Ich bin ledig.	独身です。	反対: verheiratet	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	verheiratet			結婚している	フェアハイラーテット	形容詞	Sind Sie verheiratet?	結婚されていますか？	反対: ledig	12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	normal			普通の	ノルマール	形容詞	Das ist normal.	それは普通です。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	einfach			簡単な	アインファッハ	形容詞	Das ist einfach.	それは簡単です。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	glücklich			幸せな	グリュックリッヒ	形容詞	Ich bin glücklich.	幸せです。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::12. 形容詞・副詞	bekannt			有名な・知られた	ベカント	形容詞	Er ist sehr bekannt.	彼はとても有名です。		12. 形容詞・副詞		12._形容詞・副詞
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	aber			しかし	アーバー	接続詞	Ich bin müde, aber ich arbeite.	疲れているが、働く。	並列接続詞（語順変化なし）	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	also			だから・つまり	アルゾー	副詞	Also, was machen wir?	で、何する？	文頭で倒置を起こす	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	auch			〜も	アウホ	副詞	Ich komme auch.	私も行きます。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	dann			それから・そのとき	ダン	副詞	Dann gehen wir.	それじゃ行こう。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	denn			なぜなら	デン	接続詞	Ich bleibe, denn ich bin müde.	残る、なぜなら疲れているから。	並列接続詞（語順変化なし）	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	noch			まだ	ノッホ	副詞	Ich bin noch müde.	まだ疲れている。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	nur			〜だけ	ヌーア	副詞	Ich habe nur fünf Euro.	5ユーロしかない。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	schon			もう・すでに	ションー	副詞	Es ist schon spät.	もう遅い。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	sehr			とても	ゼーア	副詞	Sehr gut!	とてもいい！		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	so			そのように	ゾー	副詞	So geht das.	こうやるんだよ。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	und			そして	ウント	接続詞	Ich lerne und arbeite.	勉強して、働く。	並列接続詞	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	oder			または	オーダー	接続詞	Kaffee oder Tee?	コーヒーそれとも紅茶？	並列接続詞	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	bis			〜まで	ビス	前置詞/接続詞	Bis morgen!	また明日！		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	seit			〜以来	ザイト	前置詞	Ich wohne seit zwei Jahren hier.	2年前からここに住んでいる。	3格を取る	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	da			そこに・〜だから	ダー	副詞/接続詞	Da ist er.	そこにいるよ。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	mehr			もっと	メーア	副詞	Ich brauche mehr Zeit.	もっと時間が必要です。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	wenig			少ない	ヴェーニッヒ	副詞	Ich habe wenig Geld.	お金が少ない。	反対: viel	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	viel			多い・たくさん	フィール	副詞	Viel Spaß!	楽しんで！	反対: wenig	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	gern(e)			好んで	ゲルン(ゲルネ)	副詞	Ich lese gern.	読書が好きです。	動詞 + gern = 〜するのが好き	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	sofort			すぐに	ゾフォルト	副詞	Ich komme sofort.	すぐ行きます。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	bald			まもなく	バルト	副詞	Bis bald!	またね！		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	gleich			すぐに・同じ	グライヒ	副詞	Ich komme gleich.	すぐ行きます。		13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	zusammen			一緒に	ツザメン	副詞	Wir lernen zusammen.	一緒に勉強しよう。	反対: allein	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	allein			一人で	アライン	副詞	Ich wohne allein.	一人で住んでいる。	反対: zusammen	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	man			人は（不定代名詞）	マン	代名詞	Man spricht hier Deutsch.	ここではドイツ語を話す。	3人称単数と同じ活用	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::13. 接続詞・小さい言葉	bisschen			少し	ビスヒェン	副詞	Ein bisschen, bitte.	少しお願いします。	ein bisschen = 少し	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Sentence	ドイツ語 A1::13. 接続詞・小さい言葉	<b>Morgen</b> lerne <b>ich</b> Deutsch.	V2語順: 倒置		明日、私はドイツ語を勉強する。			Morgen lerne ich Deutsch.		時間が文頭→動詞2番目→主語3番目（倒置）	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Sentence	ドイツ語 A1::13. 接続詞・小さい言葉	Ich komme nicht, <b>denn</b> ich bin krank.	接続詞: denn		私は行かない、なぜなら病気だから。			Ich komme nicht, denn ich bin krank.		denn（なぜなら）は語順を変えない並列接続詞	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Sentence	ドイツ語 A1::13. 接続詞・小さい言葉	Er hat Zeit, <b>also</b> muss er helfen.	接続詞: also		彼は時間がある、だから手伝わなければならない。			Er hat Zeit, also muss er helfen.		also（だから）は副詞、後ろで倒置が起きる	13. 接続詞・小さい言葉		13._接続詞・小さい言葉
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Montag	der		月曜日	モンターク	名詞			曜日はすべて男性名詞（der）。am Montag = 月曜日に	14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Dienstag	der		火曜日	ディーンスターク	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Mittwoch	der		水曜日	ミットヴォッホ	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Donnerstag	der		木曜日	ドナースターク	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Freitag	der		金曜日	フライターク	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Samstag	der		土曜日	ザムスターク	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Sonntag	der		日曜日	ゾンターク	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Januar	der		1月	ヤヌアー	名詞			月はすべて男性名詞。im Januar = 1月に（im = in dem）	14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Februar	der		2月	フェーブルアー	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	März	der		3月	メルツ	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	April	der		4月	アプリル	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Mai	der		5月	マイ	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Juni	der		6月	ユーニ	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Juli	der		7月	ユーリ	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	August	der		8月	アウグスト	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	September	der		9月	ゼプテンバー	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Oktober	der		10月	オクトーバー	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	November	der		11月	ノヴェンバー	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	Dezember	der		12月	デツェンバー	名詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	heute			今日	ホイテ	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	morgen			明日	モルゲン	副詞			der Morgen（朝）と区別！小文字=明日、大文字=朝	14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	gestern			昨日	ゲスターン	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	jetzt			今	イェッツト	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	immer			いつも	イマー	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	oft			よく・しばしば	オフト	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	manchmal			時々	マンヒマル	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	nie			一度も〜ない	ニー	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	früh			早い	フリュー	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::14. 時間・曜日・月	spät			遅い	シュペート	副詞				14. 時間・曜日・月		14._時間・曜日・月
+Phrase	ドイツ語 A1::14. 時間・曜日・月	Wie spät ist es?			何時ですか？	ヴィー シュペート イスト エス				時間を聞く定型表現	14. 時間・曜日・月		14._時間・曜日・月
+Phrase	ドイツ語 A1::14. 時間・曜日・月	Es ist drei Uhr.			3時です。	エス イスト ドライ ウーア				Uhr = 時。数字 + Uhr で時刻を表す	14. 時間・曜日・月		14._時間・曜日・月
+Phrase	ドイツ語 A1::14. 時間・曜日・月	Um acht Uhr.			8時に。	ウム アハト ウーア				um + 時刻 = 〜時に	14. 時間・曜日・月		14._時間・曜日・月
+Sentence	ドイツ語 A1::14. 時間・曜日・月	<b>Am</b> Montag gehe ich schwimmen.	時間表現: am + 曜日		月曜日に泳ぎに行く。			Am Montag gehe ich schwimmen.		am = an dem。曜日には am を使う	14. 時間・曜日・月		14._時間・曜日・月
+Sentence	ドイツ語 A1::14. 時間・曜日・月	<b>Im</b> Januar ist es kalt.	時間表現: im + 月		1月は寒い。			Im Januar ist es kalt.		im = in dem。月には im を使う	14. 時間・曜日・月		14._時間・曜日・月
+Sentence	ドイツ語 A1::14. 時間・曜日・月	<b>Um</b> 8 Uhr fängt die Schule an.	時間表現: um + 時刻		8時に学校が始まる。			Um 8 Uhr fängt die Schule an.		um + 時刻 = 〜時に	14. 時間・曜日・月		14._時間・曜日・月
+Vocabulary	ドイツ語 A1::15. 日常生活	aufstehen			起きる	アウフシュテーエン	分離動詞	Ich stehe um 7 Uhr auf.	7時に起きます。	分離動詞: auf|stehen。定動詞文では前綴りが文末に。	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	frühstücken			朝食を食べる	フリューシュトゥッケン	動詞	Ich frühstücke um 8 Uhr.	8時に朝食を食べます。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	anfangen			始める・始まる	アンファンゲン	分離動詞	Die Arbeit fängt um 9 Uhr an.	仕事は9時に始まります。	分離動詞: an|fangen。幹母音変化: du fängst an	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	aufhören			やめる・終わる	アウフヘーレン	分離動詞	Ich höre um 18 Uhr auf.	18時に仕事を終えます。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	einkaufen			買い物をする	アインカウフェン	分離動詞	Ich kaufe im Supermarkt ein.	スーパーで買い物します。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	fernsehen			テレビを見る	フェルンゼーエン	分離動詞	Ich sehe abends fern.	夕方テレビを見ます。	fern|sehen: du siehst fern	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	anrufen			電話する	アンルーフェン	分離動詞	Ich rufe dich morgen an.	明日電話するね。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	duschen			シャワーを浴びる	ドゥッシェン	動詞	Ich dusche morgens.	朝シャワーを浴びます。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	putzen			掃除する	プッツェン	動詞	Ich putze die Wohnung.	部屋を掃除します。	Zähne putzen = 歯を磨く	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	waschen			洗う	ヴァッシェン	動詞	Ich wasche die Wäsche.	洗濯をします。	幹母音変化: du wäschst。sich waschen = 体を洗う	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	Frühstück	das		朝食	フリューシュトゥック	名詞	Was gibt es zum Frühstück?	朝食は何がありますか？		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	Hausaufgabe	die	die Hausaufgaben	宿題	ハウスアウフガーベ	名詞	Ich mache meine Hausaufgaben.	宿題をします。		15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::15. 日常生活	Pause	die	die Pausen	休憩	パウゼ	名詞	Wir machen Pause.	休憩します。		15. 日常生活		15._日常生活
+Sentence	ドイツ語 A1::15. 日常生活	Ich <b>stehe</b> um 7 Uhr <b>auf</b>.	分離動詞: aufstehen		私は7時に起きる。			Ich stehe um 7 Uhr auf.		分離動詞: 定動詞文では前綴りが文末へ移動する	15. 日常生活		15._日常生活
+Sentence	ドイツ語 A1::15. 日常生活	Er <b>kauft</b> im Supermarkt <b>ein</b>.	分離動詞: einkaufen		彼はスーパーで買い物する。			Er kauft im Supermarkt ein.		ein|kaufen: 前綴り ein が文末へ	15. 日常生活		15._日常生活
+Sentence	ドイツ語 A1::15. 日常生活	Ich muss jetzt <b>aufstehen</b>.	分離動詞 + 助動詞		私は今起きなければならない。			Ich muss jetzt aufstehen.		助動詞があると分離しない: muss aufstehen	15. 日常生活		15._日常生活
+Vocabulary	ドイツ語 A1::16. 住居・家具	Bad	das	die Bäder	浴室	バート	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Bett	das	die Betten	ベッド	ベット	名詞	Ich liege im Bett.	ベッドに横になっている。		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Küche	die	die Küchen	台所	キュッヒェ	名詞	Ich koche in der Küche.	台所で料理する。		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Möbel	die	(複数のみ)	家具	メーベル	名詞			常に複数形で使う	16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Sofa	das	die Sofas	ソファ	ゾーファ	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Schrank	der	die Schränke	戸棚・クローゼット	シュランク	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Schlüssel	der	die Schlüssel	鍵	シュリュッセル	名詞	Wo ist mein Schlüssel?	私の鍵はどこ？		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Treppe	die	die Treppen	階段	トレッペ	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Stock	der	die Stockwerke	階	シュトック	名詞	Im ersten Stock.	2階に。	1. Stock = 日本の2階	16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Balkon	der	die Balkone	バルコニー	バルコン	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Garten	der	die Gärten	庭	ガルテン	名詞	Wir sitzen im Garten.	庭に座っている。		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Herd	der	die Herde	コンロ	ヘルト	名詞				16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Kühlschrank	der	die Kühlschränke	冷蔵庫	キュールシュランク	名詞			kühl（冷たい）+ Schrank（棚）	16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Miete	die	die Mieten	家賃	ミーテ	名詞	Die Miete ist teuer.	家賃が高い。		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::16. 住居・家具	Toilette	die	die Toiletten	トイレ	トアレッテ	名詞	Wo ist die Toilette?	トイレはどこですか？		16. 住居・家具		16._住居・家具
+Vocabulary	ドイツ語 A1::17. 場所・方向	Haus	das	die Häuser	家	ハウス	名詞	Ich bin zu Hause.	家にいます。	zu Hause = 家に（場所）/ nach Hause = 家へ（方向）	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Wohnung	die	die Wohnungen	住居・アパート	ヴォーヌング	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Straße	die	die Straßen	通り・道	シュトラーセ	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Stadt	die	die Städte	街・都市	シュタット	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Schule	die	die Schulen	学校	シューレ	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Universität	die	die Universitäten	大学	ウニヴェルズィテート	名詞			略: Uni	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Krankenhaus	das	die Krankenhäuser	病院	クランケンハウス	名詞			krank（病気）+ Haus（家）	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Supermarkt	der	die Supermärkte	スーパー	ズーパーマルクト	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Bahnhof	der	die Bahnhöfe	駅	バーンホーフ	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Flughafen	der	die Flughäfen	空港	フルークハーフェン	名詞			fliegen（飛ぶ）+ Hafen（港）	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Restaurant	das	die Restaurants	レストラン	レストラン	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Arzt	der	die Ärzte	医者	アルツト	名詞	Ich gehe zum Arzt.	医者に行きます。	zum = zu dem。女性形: die Ärztin	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Apotheke	die	die Apotheken	薬局	アポテーケ	名詞			ドイツでは薬局でしか薬が買えない	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Post	die		郵便局	ポスト	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Bank	die	die Banken	銀行	バンク	名詞				17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Ecke	die	die Ecken	角	エッケ	名詞	An der Ecke.	角のところに。		17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Eingang	der	die Eingänge	入口	アインガング	名詞			反対: Ausgang	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Ausgang	der	die Ausgänge	出口	アウスガング	名詞			反対: Eingang	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	Haltestelle	die	die Haltestellen	停留所	ハルテシュテレ	名詞	Wo ist die Haltestelle?	停留所はどこですか？	halten（止まる）+ Stelle（場所）	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	oben			上に	オーベン	副詞			反対: unten	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	unten			下に	ウンテン	副詞			反対: oben	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	hinten			後ろに	ヒンテン	副詞			反対: vorn(e)	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::17. 場所・方向	weit			遠い	ヴァイト	副詞	Ist es weit?	遠いですか？		17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	links			左	リンクス					17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	rechts			右	レヒツ					17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	geradeaus			まっすぐ	ゲラーデアウス					17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	hier			ここ	ヒーア					17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	dort			あそこ	ドルト					17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	Wo ist ...?			…はどこですか？	ヴォー イスト				場所を聞く基本表現	17. 場所・方向		17._場所・方向
+Phrase	ドイツ語 A1::17. 場所・方向	Wie komme ich zum Bahnhof?			駅にはどう行けばいいですか？	ヴィー コメ イッヒ ツム バーンホーフ				zum = zu dem（男性/中性3格）、zur = zu der（女性3格）	17. 場所・方向		17._場所・方向
+Vocabulary	ドイツ語 A1::18. 買い物・服	Geld	das		お金	ゲルト	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Euro	der	die Euro(s)	ユーロ	オイロ	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Cent	der	die Cent(s)	セント	ツェント	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Geschäft	das	die Geschäfte	お店	ゲシェフト	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Preis	der	die Preise	値段	プライス	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Kasse	die	die Kassen	レジ	カッセ	名詞	Bitte zahlen Sie an der Kasse.	レジでお支払いください。		18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Schuh	der	die Schuhe	靴	シュー	名詞	Die Schuhe sind schön.	その靴は素敵です。		18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Jacke	die	die Jacken	ジャケット	ヤッケ	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Kleidung	die		衣服	クライドゥング	名詞			不可算名詞	18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Tasche	die	die Taschen	カバン・袋	タッシェ	名詞				18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Größe	die	die Größen	サイズ	グレーセ	名詞	Welche Größe haben Sie?	サイズはいくつですか？		18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	günstig			お手頃な	ギュンスティッヒ	形容詞	Das ist günstig.	お手頃ですね。	billig より上品な言い方	18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	Angebot	das	die Angebote	特売・オファー	アンゲボート	名詞	Das Angebot ist gut.	そのオファーはいいですね。		18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	bezahlen			支払う	ベツァーレン	動詞	Ich möchte bezahlen.	お会計をお願いします。		18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::18. 買い物・服	gefallen			気に入る	ゲファレン	動詞	Das gefällt mir.	気に入りました。	3格を取る: es gefällt mir/dir/ihm	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Was kostet das?			これはいくらですか？	ヴァス コステット ダス				kosten = （値段が）かかる	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Wie viel kostet das?			いくらですか？	ヴィー フィール コステット ダス				wie viel = どれくらい	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Das kostet fünf Euro.			5ユーロです。	ダス コステット フュンフ オイロ					18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Ich hätte gern ...			…をいただきたいのですが	イッヒ ヘッテ ゲルン				買い物やレストランでの丁寧な注文表現	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Haben Sie ...?			…はありますか？	ハーベン ズィー					18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Ich nehme das.			これにします。	イッヒ ネーメ ダス				nehmen = 取る（du nimmst, er nimmt）	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Die Rechnung, bitte.			お会計をお願いします。	ディー レヒヌング ビッテ				レストランで使う	18. 買い物・服		18._買い物・服
+Phrase	ドイツ語 A1::18. 買い物・服	Kann ich mit Karte zahlen?			カードで払えますか？	カン イッヒ ミット カルテ ツァーレン				zahlen = 支払う	18. 買い物・服		18._買い物・服
+Vocabulary	ドイツ語 A1::19. 色	rot			赤	ロート	形容詞			述語としては無変化: Das Auto ist rot. 名詞の前では格変化する: ein rotes Auto	19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	blau			青	ブラウ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	grün			緑	グリューン	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	gelb			黄色	ゲルプ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	weiß			白	ヴァイス	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	schwarz			黒	シュヴァルツ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	grau			灰色	グラウ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	braun			茶色	ブラウン	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	orange			オレンジ	オランジュ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	rosa			ピンク	ローザ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::19. 色	lila			紫	リラ	形容詞				19. 色		19._色
+Vocabulary	ドイツ語 A1::20. 前置詞	in			〜の中に	イン	前置詞	Ich bin in der Schule.	学校にいます。	3格（場所: どこに？）と4格（方向: どこへ？）の両方を取る「交替前置詞」	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	auf			〜の上に	アウフ	前置詞	Das Buch liegt auf dem Tisch.	本がテーブルの上にある。	交替前置詞	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	an			〜のそばに・〜に接して	アン	前置詞	Das Bild hängt an der Wand.	絵が壁にかかっている。	交替前置詞	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	mit			〜と一緒に・〜で	ミット	前置詞	Ich fahre mit dem Bus.	バスで行きます。	常に3格を取る。mit dem = 男性/中性3格	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	von			〜から・〜の	フォン	前置詞	Ich komme von der Arbeit.	仕事から帰ってきた。	常に3格	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	zu			〜へ（人・場所）	ツー	前置詞	Ich gehe zum Arzt.	医者に行きます。	常に3格。zum = zu dem, zur = zu der	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	nach			〜へ（国・都市）	ナーハ	前置詞	Ich fliege nach Japan.	日本に飛びます。	冠詞なしの地名に使う。nach Hause = 家へ	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	aus			〜から（出身・出る）	アウス	前置詞	Ich komme aus Japan.	日本出身です。	常に3格	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	für			〜のために	フュア	前置詞	Das ist für dich.	これは君のためだよ。	常に4格	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::20. 前置詞	um			〜時に・〜のまわりに	ウム	前置詞	Um 8 Uhr.	8時に。	常に4格	20. 前置詞		20._前置詞
+Sentence	ドイツ語 A1::20. 前置詞	Ich bin <b>in der</b> Schule.	前置詞 in + 3格 (場所)		私は学校にいる。			Ich bin in der Schule.		in + 3格 = 〜の中にいる（場所・Wo?）。der = 女性3格	20. 前置詞		20._前置詞
+Sentence	ドイツ語 A1::20. 前置詞	Ich gehe <b>in die</b> Schule.	前置詞 in + 4格 (方向)		私は学校に行く。			Ich gehe in die Schule.		in + 4格 = 〜の中へ（方向・Wohin?）。die = 女性4格	20. 前置詞		20._前置詞
+Sentence	ドイツ語 A1::20. 前置詞	Er fährt <b>mit dem</b> Bus.	前置詞 mit + 3格		彼はバスで行く。			Er fährt mit dem Bus.		mit は常に3格を取る。dem = 男性3格	20. 前置詞		20._前置詞
+Sentence	ドイツ語 A1::20. 前置詞	Das Buch liegt <b>auf dem</b> Tisch.	前置詞 auf + 3格 (場所)		本がテーブルの上にある。			Das Buch liegt auf dem Tisch.		auf + 3格 = 〜の上に（場所）。dem = 男性3格	20. 前置詞		20._前置詞
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	schwimmen			泳ぐ	シュヴィメン	動詞	Ich gehe schwimmen.	泳ぎに行きます。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Schwimmbad	das	die Schwimmbäder	プール	シュヴィムバート	名詞	Wir gehen ins Schwimmbad.	プールに行きます。	ins = in das	21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	tanzen			踊る	タンツェン	動詞	Ich tanze gern.	踊るのが好きです。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	wandern			ハイキングする	ヴァンダーン	動詞	Wir wandern in den Bergen.	山でハイキングする。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Fußball	der		サッカー	フースバル	名詞	Ich spiele Fußball.	サッカーをします。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	lachen			笑う	ラッヘン	動詞	Die Kinder lachen.	子供たちが笑っている。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Lied	das	die Lieder	歌	リート	名詞	Das Lied ist schön.	その歌はきれいだ。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Kino	das	die Kinos	映画館	キーノ	名詞	Wir gehen ins Kino.	映画館に行きます。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Disco	die	die Discos	ディスコ	ディスコ	名詞				21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Foto	das	die Fotos	写真	フォート	名詞	Ich mache ein Foto.	写真を撮ります。		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Verein	der	die Vereine	クラブ・協会	フェアアイン	名詞			ドイツでは地域のVereinが生活の一部	21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Freizeit	die		自由時間	フライツァイト	名詞	Was machst du in der Freizeit?	自由時間に何をする？	frei（自由な）+ Zeit（時間）	21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Sport	der		スポーツ	シュポルト	名詞	Ich mache Sport.	スポーツをします。	Sport machen / Sport treiben	21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::21. 趣味・自由時間	Hobby	das	die Hobbys	趣味	ホビー	名詞	Was ist dein Hobby?	趣味は何ですか？		21. 趣味・自由時間		21._趣味・自由時間
+Vocabulary	ドイツ語 A1::22. 天気	Wetter	das		天気	ヴェッター	名詞				22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	Sonne	die		太陽	ゾネ	名詞				22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	Regen	der		雨	レーゲン	名詞				22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	Schnee	der		雪	シュネー	名詞				22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	Wind	der	die Winde	風	ヴィント	名詞				22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	Grad	der		度	グラート	名詞	Es ist 30 Grad.	30度です。		22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	scheinen			照る・〜のようだ	シャイネン	動詞	Die Sonne scheint.	太陽が照っている。		22. 天気		22._天気
+Vocabulary	ドイツ語 A1::22. 天気	regnen			雨が降る	レグネン	動詞	Es regnet.	雨が降っている。	非人称動詞: 主語は常にes	22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Wie ist das Wetter?			天気はどうですか？	ヴィー イスト ダス ヴェッター					22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Es regnet.			雨が降っています。	エス レグネト				regnen = 雨が降る。非人称主語 es	22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Es schneit.			雪が降っています。	エス シュナイト				schneien = 雪が降る	22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Die Sonne scheint.			太陽が照っています。	ディー ゾネ シャイント					22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Es ist bewölkt.			曇っています。	エス イスト ベヴェルクト					22. 天気		22._天気
+Phrase	ドイツ語 A1::22. 天気	Es ist windig.			風が強いです。	エス イスト ヴィンディッヒ					22. 天気		22._天気
+Vocabulary	ドイツ語 A1::23. 体・健康	Kopf	der	die Köpfe	頭	コプフ	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Auge	das	die Augen	目	アウゲ	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Ohr	das	die Ohren	耳	オーア	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Nase	die	die Nasen	鼻	ナーゼ	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Mund	der	die Münder	口	ムント	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Hand	die	die Hände	手	ハント	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Fuß	der	die Füße	足	フース	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Bauch	der	die Bäuche	お腹	バウフ	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Rücken	der	die Rücken	背中	リュッケン	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Bein	das	die Beine	脚	バイン	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Arm	der	die Arme	腕	アルム	名詞				23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Haar	das	die Haare	髪の毛	ハーア	名詞			通常複数形で使う: die Haare	23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Doktor	der	die Doktoren	博士・医師	ドクトア	名詞			呼称として: Herr Doktor	23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Praxis	die	die Praxen	診療所	プラクシス	名詞	Ich gehe in die Praxis.	診療所に行きます。		23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::23. 体・健康	Termin	der	die Termine	予約	テルミン	名詞	Ich habe einen Termin.	予約があります。		23. 体・健康		23._体・健康
+Phrase	ドイツ語 A1::23. 体・健康	Ich bin krank.			病気です。	イッヒ ビン クランク				krank = 病気の	23. 体・健康		23._体・健康
+Phrase	ドイツ語 A1::23. 体・健康	Ich habe Kopfschmerzen.			頭が痛いです。	イッヒ ハーベ コプフシュメルツェン				Schmerzen = 痛み。体の部位 + schmerzen: Bauchschmerzen（腹痛）	23. 体・健康		23._体・健康
+Phrase	ドイツ語 A1::23. 体・健康	Ich habe Fieber.			熱があります。	イッヒ ハーベ フィーバー					23. 体・健康		23._体・健康
+Phrase	ドイツ語 A1::23. 体・健康	Ich brauche einen Arzt.			医者が必要です。	イッヒ ブラウヘ アイネン アルツト				einen = 不定冠詞4格（男性）。brauchen は4格を取る	23. 体・健康		23._体・健康
+Phrase	ドイツ語 A1::23. 体・健康	Gute Besserung!			お大事に！	グーテ ベッサルング				病気の人への定型表現	23. 体・健康		23._体・健康
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Fahrkarte	die	die Fahrkarten	切符	ファールカルテ	名詞	Ich kaufe eine Fahrkarte.	切符を買います。	fahren（乗る）+ Karte（カード）	24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Fahrrad	das	die Fahrräder	自転車	ファールラート	名詞	Ich fahre mit dem Fahrrad.	自転車で行きます。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Flugzeug	das	die Flugzeuge	飛行機	フルークツォイク	名詞			Flug（飛行）+ Zeug（もの）	24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Taxi	das	die Taxis	タクシー	タクシー	名詞	Ich nehme ein Taxi.	タクシーに乗ります。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	S-Bahn	die	die S-Bahnen	近郊電車	エスバーン	名詞			S = Schnell（速い）	24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Hotel	das	die Hotels	ホテル	ホテル	名詞	Ich suche ein Hotel.	ホテルを探しています。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Koffer	der	die Koffer	スーツケース	コッファー	名詞	Ich packe meinen Koffer.	スーツケースを詰めます。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Gepäck	das		荷物	ゲペック	名詞			不可算名詞	24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Reise	die	die Reisen	旅行	ライゼ	名詞	Gute Reise!	良い旅を！		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Pass	der	die Pässe	パスポート	パス	名詞	Ihren Pass, bitte.	パスポートをお見せください。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Zoll	der		税関	ツォル	名詞				24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Ausflug	der	die Ausflüge	遠足・日帰り旅行	アウスフルーク	名詞	Wir machen einen Ausflug.	遠足をします。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Autobahn	die	die Autobahnen	高速道路	アウトバーン	名詞			ドイツの高速道路は速度制限なしの区間がある	24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Gleis	das	die Gleise	ホーム・線路	グライス	名詞	Der Zug fährt auf Gleis 3.	電車は3番ホームから出ます。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Bahnsteig	der	die Bahnsteige	プラットフォーム	バーンシュタイク	名詞				24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	Rezeption	die		フロント（受付）	レツェプツィオーン	名詞	Fragen Sie an der Rezeption.	フロントにお聞きください。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	reisen			旅行する	ライゼン	動詞	Ich reise gern.	旅行が好きです。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	fliegen			飛ぶ・飛行機で行く	フリーゲン	動詞	Ich fliege nach Deutschland.	ドイツに飛びます。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	telefonieren			電話する	テレフォニーレン	動詞	Ich telefoniere mit meiner Mutter.	母と電話する。		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::24. 旅行・交通	reparieren			修理する	レパリーレン	動詞	Können Sie das reparieren?	修理できますか？		24. 旅行・交通		24._旅行・交通
+Vocabulary	ドイツ語 A1::25. 重要名詞	Mensch	der	die Menschen	人間	メンシュ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Leute	die	(複数のみ)	人々	ロイテ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Name	der	die Namen	名前	ナーメ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Sprache	die	die Sprachen	言語	シュプラーヘ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Land	das	die Länder	国・土地	ラント	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Auto	das	die Autos	車	アウト	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Bus	der	die Busse	バス	ブス	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Zug	der	die Züge	電車	ツーク	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Buch	das	die Bücher	本	ブーフ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Handy	das	die Handys	携帯電話	ヘンディ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Computer	der	die Computer	パソコン	コンピューター	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Zimmer	das	die Zimmer	部屋	ツィマー	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Tisch	der	die Tische	テーブル	ティッシュ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Stuhl	der	die Stühle	椅子	シュトゥール	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Tür	die	die Türen	ドア	テューア	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Fenster	das	die Fenster	窓	フェンスター	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Brief	der	die Briefe	手紙	ブリーフ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Zeitung	die	die Zeitungen	新聞	ツァイトゥング	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Musik	die		音楽	ムズィーク	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Film	der	die Filme	映画	フィルム	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Urlaub	der	die Urlaube	休暇	ウアラウプ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Ticket	das	die Tickets	チケット	ティケット	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Problem	das	die Probleme	問題	プロブレーム	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Frage	die	die Fragen	質問	フラーゲ	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Antwort	die	die Antworten	回答	アントヴォルト	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Bild	das	die Bilder	絵・写真	ビルト	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Formular	das	die Formulare	用紙・フォーム	フォルムラー	名詞	Bitte füllen Sie das Formular aus.	用紙に記入してください。		25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Nummer	die	die Nummern	番号	ヌマー	名詞	Wie ist Ihre Nummer?	番号は何ですか？		25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Papier	das	die Papiere	紙・書類	パピーア	名詞			複数形 Papiere = 書類	25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Ausweis	der	die Ausweise	身分証明書	アウスヴァイス	名詞	Ihren Ausweis, bitte.	身分証明書をお見せください。		25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Party	die	die Partys	パーティー	パーティー	名詞	Ich gehe auf eine Party.	パーティーに行きます。		25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Geburtstag	der	die Geburtstage	誕生日	ゲブルツターク	名詞	Herzlichen Glückwunsch zum Geburtstag!	誕生日おめでとう！	Geburt（誕生）+ Tag（日）	25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Hochzeit	die	die Hochzeiten	結婚式	ホッホツァイト	名詞				25. 重要名詞		25._重要名詞
+Vocabulary	ドイツ語 A1::25. 重要名詞	Geschenk	das	die Geschenke	プレゼント	ゲシェンク	名詞	Das ist ein Geschenk für dich.	これは君へのプレゼントだよ。		25. 重要名詞		25._重要名詞
+Phrase	ドイツ語 A1::26. 重要フレーズ	Ich verstehe nicht.			わかりません。	イッヒ フェアシュテーエ ニヒト				verstehen = 理解する	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Können Sie das wiederholen?			もう一度言っていただけますか？	ケネン ズィー ダス ヴィーダーホーレン					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Wie sagt man ... auf Deutsch?			ドイツ語で…は何と言いますか？	ヴィー ザークト マン アウフ ドイチュ				man = 不定代名詞（一般的な人）	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Was bedeutet ...?			…はどういう意味ですか？	ヴァス ベドイテット				bedeuten = 意味する	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Sprechen Sie Englisch?			英語を話しますか？	シュプレッヒェン ズィー エングリッシュ					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Ich bin Japaner.			私は日本人です。（男性）	イッヒ ビン ヤーパーナー				女性: Ich bin Japanerin. 国籍は無冠詞	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Ich bin Japanerin.			私は日本人です。（女性）	イッヒ ビン ヤーパーネリン					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Das ist toll!			すごい！	ダス イスト トル				toll = すごい・素晴らしい	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Kein Problem.			問題ないよ。	カイン プロブレーム				kein = 否定冠詞（〜がない）	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Alles klar.			了解。/ わかった。	アレス クラー				klar = 明確な	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Genau!			その通り！	ゲナウ				ドイツ人がとてもよく使う相槌	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Stimmt!			その通り！	シュティムト				stimmen = 正しい・合っている	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Natürlich!			もちろん！	ナテューリッヒ					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Vielleicht.			たぶん。	フィーライヒト					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Schade!			残念！	シャーデ					26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Herzlichen Glückwunsch!			おめでとうございます！	ヘルツリッヒェン グリュックヴンシュ				誕生日や合格などに	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Prost!			乾杯！	プロースト				ビールを飲むとき。ワインの場合は Zum Wohl!	26. 重要フレーズ		26._重要フレーズ
+Phrase	ドイツ語 A1::26. 重要フレーズ	Guten Appetit!			いただきます（に相当）	グーテン アペティート				食事の前に言う	26. 重要フレーズ		26._重要フレーズ
