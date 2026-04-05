@@ -5,7 +5,7 @@
 #tags column:14
 Vocabulary	ドイツ語 A2::1. 現在完了形	Partizip	das	die Partizipien	分詞	パルティツィープ	名詞	Das Partizip II steht am Satzende.	過去分詞は文末に置きます。	Partizip I = 現在分詞、Partizip II = 過去分詞	1. 現在完了形		1._現在完了形
 Vocabulary	ドイツ語 A2::1. 現在完了形	Vergangenheit	die		過去	フェアガンゲンハイト	名詞	In der Vergangenheit war alles anders.	昔はすべてが違った。	反対: Zukunft（未来）	1. 現在完了形		1._現在完了形
-Vocabulary	ドイツ語 A2::1. 現在完了形	gestern		 	昨日	ゲスターン	副詞	Gestern habe ich ein Buch gelesen.	昨日本を読みました。		1. 現在完了形		1._現在完了形
+Vocabulary	ドイツ語 A2::1. 現在完了形	gestern			昨日	ゲスターン	副詞	Gestern habe ich ein Buch gelesen.	昨日本を読みました。		1. 現在完了形		1._現在完了形
 Vocabulary	ドイツ語 A2::1. 現在完了形	letzte Woche			先週	レッツテ ヴォッヘ	副詞句	Letzte Woche war ich krank.	先週は病気でした。		1. 現在完了形		1._現在完了形
 Vocabulary	ドイツ語 A2::1. 現在完了形	letztes Jahr			去年	レッツテス ヤー	副詞句	Letztes Jahr bin ich nach Japan geflogen.	去年日本に飛びました。		1. 現在完了形		1._現在完了形
 Vocabulary	ドイツ語 A2::1. 現在完了形	vorgestern			一昨日	フォーアゲスターン	副詞	Vorgestern habe ich ihn gesehen.	一昨日彼に会いました。		1. 現在完了形		1._現在完了形
@@ -100,7 +100,7 @@ Vocabulary	ドイツ語 A2::4. 再帰動詞	sich verabreden			約束する・待
 Vocabulary	ドイツ語 A2::4. 再帰動詞	sich unterhalten			会話する	ズィッヒ ウンターハルテン	再帰動詞	Wir haben uns gut unterhalten.	楽しく話しました。	sich unterhalten über + 4格 / mit + 3格	4. 再帰動詞		4._再帰動詞
 Vocabulary	ドイツ語 A2::4. 再帰動詞	sich anmelden			登録する・届け出る	ズィッヒ アンメルデン	再帰動詞	Wo kann ich mich anmelden?	どこで届け出ができますか？	分離動詞+再帰。Anmeldung = 届出	4. 再帰動詞		4._再帰動詞
 Vocabulary	ドイツ語 A2::4. 再帰動詞	sich gewöhnen			慣れる	ズィッヒ ゲヴェーネン	再帰動詞	Ich habe mich an das Wetter gewöhnt.	天候に慣れました。	sich gewöhnen an + 4格	4. 再帰動詞		4._再帰動詞
-Vocabulary	ドイツ語 A2::4. 再帰動詞	sich kümmern			世話をする・面倒を見る	ズィッヒ キュマーン	再帰動詞	Ich kümmere mich um meine Kinder.	子供たちの世話をしています。	sich kümmern um + 4格	4. 再帰動詞		4._再帰動詞
+Vocabulary	ドイツ語 A2::4. 再帰動詞	sich kümmern			世話をする・面倒を見る	ズィッヒ キュメルン	再帰動詞	Ich kümmere mich um meine Kinder.	子供たちの世話をしています。	sich kümmern um + 4格	4. 再帰動詞		4._再帰動詞
 Vocabulary	ドイツ語 A2::4. 再帰動詞	sich melden			連絡する	ズィッヒ メルデン	再帰動詞	Ich melde mich bei dir.	あなたに連絡します。	sich melden bei + 3格	4. 再帰動詞		4._再帰動詞
 Vocabulary	ドイツ語 A2::4. 再帰動詞	sich vorbereiten			準備する	ズィッヒ フォーアベライテン	再帰動詞	Ich bereite mich auf die Prüfung vor.	試験の準備をしています。	sich vorbereiten auf + 4格。分離動詞	4. 再帰動詞		4._再帰動詞
 Sentence	ドイツ語 A2::4. 再帰動詞	Ich interessiere <b>mich</b> <b>für</b> deutsche Kultur.	再帰動詞 + 前置詞: für + 4格		ドイツ文化に興味があります。			Ich interessiere mich für deutsche Kultur.		sich interessieren für + 4格	4. 再帰動詞		4._再帰動詞
@@ -134,7 +134,7 @@ Vocabulary	ドイツ語 A2::5. 仕事・職業	Bäcker	der	die Bäcker	パン屋
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Bäckerin	die	die Bäckerinnen	パン屋（女）	ベッケリン	名詞				5. 仕事・職業		5._仕事・職業
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Friseur	der	die Friseure	美容師（男）	フリズーア	名詞	Ich muss zum Friseur gehen.	美容院に行かなきゃ。		5. 仕事・職業		5._仕事・職業
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Friseurin	die	die Friseurinnen	美容師（女）	フリズーリン	名詞				5. 仕事・職業		5._仕事・職業
-Vocabulary	ドイツ語 A2::5. 仕事・職業	Journalist	der	die Journalisten	ジャーナリスト（男）	ジュルナリスト	名詞				5. 仕事・職業		5._仕事・職業
+Vocabulary	ドイツ語 A2::5. 仕事・職業	Journalist	der	die Journalisten	ジャーナリスト（男）	ジャーナリスト	名詞				5. 仕事・職業		5._仕事・職業
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Journalistin	die	die Journalistinnen	ジャーナリスト（女）	ジュルナリスティン	名詞				5. 仕事・職業		5._仕事・職業
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Kellner	der	die Kellner	ウェイター	ケルナー	名詞				5. 仕事・職業		5._仕事・職業
 Vocabulary	ドイツ語 A2::5. 仕事・職業	Kellnerin	die	die Kellnerinnen	ウェイトレス	ケルネリン	名詞				5. 仕事・職業		5._仕事・職業
@@ -171,7 +171,6 @@ Vocabulary	ドイツ語 A2::6. 日常・時間表現	nachts			夜中に	ナハ�
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	vorher			前に・以前に	フォーアヘア	副詞	Ruf mich vorher an!	事前に電話して！		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	nachher			後で	ナーハヘア	副詞	Bis nachher!	また後で！		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	später			後で・あとで	シュペーター	副詞	Ich komme später.	後で行きます。		6. 日常・時間表現		6._日常・時間表現
-Vocabulary	ドイツ語 A2::6. 日常・時間表現	damals			当時	ダマルス	副詞	Damals war ich Student.	当時は学生でした。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	plötzlich			突然	プレッツリッヒ	副詞	Plötzlich hat es geregnet.	突然雨が降りました。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	endlich			ついに・やっと	エントリッヒ	副詞	Endlich ist der Sommer da!	やっと夏が来た！		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	inzwischen			その間に	インツヴィッシェン	副詞	Inzwischen hat sich viel geändert.	その間に多くが変わりました。		6. 日常・時間表現		6._日常・時間表現
@@ -186,14 +185,12 @@ Vocabulary	ドイツ語 A2::6. 日常・時間表現	bügeln			アイロンを�
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	Wäsche	die		洗濯物	ヴェッシェ	名詞	Die Wäsche hängt draußen.	洗濯物が外に干してあります。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	Müll	der		ゴミ	ミュル	名詞	Kannst du den Müll rausbringen?	ゴミを出してくれる？		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	übermorgen			明後日	ユーバーモルゲン	副詞	Übermorgen ist Samstag.	明後日は土曜日です。		6. 日常・時間表現		6._日常・時間表現
-Vocabulary	ドイツ語 A2::6. 日常・時間表現	vorgestern			一昨日	フォーアゲスターン	副詞	Vorgestern war ich beim Arzt.	一昨日医者に行きました。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	neulich			最近・この前	ノイリッヒ	副詞	Neulich habe ich ihn getroffen.	この前彼に会いました。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	täglich			毎日	テークリッヒ	副詞	Ich jogge täglich.	毎日ジョギングしています。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	wöchentlich			毎週	ヴェッヒェントリッヒ	副詞	Der Kurs ist wöchentlich.	コースは週1回です。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	regelmäßig			定期的に	レーゲルメースィッヒ	副詞	Ich treibe regelmäßig Sport.	定期的にスポーツをしています。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	Wecker	der	die Wecker	目覚まし時計	ヴェッカー	名詞	Der Wecker klingelt um 6 Uhr.	目覚ましは6時に鳴ります。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	pünktlich			時間通りに	ピュンクトリッヒ	形容詞	Der Zug ist pünktlich.	電車は時間通りです。	ドイツで重要視される特徴	6. 日常・時間表現		6._日常・時間表現
-Vocabulary	ドイツ語 A2::6. 日常・時間表現	Verspätung	die	die Verspätungen	遅延・遅刻	フェアシュペートゥング	名詞	Der Zug hat 10 Minuten Verspätung.	電車は10分遅れています。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	stattfinden			開催される	シュタットフィンデン	動詞	Das Fest findet am Samstag statt.	祭りは土曜日に開催されます。	分離動詞	6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	dauern			（時間が）かかる	ダウアーン	動詞	Die Fahrt dauert zwei Stunden.	移動は2時間かかります。		6. 日常・時間表現		6._日常・時間表現
 Vocabulary	ドイツ語 A2::6. 日常・時間表現	Feierabend	der	die Feierabende	終業・仕事上がり	ファイアーアーベント	名詞	Ich habe um 17 Uhr Feierabend.	17時に仕事が終わります。	ドイツ独特の概念。仕事後の自由時間を重視	6. 日常・時間表現		6._日常・時間表現
