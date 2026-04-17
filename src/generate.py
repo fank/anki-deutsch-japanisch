@@ -77,25 +77,27 @@ def read_config(level):
 
 
 def read_notes(level):
-    """Read notes.csv (Anki-native TSV) and return (vocab_rows, phrase_rows)."""
+    """Read notes.csv (Anki-native TSV) for a given level.
+
+    For 'a1'/'a2': returns (vocab_rows, phrase_rows) — backward compatible.
+    For 'verbs': returns (vocab_rows, phrase_rows, verb_rows, cloze_rows).
+                 vocab_rows and phrase_rows will be empty lists.
+    """
     path = os.path.join(SRC_DIR, level, "notes.csv")
     vocab = []
     phrases = []
+    verbs = []
+    clozes = []
 
     with open(path, "r", encoding="utf-8") as f:
-        # Skip Anki directive lines (start with #)
-        rows = []
-        for line in f:
-            if not line.startswith("#"):
-                rows.append(line.rstrip("\n"))
+        rows = [line.rstrip("\n") for line in f if not line.startswith("#")]
 
     reader = csv.reader(rows, delimiter="\t")
     for row in reader:
         if not row:
             continue
         notetype = row[0]
-        # Columns: notetype, deck, german, article, plural, japanese, reading,
-        #          pos, example_de, example_jp, grammar_note, topic, (reserved), tags
+
         if notetype == "Vocabulary":
             vocab.append({
                 "german": row[2], "article": row[3], "plural": row[4],
@@ -108,7 +110,26 @@ def read_notes(level):
                 "german": row[2], "japanese": row[5], "reading": row[6],
                 "grammar_note": row[10], "topic": row[11],
             })
+        elif notetype == "Verb":
+            verbs.append({
+                "infinitive": row[2], "third_person": row[3],
+                "praeteritum": row[4], "auxiliary": row[5],
+                "past_participle": row[6],
+                "japanese": row[7], "reading": row[8], "pos": row[9],
+                "example_present_de": row[10], "example_present_jp": row[11],
+                "example_perfect_de": row[12], "example_perfect_jp": row[13],
+                "grammar_note": row[14], "level": row[15],
+                "ablaut_class": row[16],
+            })
+        elif notetype == "VerbCloze":
+            clozes.append({
+                "infinitive": row[2],
+                "text": row[17], "japanese": row[18],
+                "grammar_note": row[14], "level": row[15],
+            })
 
+    if level == "verbs":
+        return vocab, phrases, verbs, clozes
     return vocab, phrases
 
 
