@@ -65,6 +65,8 @@
   margin-top: 5px;
 }
 hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
+
+/* Sentence notetype (A1/A2 decks) */
 .grammar-focus {
   font-size: 13px;
   color: #8e44ad;
@@ -84,3 +86,130 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
   color: #8e44ad;
   text-decoration: underline;
 }
+
+/* ========================================================= */
+/* Irregular-verbs deck (additive — does not affect A1/A2)   */
+/* ========================================================= */
+
+/* Level badges (6 colors, lighter → darker progression) */
+.level-badge {
+  font-size: 12px;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.level-badge-a1 { background: #58b0e8; }
+.level-badge-a2 { background: #3498db; }
+.level-badge-b1 { background: #8e44ad; }
+.level-badge-b2 { background: #6c3483; }
+.level-badge-c1 { background: #4a235a; }
+.level-badge-c2 { background: #1b1633; }
+
+/* Stammform table */
+.form-table {
+  display: inline-block;
+  text-align: left;
+  margin: 12px auto;
+  border-spacing: 8px 4px;
+  font-size: 17px;
+}
+.form-table .form-label {
+  color: #777;
+  padding-right: 10px;
+  font-size: 14px;
+}
+.form-table .form-value { font-weight: bold; }
+.form-table .form-irregular { color: #c0392b; }  /* stem-vowel change */
+
+/* Auxiliary color-coding */
+.aux-hat     { color: #2471a3; font-weight: bold; }
+.aux-ist     { color: #27ae60; font-weight: bold; }
+.aux-hat-ist { color: #e67e22; font-weight: bold; }
+
+/* Cloze styling */
+.cloze {
+  font-weight: bold;
+  color: #c0392b;
+}
+
+/* Infinitive hint under cloze front */
+.infinitive-hint {
+  font-size: 14px;
+  color: #888;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Ablaut class tag */
+.ablaut-tag {
+  font-size: 11px;
+  color: #888;
+  font-style: italic;
+  margin-left: 8px;
+}
+
+/* Ablaut display: infinitive → preterite → participle with stem vowels highlighted */
+.ablaut-display {
+  font-size: 16px;
+  color: #666;
+  margin-top: 12px;
+  font-style: italic;
+}
+.stem-vowel {
+  color: #c0392b;
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* ========================================================= */
+/* Night mode (Anki adds .nightMode class to .card)          */
+/* Lighter variants of all text colors for dark background   */
+/* ========================================================= */
+
+.card.nightMode {
+  color: #e5e5e5;
+  background-color: #2b2b2b;
+}
+
+.card.nightMode .german-word   { color: #6ab0d8; }
+.card.nightMode .article       { color: #aaa; }
+.card.nightMode .article-der   { color: #6ab0d8; }
+.card.nightMode .article-die   { color: #e87a6f; }
+.card.nightMode .article-das   { color: #7ed695; }
+
+.card.nightMode .japanese      { color: #e5e5e5; }
+.card.nightMode .reading       { color: #a8b0b2; }
+.card.nightMode .pos           { color: #999; }
+.card.nightMode .plural        { color: #bbb; }
+
+.card.nightMode .example {
+  color: #c8c8c8;
+  border-left-color: #555;
+}
+
+.card.nightMode .grammar-note {
+  color: #d4a0e8;
+  background: #3a2f40;
+}
+
+.card.nightMode hr { border-top-color: #444; }
+
+/* Sentence notetype night-mode overrides */
+.card.nightMode .grammar-focus    { color: #d4a0e8; background: #3a2f40; }
+.card.nightMode .german-sentence  { color: #6ab0d8; }
+.card.nightMode .german-sentence b { color: #d4a0e8; }
+
+/* Verbs deck night-mode overrides */
+.card.nightMode .form-table .form-label     { color: #a0a0a0; }
+.card.nightMode .form-table .form-irregular { color: #e87a6f; }
+.card.nightMode .aux-hat                    { color: #6ab0d8; }
+.card.nightMode .aux-ist                    { color: #7ed695; }
+.card.nightMode .aux-hat-ist                { color: #f2a670; }
+.card.nightMode .cloze                      { color: #f2a670; }
+.card.nightMode .infinitive-hint            { color: #a8b0b2; }
+.card.nightMode .ablaut-tag                 { color: #a8b0b2; }
+.card.nightMode .ablaut-display             { color: #b8b8b8; }
+.card.nightMode .stem-vowel                 { color: #f2a670; }

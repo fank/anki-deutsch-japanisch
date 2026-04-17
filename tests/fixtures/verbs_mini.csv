@@ -1,0 +1,7 @@
+#separator:Tab
+#html:true
+#notetype column:1
+#deck column:2
+#tags column:24
+Verb	ドイツ語 不規則動詞::A1	helfen	hilft	half	hat	geholfen	手伝う・助ける	ヘルフェン	動詞	Er hilft seiner Mutter.	彼は母を手伝う。	Er hat mir geholfen.	彼は私を助けてくれた。	幹母音変化 e→i。3格目的語	A1	e-a-o							A1_不規則動詞
+VerbCloze	ドイツ語 不規則動詞::A1	helfen							動詞					幹母音変化 e→i	A1		Er {{c1::hat}} mir {{c1::geholfen}}.	彼は私を助けてくれた。					A1_不規則動詞_Cloze

@@ -32,11 +32,13 @@ jobs:
           files: |
             output/deutsch_a1_japanisch.apkg
             output/deutsch_a2_japanisch.apkg
+            output/deutsch_verben_japanisch.apkg
           body: |
             ## ドイツ語 Anki Decks for Japanese Speakers
 
             ### Downloads
             - **A1** (初級): `deutsch_a1_japanisch.apkg`
             - **A2** (初中級): `deutsch_a2_japanisch.apkg`
+            - **不規則動詞** (A1–C2): `deutsch_verben_japanisch.apkg`
 
             Import into Anki: File → Import → select the `.apkg` file.

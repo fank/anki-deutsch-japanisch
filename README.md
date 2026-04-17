@@ -63,6 +63,23 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
 | 21 | 形容詞・副詞 | A2 adjectives & adverbs |
 | 22 | 文法ポイント | Grammar summary cards |
 
+### 不規則動詞 — Unregelmäßige Verben · 348 notes · 696 cards · A1–C2
+
+Strong and irregular German verbs grouped by language level, with all principal parts (Infinitive, 3.P.Sg., Präteritum, Perfekt with auxiliary), Japanese meanings, katakana, and present- and perfect-tense example sentences.
+
+| Sub-deck | Count | Scope |
+|----------|-------|-------|
+| A1 | 37 | Core verbs (sein, haben, gehen, …) |
+| A2 | 26 | Extended beginner set (laufen, vergessen, …) |
+| B1 | 56 | Intermediate (empfehlen, schlagen, …) |
+| B2 | 21 | Upper-intermediate (blasen, verderben, …) |
+| C1 | 22 | Advanced (gedeihen, schleichen, …) |
+| C2 | 12 | Mastery (dreschen, flechten, …) |
+
+Each verb produces 4 cards: Infinitive → meaning+forms, meaning → Infinitive, Partizip → Infinitive (perfect-form drill), and a Cloze card with the auxiliary + participle hidden inside a sentence.
+
+Source: [deutschlernerblog.de — unregelmäßige und starke Verben nach Sprachniveau](https://deutschlernerblog.de/1100-unregelmaessige-und-starke-deutsche-verben-nach-sprachniveau-a1-c2/).
+
 ## 🎴 Card Features
 
 - **Bidirectional vocabulary**: DE→JP (listening) and JP→DE (production)
@@ -84,10 +101,14 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
 │   │   ├── notes.csv         # A1 card data (Anki-native TSV format)
 │   │   ├── config.json       # Deck metadata (IDs, name, description)
 │   │   └── media/            # A1 audio files
-│   └── a2/
-│       ├── notes.csv         # A2 card data
+│   ├── a2/
+│   │   ├── notes.csv         # A2 card data
+│   │   ├── config.json
+│   │   └── media/            # A2 audio files
+│   └── verbs/
+│       ├── notes.csv         # Irregular verbs data (A1–C2)
 │       ├── config.json
-│       └── media/            # A2 audio files
+│       └── media/            # Verbs audio files
 ├── Makefile
 ├── requirements.txt
 └── .github/workflows/
@@ -101,9 +122,10 @@ Card data lives in `notes.csv` — a single tab-separated file per level using A
 ```bash
 pip install -r requirements.txt
 
-make all    # Build both decks
+make all    # Build all three decks
 make a1     # Build A1 only
 make a2     # Build A2 only
+make verbs  # Build irregular verbs only
 ```
 
 Output goes to `output/`. Audio files are cached in `src/*/media/` — subsequent builds skip existing audio.
@@ -112,7 +134,7 @@ Output goes to `output/`. Audio files are cached in `src/*/media/` — subsequen
 
 1. Download `.apkg` from [Releases](../../releases) (or build from source)
 2. Open Anki → File → Import → select the file
-3. A1 and A2 use separate deck IDs — both can be imported simultaneously
+3. All three decks use separate deck IDs — they can be imported simultaneously
 
 ## 📄 License
 
