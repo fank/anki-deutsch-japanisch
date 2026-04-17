@@ -16,10 +16,42 @@ import genanki
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 
 from gtts import gTTS
+
+
+# ============================================================
+# Cloze conversion
+# ============================================================
+def to_cloze(sentence: str, aux: str, participle: str) -> str:
+    """Wrap the auxiliary verb and past participle in {{c1::...}} for Anki Cloze.
+
+    Both use the same cloze index (c1) so Anki renders one card with two blanks.
+    Only the first occurrence of each token is wrapped. Tokens must match as
+    whole words (word boundaries).
+    """
+    def wrap_first(text, token):
+        pattern = re.compile(r"\b" + re.escape(token) + r"\b")
+        match = pattern.search(text)
+        if not match:
+            return None
+        start, end = match.span()
+        return text[:start] + "{{c1::" + token + "}}" + text[end:]
+
+    result = wrap_first(sentence, aux)
+    if result is None:
+        raise ValueError(f"auxiliary '{aux}' not found in sentence: {sentence!r}")
+
+    # Re-search for participle in the *new* string, skipping past the wrapped aux.
+    result2 = wrap_first(result, participle)
+    if result2 is None:
+        raise ValueError(f"participle '{participle}' not found in sentence: {sentence!r}")
+
+    return result2
+
 
 # ============================================================
 # Paths
