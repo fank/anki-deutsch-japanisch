@@ -7,7 +7,7 @@ Verb	ドイツ語 不規則動詞::A1	beginnen	beginnt	begann	hat	begonnen	始�
 Verb	ドイツ語 不規則動詞::A1	bleiben	bleibt	blieb	ist	geblieben	留まる・滞在する	ブライベン	動詞	Er bleibt heute zu Hause.	彼は今日家にいる。	Wir sind bis Mitternacht geblieben.	私たちは真夜中まで残った。		A1	ei-ie-ie							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	bringen	bringt	brachte	hat	gebracht	持って来る・もたらす	ブリンゲン	動詞	Sie bringt ihrem Vater Kaffee.	彼女は父にコーヒーを持ってくる。	Er hat mir ein Geschenk gebracht.	彼は私にプレゼントを持ってきてくれた。	不規則: brach- (Prät), -gebracht (Partizip)	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	denken	denkt	dachte	hat	gedacht	考える・思う	デンケン	動詞	Er denkt an seine Familie.	彼は家族のことを思う。	Ich habe an dich gedacht.	あなたのことを考えていた。	不規則: dach- (Prät), -gedacht (Partizip)	A1								A1_不規則動詞
-Verb	ドイツ語 不規則動詞::A1	dürfen	darf	durfte	hat	gedurft	〜してもよい	デュルフェン	動詞	Sie darf jetzt nach Hause gehen.	彼女はもう家に帰っていい。	Als Kind durfte er nicht lange aufbleiben.	子供のころ彼は遅くまで起きていられなかった。	話法の助動詞。1/3人称同形 (ich darf, er darf)	A1								A1_不規則動詞
+Verb	ドイツ語 不規則動詞::A1	dürfen	darf	durfte	hat	gedurft	〜してもよい	デュルフェン	動詞	Sie darf jetzt nach Hause gehen.	彼女はもう家に帰っていい。	Er hat das nicht gedurft.	彼はそれをしてはいけなかった。	話法の助動詞。1/3人称同形 (ich darf, er darf)	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	essen	isst	aß	hat	gegessen	食べる	エッセン	動詞	Er isst gern Sushi.	彼はお寿司が好きだ。	Wir haben zusammen zu Abend gegessen.	私たちは一緒に夕食を食べた。	幹母音変化 e→i	A1	e-a-e							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	fahren	fährt	fuhr	hat/ist	gefahren	（乗り物で）行く・運転する	ファーレン	動詞	Mein Vater fährt jeden Tag zur Arbeit.	父は毎日仕事に行く。	Sie ist nach Berlin gefahren.	彼女はベルリンへ行った。	幹母音変化 a→ä。hat + 他動詞 / ist + 方向	A1	a-u-a							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	fangen	fängt	fing	hat	gefangen	捕まえる	ファンゲン	動詞	Der Hund fängt den Ball.	犬がボールをキャッチする。	Die Polizei hat den Dieb gefangen.	警察は泥棒を捕まえた。	幹母音変化 a→ä	A1	a-i-a							A1_不規則動詞
@@ -23,7 +23,7 @@ Verb	ドイツ語 不規則動詞::A1	kommen	kommt	kam	ist	gekommen	来る	コ�
 Verb	ドイツ語 不規則動詞::A1	können	kann	konnte	hat	gekonnt	〜できる	ケネン	動詞	Sie kann sehr gut kochen.	彼女はとても料理が上手だ。	Er hat das Problem gelöst – er hat gekonnt.	彼はその問題を解いた。	話法の助動詞。1/3人称同形 (ich kann, er kann)。現在形で幹母音 ö→a	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	lesen	liest	las	hat	gelesen	読む	レーゼン	動詞	Sie liest jeden Abend ein Buch.	彼女は毎晩本を読む。	Er hat die Zeitung gelesen.	彼は新聞を読んだ。	幹母音変化 e→ie	A1	e-a-e							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	mögen	mag	mochte	hat	gemocht	好む・〜かもしれない	メーゲン	動詞	Er mag Schokolade sehr gern.	彼はチョコレートがとても好きだ。	Als Kind hat sie keine Milch gemocht.	子供のころ彼女は牛乳が嫌いだった。	話法の助動詞。1/3人称同形 (ich mag, er mag)。現在形で幹母音 ö→a	A1								A1_不規則動詞
-Verb	ドイツ語 不規則動詞::A1	müssen	muss	musste	hat	gemusst	〜しなければならない	ミュッセン	動詞	Sie muss früh aufstehen.	彼女は早起きしなければならない。	Wir haben lange warten müssen.	私たちは長い間待たなければならなかった。	話法の助動詞。1/3人称同形 (ich muss, er muss)	A1								A1_不規則動詞
+Verb	ドイツ語 不規則動詞::A1	müssen	muss	musste	hat	gemusst	〜しなければならない	ミュッセン	動詞	Sie muss früh aufstehen.	彼女は早起きしなければならない。	Er hat das wirklich gemusst.	彼は本当にそうしなければならなかった。	話法の助動詞。1/3人称同形 (ich muss, er muss)	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	nehmen	nimmt	nahm	hat	genommen	取る・受け取る・乗る	ネーメン	動詞	Er nimmt die U-Bahn zur Arbeit.	彼は地下鉄で仕事に行く。	Sie hat das letzte Stück Kuchen genommen.	彼女は最後のケーキを取った。	幹母音変化 e→i (nimmt, nahm)	A1	e-a-o							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	rufen	ruft	rief	hat	gerufen	呼ぶ・電話する	ルーフェン	動詞	Die Mutter ruft die Kinder zum Essen.	母が子供たちを食事に呼ぶ。	Er hat den Arzt gerufen.	彼は医者を呼んだ。		A1	u-ie-u							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	schlafen	schläft	schlief	hat	geschlafen	眠る	シュラーフェン	動詞	Das Baby schläft tief und fest.	赤ちゃんはぐっすり眠っている。	Ich habe heute Nacht gut geschlafen.	今夜はよく眠れた。	幹母音変化 a→ä	A1	a-ie-a							A1_不規則動詞
@@ -32,14 +32,14 @@ Verb	ドイツ語 不規則動詞::A1	schwimmen	schwimmt	schwamm	hat/ist	geschwo
 Verb	ドイツ語 不規則動詞::A1	sehen	sieht	sah	hat	gesehen	見る・会う	ゼーエン	動詞	Er sieht einen schönen Sonnenuntergang.	彼はきれいな夕日を見る。	Wir haben einen guten Film gesehen.	私たちはいい映画を見た。	幹母音変化 e→ie	A1	e-a-e							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	sein	ist	war	ist	gewesen	〜である / いる	ザイン	動詞	Er ist müde.	彼は疲れている。	Sie ist krank gewesen.	彼女は病気だった。	完全不規則動詞。ich bin, du bist, er ist, wir sind, ihr seid, sie sind	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	singen	singt	sang	hat	gesungen	歌う	ズィンゲン	動詞	Die Vögel singen am Morgen.	鳥たちが朝に歌う。	Der Chor hat ein Lied gesungen.	合唱団が歌を歌った。		A1	i-a-u							A1_不規則動詞
-Verb	ドイツ語 不規則動詞::A1	sollen	soll	sollte	hat	gesollt	〜すべきである	ゾレン	動詞	Er soll um neun Uhr hier sein.	彼は9時にここにいるべきだ。	Sie hat das Paket liefern sollen.	彼女は荷物を届けるべきだった。	話法の助動詞。1/3人称同形 (ich soll, er soll)	A1								A1_不規則動詞
+Verb	ドイツ語 不規則動詞::A1	sollen	soll	sollte	hat	gesollt	〜すべきである	ゾレン	動詞	Er soll um neun Uhr hier sein.	彼は9時にここにいるべきだ。	Er hat das eigentlich gesollt.	彼は本当はそうすべきだった。	話法の助動詞。1/3人称同形 (ich soll, er soll)	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	sprechen	spricht	sprach	hat	gesprochen	話す	シュプレッヒェン	動詞	Der Lehrer spricht sehr langsam.	先生はとてもゆっくり話す。	Er hat mit dem Chef gesprochen.	彼は上司と話した。	幹母音変化 e→i	A1	e-a-o							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	stehen	steht	stand	hat	gestanden	立っている・書いてある	シュテーエン	動詞	Die Vase steht auf dem Tisch.	花瓶がテーブルの上に置いてある。	Wir haben lange in der Schlange gestanden.	私たちは長い間列に並んでいた。		A1	e-a-a							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	treffen	trifft	traf	hat	getroffen	会う・当たる	トレッフェン	動詞	Er trifft seine Freunde am Wochenende.	彼は週末に友達と会う。	Ich habe meine alte Lehrerin getroffen.	昔の先生に会った。	幹母音変化 e→i	A1	e-a-o							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	trinken	trinkt	trank	hat	getrunken	飲む	トリンケン	動詞	Sie trinkt morgens immer Tee.	彼女は毎朝お茶を飲む。	Er hat ein Glas Wasser getrunken.	彼はグラス一杯の水を飲んだ。		A1	i-a-u							A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	tun	tut	tat	hat	getan	する・行う	トゥーン	動詞	Er tut so, als wäre er krank.	彼は病気のふりをする。	Sie hat ihr Bestes getan.	彼女はベストを尽くした。	完全不規則動詞。ich tue, du tust, er tut	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A1	wissen	weiß	wusste	hat	gewusst	（事実を）知っている	ヴィッセン	動詞	Er weiß die Antwort nicht.	彼は答えを知らない。	Ich habe das nicht gewusst.	それは知らなかった。	不規則: weiß/wuss- (Prät), -gewusst。1/3人称同形 (ich weiß, er weiß)	A1								A1_不規則動詞
-Verb	ドイツ語 不規則動詞::A1	wollen	will	wollte	hat	gewollt	〜したい	ヴォレン	動詞	Sie will Ärztin werden.	彼女は医者になりたい。	Er hat schon immer Pilot werden wollen.	彼はずっとパイロットになりたかった。	話法の助動詞。1/3人称同形 (ich will, er will)	A1								A1_不規則動詞
+Verb	ドイツ語 不規則動詞::A1	wollen	will	wollte	hat	gewollt	〜したい	ヴォレン	動詞	Sie will Ärztin werden.	彼女は医者になりたい。	Er hat das schon immer gewollt.	彼はずっとそれをしたかった。	話法の助動詞。1/3人称同形 (ich will, er will)	A1								A1_不規則動詞
 Verb	ドイツ語 不規則動詞::A2	backen	backt	buk	hat	gebacken	焼く（パン・ケーキ）	バッケン	動詞	Die Oma backt einen Apfelkuchen.	おばあちゃんはアップルパイを焼く。	Er hat frisches Brot gebacken.	彼は焼きたてのパンを焼いた。	強: buk/gebacken（古い、文語的）、弱: backte/gebackt（現代標準）	A2	a-u-a							A2_不規則動詞
 Verb	ドイツ語 不規則動詞::A2	biegen	biegt	bog	hat/ist	gebogen	曲げる・曲がる	ビーゲン	動詞	Der Fluss biegt nach links.	川は左に曲がる。	Der Klempner hat das Rohr gebogen.	配管工はパイプを曲げた。	hat + 他動詞「曲げる」 / ist + 方向「曲がる」	A2	ie-o-o							A2_不規則動詞
 Verb	ドイツ語 不規則動詞::A2	bieten	bietet	bot	hat	geboten	提供する・申し出る	ビーテン	動詞	Das Hotel bietet einen tollen Ausblick.	そのホテルは素晴らしい眺めを提供する。	Sie hat ihm ihre Hilfe geboten.	彼女は彼に助けを申し出た。		A2	ie-o-o							A2_不規則動詞
@@ -123,10 +123,10 @@ Verb	ドイツ語 不規則動詞::B1	werben	wirbt	warb	hat	geworben	宣伝す�
 Verb	ドイツ語 不規則動詞::B1	wiegen	wiegt	wog	hat	gewogen	（体重・重さを）量る	ヴィーゲン	動詞	Das Paket wiegt drei Kilogramm.	その荷物は3キログラムある。	Die Hebamme hat das Neugeborene gewogen.	助産師が新生児の体重を測った。		B1	ie-o-o							B1_不規則動詞
 Verb	ドイツ語 不規則動詞::B1	zwingen	zwingt	zwang	hat	gezwungen	強制する・強いる	ツヴィンゲン	動詞	Das Wetter zwingt uns, drinnen zu bleiben.	天気のせいで私たちは室内にいるしかない。	Niemand hat ihn dazu gezwungen.	誰も彼にそれを強いていない。		B1	i-a-u							B1_不規則動詞
 Verb	ドイツ語 不規則動詞::B2	bergen	birgt	barg	hat	geborgen	救助する・蔵している	ベルゲン	動詞	Das Schiff birgt eine wertvolle Ladung.	その船は貴重な積荷を抱えている。	Die Feuerwehr hat die Verletzten geborgen.	消防士たちは負傷者を救助した。	幹母音変化 e→i	B2	e-a-o							B2_不規則動詞
-Verb	ドイツ語 不規則動詞::B2	blasen	bläst	blies	hat	geblasen	吹く・吹奏する	ブラーゼン	動詞	Der Wind bläst stark vom Meer.	海から強い風が吹く。	Er hat das Feuer ausgeblasen.	彼は火を吹き消した。	幹母音変化 a→ä	B2	a-ie-a							B2_不規則動詞
+Verb	ドイツ語 不規則動詞::B2	blasen	bläst	blies	hat	geblasen	吹く・吹奏する	ブラーゼン	動詞	Der Wind bläst stark vom Meer.	海から強い風が吹く。	Er hat in die Trompete geblasen.	彼はトランペットを吹いた。	幹母音変化 a→ä	B2	a-ie-a							B2_不規則動詞
 Verb	ドイツ語 不規則動詞::B2	gebären	gebärt	gebar	hat	geboren	産む・出産する	ゲベーレン	動詞	Die Frau gebärt ihr erstes Kind.	女性が初めての子を産む。	Sie hat Zwillinge geboren.	彼女は双子を産んだ。	幹母音変化 a→ä (gebärt)	B2	a-a-o							B2_不規則動詞
-Verb	ドイツ語 不規則動詞::B2	pfeifen	pfeift	pfiff	hat	gepfiffen	口笛を吹く・ホイッスルを吹く	プファイフェン	動詞	Der Junge pfeift fröhlich vor sich hin.	少年は楽しそうに口笛を吹く。	Der Schiedsrichter hat abgepfiffen.	審判が笛を吹いた。		B2	ei-i-i							B2_不規則動詞
-Verb	ドイツ語 不規則動詞::B2	reißen	reißt	riss	hat	gerissen	引き裂く・破れる	ライセン	動詞	Der Sturm reißt die Äste ab.	嵐が枝を引きちぎる。	Das Seil ist gerissen.	ロープが切れた。	hat + 他動詞 / ist + 自動詞「切れる」	B2	ei-i-i							B2_不規則動詞
+Verb	ドイツ語 不規則動詞::B2	pfeifen	pfeift	pfiff	hat	gepfiffen	口笛を吹く・ホイッスルを吹く	プファイフェン	動詞	Der Junge pfeift fröhlich vor sich hin.	少年は楽しそうに口笛を吹く。	Er hat laut gepfiffen.	彼は大きな声で口笛を吹いた。		B2	ei-i-i							B2_不規則動詞
+Verb	ドイツ語 不規則動詞::B2	reißen	reißt	riss	hat	gerissen	引き裂く・破れる	ライセン	動詞	Der Sturm reißt die Äste ab.	嵐が枝を引きちぎる。	Er hat das Papier gerissen.	彼は紙を引き裂いた。	hat + 他動詞 / ist + 自動詞「切れる」	B2	ei-i-i							B2_不規則動詞
 Verb	ドイツ語 不規則動詞::B2	ringen	ringt	rang	hat	gerungen	格闘する・もがく	リンゲン	動詞	Er ringt um die richtige Entscheidung.	彼は正しい決断をしようともがく。	Die Sportlerin hat um den Sieg gerungen.	その選手は勝利のために戦った。		B2	i-a-u							B2_不規則動詞
 Verb	ドイツ語 不規則動詞::B2	saufen	säuft	soff	hat	gesoffen	（動物が）飲む・がぶ飲みする	ザウフェン	動詞	Das Pferd säuft aus dem Trog.	馬が水槽から水を飲む。	Der Betrunkene hat die ganze Nacht gesoffen.	酔っ払いは一晩中飲み続けた。	幹母音変化 au→äu	B2	au-o-o							B2_不規則動詞
 Verb	ドイツ語 不規則動詞::B2	schmelzen	schmilzt	schmolz	hat/ist	geschmolzen	溶ける・溶かす	シュメルツェン	動詞	Die Butter schmilzt in der Pfanne.	バターがフライパンで溶ける。	Der Schnee ist in der Sonne geschmolzen.	雪が太陽の下で溶けた。	幹母音変化 e→i。hat + 他動詞 / ist + 自動詞「溶ける」	B2	e-o-o							B2_不規則動詞
@@ -149,7 +149,7 @@ Verb	ドイツ語 不規則動詞::C1	erlöschen	erlischt	erlosch	ist	erloschen	
 Verb	ドイツ語 不規則動詞::C1	fechten	ficht	focht	hat	gefochten	剣術する・戦う	フェッヒテン	動詞	Der Athlet ficht im Olympiafinale.	その選手がオリンピック決勝で剣術の試合をする。	Er hat jahrelang um seinen Glauben gefochten.	彼は長年自分の信念のために戦ってきた。	幹母音変化 e→i (ficht)	C1	e-o-o							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	gedeihen	gedeiht	gedieh	ist	gediehen	繁栄する・育つ	ゲダイエン	動詞	Die Pflanze gedeiht im Sonnenlicht.	その植物は日光で育つ。	Der Garten ist prächtig gediehen.	庭は見事に育った。		C1	ei-ie-ie							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	genesen	genest	genas	ist	genesen	回復する・癒える	ゲネーゼン	動詞	Der Patient genest nach der Operation.	患者が手術後に回復する。	Sie ist von der schweren Krankheit genesen.	彼女は重い病気から回復した。	幹母音変化 e→e (genest)。完全自動詞	C1	e-a-e							C1_不規則動詞
-Verb	ドイツ語 不規則動詞::C1	gleiten	gleitet	glitt	ist	geglitten	滑る・滑走する	グライテン	動詞	Das Boot gleitet lautlos über den See.	ボートが静かに湖の上を滑る。	Die Skisportlerin ist die Piste hinabgeglitten.	スキー選手がゲレンデを滑り降りた。		C1	ei-i-i							C1_不規則動詞
+Verb	ドイツ語 不規則動詞::C1	gleiten	gleitet	glitt	ist	geglitten	滑る・滑走する	グライテン	動詞	Das Boot gleitet lautlos über den See.	ボートが静かに湖の上を滑る。	Das Boot ist lautlos über den See geglitten.	ボートが静かに湖の上を滑っていった。		C1	ei-i-i							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	klimmen	klimmt	klomm	ist	geklommen	よじ登る	クリメン	動詞	Der Bergsteiger klimmt langsam nach oben.	登山家がゆっくりと上によじ登る。	Er ist mühsam auf den Gipfel geklommen.	彼はやっとのことで山頂によじ登った。	強: klomm/geklommen、弱: klimmte/geklimmt	C1	i-o-o							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	kneifen	kneift	kniff	hat	gekniffen	つねる・ずらかる	クナイフェン	動詞	Er kneift dem Baby sanft in die Wange.	彼は赤ちゃんのほっぺをそっとつねる。	Sie hat ihn im Arm gekniffen.	彼女は彼の腕をつねった。		C1	ei-i-i							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	kriechen	kriecht	kroch	ist	gekrochen	這う・匍匐する	クリーヒェン	動詞	Das Baby kriecht über den Boden.	赤ちゃんが床の上を這っていく。	Die Schnecke ist langsam über den Weg gekrochen.	カタツムリが道をゆっくりはっていった。		C1	ie-o-o							C1_不規則動詞
@@ -160,7 +160,7 @@ Verb	ドイツ語 不規則動詞::C1	rinnen	rinnt	rann	ist	geronnen	（液体�
 Verb	ドイツ語 不規則動詞::C1	saugen	saugt	sog	hat	gesogen	吸う・吸収する	ザウゲン	動詞	Das Baby saugt an der Flasche.	赤ちゃんが哺乳瓶を吸う。	Der Schwamm hat das Wasser gesogen.	スポンジが水を吸い込んだ。	強: sog/gesogen（比喩的）、弱: saugte/gesaugt（掃除機で吸う）	C1	au-o-o							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	schleichen	schleicht	schlich	ist	geschlichen	忍び歩く・こっそり行く	シュライヒェン	動詞	Die Katze schleicht um das Haus.	猫が家の周りを忍び歩く。	Er ist leise aus dem Zimmer geschlichen.	彼はこっそり部屋から抜け出した。		C1	ei-i-i							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	schleifen	schleift	schliff	hat	geschliffen	磨く・研ぐ・引きずる	シュライフェン	動詞	Der Handwerker schleift das Holz glatt.	職人が木を磨いて滑らかにする。	Er hat das Messer geschliffen.	彼はナイフを研いだ。	強: schliff/geschliffen（研ぐ）、弱: schleifte/geschleift（引きずる）	C1	ei-i-i							C1_不規則動詞
-Verb	ドイツ語 不規則動詞::C1	schlingen	schlingt	schlang	hat	geschlungen	巻きつける・がつがつ食べる	シュリンゲン	動詞	Die Rebe schlingt sich um den Baum.	つたが木に巻きついている。	Das Kind hat das Essen hinuntergeschlungen.	子供が食べ物をがつがつ飲み込んだ。		C1	i-a-u							C1_不規則動詞
+Verb	ドイツ語 不規則動詞::C1	schlingen	schlingt	schlang	hat	geschlungen	巻きつける・がつがつ食べる	シュリンゲン	動詞	Die Rebe schlingt sich um den Baum.	つたが木に巻きついている。	Die Schlange hat den Frosch geschlungen.	蛇がカエルをのみ込んだ。		C1	i-a-u							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	schwingen	schwingt	schwang	hat/ist	geschwungen	振る・揺れる	シュヴィンゲン	動詞	Das Pendel schwingt gleichmäßig.	振り子が規則的に振れる。	Die Turnerin hat sich an den Ringen geschwungen.	体操選手がリングで身体を振った。	hat + 他動詞 / ist + 方向	C1	i-a-u							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	sinnen	sinnt	sann	hat	gesonnen	考え込む・もくろむ	ズィネン	動詞	Der alte Mönch sinnt über das Leben.	老修道士が人生について考え込む。	Er hat lange über die Zukunft gesonnen.	彼は将来についてじっくり考えた。		C1	i-a-o							C1_不規則動詞
 Verb	ドイツ語 不規則動詞::C1	sprießen	sprießt	spross	ist	gesprossen	芽が出る・生え出る	シュプリーセン	動詞	Im Frühling sprießt das Gras.	春になると草が芽吹く。	Nach dem Regen sind Pilze gesprossen.	雨の後にキノコが生え出た。		C1	ie-o-o							C1_不規則動詞
@@ -177,3 +177,177 @@ Verb	ドイツ語 不規則動詞::C2	speien	speit	spie	hat	gespien	吐く・噴
 Verb	ドイツ語 不規則動詞::C2	stieben	stiebt	stob	hat/ist	gestoben	（粒状のものが）飛び散る	シュティーベン	動詞	Der Schnee stiebt im Wind.	雪が風の中で飛び散る。	Funken sind aus dem Feuer gestoben.	火から火花が飛び散った。	hat + 他動詞 / ist + 自動詞「飛び散る」	C2	ie-o-o							C2_不規則動詞
 Verb	ドイツ語 不規則動詞::C2	verdrießen	verdrießt	verdross	hat	verdrossen	苛立たせる・不快にさせる	フェアドリーセン	動詞	Es verdrießt ihn, immer warten zu müssen.	いつも待たされるのが彼を苛立たせる。	Die Undankbarkeit hat sie verdrossen.	恩知らずな態度が彼女を不快にさせた。		C2	ie-o-o							C2_不規則動詞
 Verb	ドイツ語 不規則動詞::C2	weben	webt	wob	hat	gewoben	織る・紡ぐ	ヴェーベン	動詞	Die Weberin webt einen bunten Teppich.	機織り師がカラフルな絨毯を織る。	Die Nomaden haben kunstvolle Stoffe gewoben.	遊牧民が精巧な布を織り上げた。	強: wob/gewoben（文語）、弱: webte/gewebt（現代）	C2	e-o-o							C2_不規則動詞
+VerbCloze	ドイツ語 不規則動詞::A1	beginnen							動詞						A1		Das Konzert {{c1::hat}} pünktlich {{c1::begonnen}}.	コンサートは時間通りに始まった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	bleiben							動詞						A1		Wir {{c1::sind}} bis Mitternacht {{c1::geblieben}}.	私たちは真夜中まで残った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	bringen							動詞					不規則: brach- (Prät), -gebracht (Partizip)	A1		Er {{c1::hat}} mir ein Geschenk {{c1::gebracht}}.	彼は私にプレゼントを持ってきてくれた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	denken							動詞					不規則: dach- (Prät), -gedacht (Partizip)	A1		Ich {{c1::habe}} an dich {{c1::gedacht}}.	あなたのことを考えていた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	dürfen							動詞					話法の助動詞。1/3人称同形 (ich darf, er darf)	A1		Er {{c1::hat}} das nicht {{c1::gedurft}}.	彼はそれをしてはいけなかった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	essen							動詞					幹母音変化 e→i	A1		Wir {{c1::haben}} zusammen zu Abend {{c1::gegessen}}.	私たちは一緒に夕食を食べた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	fahren							動詞					幹母音変化 a→ä。hat + 他動詞 / ist + 方向	A1		Sie {{c1::ist}} nach Berlin {{c1::gefahren}}.	彼女はベルリンへ行った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	fangen							動詞					幹母音変化 a→ä	A1		Die Polizei {{c1::hat}} den Dieb {{c1::gefangen}}.	警察は泥棒を捕まえた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	finden							動詞						A1		Ich {{c1::habe}} eine gute Lösung {{c1::gefunden}}.	いい解決策を見つけた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	fliegen							動詞					hat + 他動詞「操縦する」 / ist + 方向「飛んで行く」	A1		Sie {{c1::ist}} nach Tokio {{c1::geflogen}}.	彼女は東京へ飛んだ。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	geben							動詞					幹母音変化 e→i	A1		Die Lehrerin {{c1::hat}} uns Hausaufgaben {{c1::gegeben}}.	先生は私たちに宿題を出した。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	gehen							動詞						A1		Wir {{c1::sind}} nach Hause {{c1::gegangen}}.	私たちは家に帰った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	haben							動詞					不規則: du hast, er hat (t-脱落)	A1		Sie {{c1::hat}} viel Geduld {{c1::gehabt}}.	彼女はとても辛抱強かった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	heißen							動詞						A1		"Das Buch {{c1::hat}} ""Der Traum"" {{c1::geheißen}}."	その本は「夢」という題名だった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	helfen							動詞					幹母音変化 e→i。3格目的語 (jemandem helfen)	A1		Sie {{c1::hat}} mir {{c1::geholfen}}.	彼女は私を助けてくれた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	kennen							動詞					混合動詞 (mixed verb)	A1		Ich {{c1::habe}} ihn seit Jahren {{c1::gekannt}}.	私は彼を長年知っていた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	kommen							動詞						A1		Die Gäste {{c1::sind}} pünktlich {{c1::gekommen}}.	お客様は時間通りに来た。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	können							動詞					話法の助動詞。1/3人称同形 (ich kann, er kann)。現在形で幹母音 ö→a	A1		Er {{c1::hat}} das Problem gelöst – er hat {{c1::gekonnt}}.	彼はその問題を解いた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	lesen							動詞					幹母音変化 e→ie	A1		Er {{c1::hat}} die Zeitung {{c1::gelesen}}.	彼は新聞を読んだ。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	mögen							動詞					話法の助動詞。1/3人称同形 (ich mag, er mag)。現在形で幹母音 ö→a	A1		Als Kind {{c1::hat}} sie keine Milch {{c1::gemocht}}.	子供のころ彼女は牛乳が嫌いだった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	müssen							動詞					話法の助動詞。1/3人称同形 (ich muss, er muss)	A1		Er {{c1::hat}} das wirklich {{c1::gemusst}}.	彼は本当にそうしなければならなかった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	nehmen							動詞					幹母音変化 e→i (nimmt, nahm)	A1		Sie {{c1::hat}} das letzte Stück Kuchen {{c1::genommen}}.	彼女は最後のケーキを取った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	rufen							動詞						A1		Er {{c1::hat}} den Arzt {{c1::gerufen}}.	彼は医者を呼んだ。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	schlafen							動詞					幹母音変化 a→ä	A1		Ich {{c1::habe}} heute Nacht gut {{c1::geschlafen}}.	今夜はよく眠れた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	schreiben							動詞						A1		Er {{c1::hat}} die Hausaufgaben {{c1::geschrieben}}.	彼は宿題を書いた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	schwimmen							動詞					hat + 目的語なし / ist + 方向	A1		Sie {{c1::ist}} über den Fluss {{c1::geschwommen}}.	彼女は川を渡って泳いだ。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	sehen							動詞					幹母音変化 e→ie	A1		Wir {{c1::haben}} einen guten Film {{c1::gesehen}}.	私たちはいい映画を見た。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	sein							動詞					完全不規則動詞。ich bin, du bist, er ist, wir sind, ihr seid, sie sind	A1		Sie {{c1::ist}} krank {{c1::gewesen}}.	彼女は病気だった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	singen							動詞						A1		Der Chor {{c1::hat}} ein Lied {{c1::gesungen}}.	合唱団が歌を歌った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	sollen							動詞					話法の助動詞。1/3人称同形 (ich soll, er soll)	A1		Er {{c1::hat}} das eigentlich {{c1::gesollt}}.	彼は本当はそうすべきだった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	sprechen							動詞					幹母音変化 e→i	A1		Er {{c1::hat}} mit dem Chef {{c1::gesprochen}}.	彼は上司と話した。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	stehen							動詞						A1		Wir {{c1::haben}} lange in der Schlange {{c1::gestanden}}.	私たちは長い間列に並んでいた。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	treffen							動詞					幹母音変化 e→i	A1		Ich {{c1::habe}} meine alte Lehrerin {{c1::getroffen}}.	昔の先生に会った。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	trinken							動詞						A1		Er {{c1::hat}} ein Glas Wasser {{c1::getrunken}}.	彼はグラス一杯の水を飲んだ。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	tun							動詞					完全不規則動詞。ich tue, du tust, er tut	A1		Sie {{c1::hat}} ihr Bestes {{c1::getan}}.	彼女はベストを尽くした。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	wissen							動詞					不規則: weiß/wuss- (Prät), -gewusst。1/3人称同形 (ich weiß, er weiß)	A1		Ich {{c1::habe}} das nicht {{c1::gewusst}}.	それは知らなかった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A1	wollen							動詞					話法の助動詞。1/3人称同形 (ich will, er will)	A1		Er {{c1::hat}} das schon immer {{c1::gewollt}}.	彼はずっとそれをしたかった。					A1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	backen							動詞					強: buk/gebacken（古い、文語的）、弱: backte/gebackt（現代標準）	A2		Er {{c1::hat}} frisches Brot {{c1::gebacken}}.	彼は焼きたてのパンを焼いた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	biegen							動詞					hat + 他動詞「曲げる」 / ist + 方向「曲がる」	A2		Der Klempner {{c1::hat}} das Rohr {{c1::gebogen}}.	配管工はパイプを曲げた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	bieten							動詞						A2		Sie {{c1::hat}} ihm ihre Hilfe {{c1::geboten}}.	彼女は彼に助けを申し出た。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	bitten							動詞						A2		Die Schülerin {{c1::hat}} die Lehrerin um Erlaubnis {{c1::gebeten}}.	生徒は先生に許可を求めた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	braten							動詞					幹母音変化 a→ä	A2		Er {{c1::hat}} ein Steak {{c1::gebraten}}.	彼はステーキを焼いた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	fallen							動詞					幹母音変化 a→ä	A2		Das Kind {{c1::ist}} vom Fahrrad {{c1::gefallen}}.	子供が自転車から落ちた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	gefallen							動詞					幹母音変化 a→ä。3格 (jemandem gefallen = 誰かの気に入る)	A2		Der Film {{c1::hat}} mir nicht {{c1::gefallen}}.	その映画は気に入らなかった。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	gewinnen							動詞						A2		Er {{c1::hat}} den ersten Preis {{c1::gewonnen}}.	彼は一等賞を獲得した。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	laden							動詞					幹母音変化 a→ä	A2		Sie {{c1::hat}} das Gepäck ins Auto {{c1::geladen}}.	彼女は荷物を車に積んだ。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	laufen							動詞					幹母音変化 au→äu	A2		Sie {{c1::ist}} den Marathon {{c1::gelaufen}}.	彼女はマラソンを走った。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	liegen							動詞						A2		Er {{c1::hat}} den ganzen Tag im Bett {{c1::gelegen}}.	彼は一日中ベッドに横になっていた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	nennen							動詞					混合動詞 (mixed verb)	A2		Sie {{c1::haben}} das Baby Emma {{c1::genannt}}.	彼らは赤ちゃんをエマと名付けた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	rennen							動詞					混合動詞 (mixed verb)	A2		Sie {{c1::ist}} sehr schnell {{c1::gerannt}}.	彼女はとても速く走った。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	riechen							動詞						A2		Er {{c1::hat}} an den Rosen {{c1::gerochen}}.	彼はバラの匂いをかいだ。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	schließen							動詞						A2		Sie {{c1::hat}} die Tür {{c1::geschlossen}}.	彼女はドアを閉めた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	sitzen							動詞						A2		Wir {{c1::haben}} lange am Tisch {{c1::gesessen}}.	私たちは長い間テーブルに座っていた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	steigen							動詞						A2		Er {{c1::ist}} ins Flugzeug {{c1::gestiegen}}.	彼は飛行機に乗り込んだ。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	sterben							動詞					幹母音変化 e→i	A2		Der berühmte Dichter {{c1::ist}} vor hundert Jahren {{c1::gestorben}}.	その有名な詩人は百年前に亡くなった。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	treiben							動詞					hat + 他動詞「追い立てる」 / ist + 方向「漂流する」	A2		Der Wind {{c1::hat}} das Boot ans Ufer {{c1::getrieben}}.	風がボートを岸に追いやった。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	vergessen							動詞					幹母音変化 e→i	A2		Ich {{c1::habe}} deinen Namen {{c1::vergessen}}.	あなたの名前を忘れてしまった。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	verlieren							動詞						A2		Er {{c1::hat}} seine Geldbörse {{c1::verloren}}.	彼は財布をなくした。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	wachsen							動詞					幹母音変化 a→ä	A2		Die Blumen {{c1::sind}} im Frühling {{c1::gewachsen}}.	花が春に育った。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	waschen							動詞					幹母音変化 a→ä	A2		Er {{c1::hat}} das Auto {{c1::gewaschen}}.	彼は車を洗った。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	werden							動詞					完全不規則動詞。ich werde, du wirst, er wird	A2		Sie {{c1::ist}} Ärztin {{c1::geworden}}.	彼女は医者になった。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	werfen							動詞					幹母音変化 e→i	A2		Das Kind {{c1::hat}} Steine ins Wasser {{c1::geworfen}}.	子供が水に石を投げた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::A2	ziehen							動詞					hat + 他動詞「引く」 / ist + 方向「移動する」	A2		Sie {{c1::hat}} den Wagen {{c1::gezogen}}.	彼女は荷車を引いた。					A2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	befehlen							動詞					幹母音変化 e→ie	B1		Der Offizier {{c1::hat}} den Angriff {{c1::befohlen}}.	将校が攻撃を命令した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	beißen							動詞						B1		Die Biene {{c1::hat}} ihn {{c1::gebissen}}.	ハチが彼を刺した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	binden							動詞						B1		Sie {{c1::hat}} das Päckchen {{c1::gebunden}}.	彼女は小包を縛った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	brechen							動詞					幹母音変化 e→i。hat + 他動詞 / ist + 自動詞「壊れる」	B1		Er {{c1::hat}} das Versprechen {{c1::gebrochen}}.	彼は約束を破った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	brennen							動詞					混合動詞 (mixed verb)	B1		Das alte Haus {{c1::hat}} {{c1::gebrannt}}.	古い家が燃えた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	empfehlen							動詞					幹母音変化 e→ie	B1		Sie {{c1::hat}} mir ein gutes Buch {{c1::empfohlen}}.	彼女は私に良い本を勧めてくれた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	erschrecken							動詞					強: erschrak/erschrocken（自動詞「驚く」）、弱: erschreckte/erschreckt（他動詞「驚かせる」）	B1		Er {{c1::ist}} über den lauten Knall {{c1::erschrocken}}.	彼は大きな爆発音に驚いた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	fliehen							動詞						B1		Die Familie {{c1::ist}} aus dem Land {{c1::geflohen}}.	その家族は国外に逃げた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	fließen							動詞						B1		Das Blut {{c1::ist}} aus der Wunde {{c1::geflossen}}.	傷口から血が流れた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	fressen							動詞					幹母音変化 e→i	B1		Der Löwe {{c1::hat}} das Zebra {{c1::gefressen}}.	ライオンはシマウマを食べた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	frieren							動詞					hat + 他動詞「凍らせる」 / ist + 自動詞「凍る」	B1		Der See {{c1::hat}} über Nacht {{c1::gefroren}}.	湖は一晩で凍った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	gelingen							動詞					3格 (es gelingt mir = 私はうまくいく)	B1		Der Kuchen {{c1::ist}} wunderbar {{c1::gelungen}}.	ケーキは見事に成功した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	gelten							動詞					幹母音変化 e→i	B1		Die Regel {{c1::hat}} für alle {{c1::gegolten}}.	そのルールはみんなに適用された。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	genießen							動詞						B1		Wir {{c1::haben}} das Konzert sehr {{c1::genossen}}.	私たちはコンサートをとても楽しんだ。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	geschehen							動詞					幹母音変化 e→ie。3人称単数のみ使用 (es geschieht)	B1		Das Wunder {{c1::ist}} in der Kirche {{c1::geschehen}}.	奇跡が教会で起きた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	gießen							動詞						B1		Er {{c1::hat}} den Teig in die Form {{c1::gegossen}}.	彼は生地を型に流し込んだ。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	gleichen							動詞						B1		Die zwei Häuser {{c1::haben}} sich {{c1::geglichen}}.	その2軒の家はよく似ていた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	graben							動詞					幹母音変化 a→ä	B1		Die Archäologen {{c1::haben}} tiefe Gräben {{c1::gegraben}}.	考古学者たちは深い溝を掘った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	greifen							動詞						B1		Der Dieb {{c1::hat}} in die Tasche {{c1::gegriffen}}.	泥棒がかばんに手を入れた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	halten							動詞					幹母音変化 a→ä	B1		Sie {{c1::hat}} das Kind an der Hand {{c1::gehalten}}.	彼女は子供の手をつないでいた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	hängen							動詞					強: hing/gehangen（状態「掛かっている」）、弱: hängte/gehängt（動作「掛ける」）	B1		Die Jacke {{c1::hat}} an der Tür {{c1::gehangen}}.	ジャケットがドアにかかっていた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	heben							動詞						B1		Er {{c1::hat}} den Koffer aufs Regal {{c1::gehoben}}.	彼はスーツケースを棚の上に持ち上げた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	klingen							動詞						B1		Seine Entschuldigung {{c1::hat}} nicht überzeugend {{c1::geklungen}}.	彼の謝罪は説得力がなかった。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	lassen							動詞					幹母音変化 a→ä	B1		Er {{c1::hat}} das Auto in der Werkstatt {{c1::gelassen}}.	彼は車を修理工場に残してきた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	leiden							動詞						B1		Sie {{c1::hat}} lange unter Kopfschmerzen {{c1::gelitten}}.	彼女は長い間頭痛に悩まされた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	leihen							動詞						B1		Ich {{c1::habe}} mir ein Buch aus der Bibliothek {{c1::geliehen}}.	図書館から本を借りた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	lügen							動詞						B1		Sie {{c1::hat}} über ihr Alter {{c1::gelogen}}.	彼女は年齢について嘘をついた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	meiden							動詞						B1		Sie {{c1::hat}} Zucker lange {{c1::gemieden}}.	彼女は長い間砂糖を避けていた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	messen							動詞					幹母音変化 e→i	B1		Er {{c1::hat}} die Zimmertemperatur {{c1::gemessen}}.	彼は部屋の温度を測った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	raten							動詞					幹母音変化 a→ä	B1		Niemand {{c1::hat}} das richtige Wort {{c1::geraten}}.	誰も正しい言葉を当てられなかった。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	reiben							動詞						B1		Sie {{c1::hat}} die Möbel mit Bienenwachs {{c1::gerieben}}.	彼女は家具をみつろうで磨いた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	reiten							動詞					hat + 他動詞 / ist + 方向	B1		Er {{c1::ist}} durch den Wald {{c1::geritten}}.	彼は森の中を馬で走った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schaffen							動詞					強: schuf/geschaffen（創造する）、弱: schaffte/geschafft（成し遂げる）	B1		Goethe {{c1::hat}} große Werke {{c1::geschaffen}}.	ゲーテは偉大な作品を創った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	scheiden							動詞					hat + 他動詞「分ける」 / ist + 自動詞「離れる」	B1		Die beiden {{c1::haben}} sich scheiden lassen und sind {{c1::geschieden}}.	二人は離婚した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	scheinen							動詞						B1		Das Wetter {{c1::hat}} den ganzen Tag {{c1::geschienen}}.	一日中晴れていた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	scheißen							動詞						B1		Er {{c1::hat}} auf alles {{c1::geschissen}}.	彼はすべてを無視した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schieben							動詞						B1		Sie {{c1::hat}} den Tisch ans Fenster {{c1::geschoben}}.	彼女はテーブルを窓のそばに押した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schießen							動詞					hat + 他動詞「撃つ」 / ist + 方向「飛んで行く」	B1		Der Stürmer {{c1::hat}} ein Tor {{c1::geschossen}}.	フォワードがゴールを決めた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schlagen							動詞					幹母音変化 a→ä	B1		Er {{c1::hat}} den Nagel in die Wand {{c1::geschlagen}}.	彼は壁に釘を打った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schmeißen							動詞						B1		Sie {{c1::hat}} alle alten Sachen {{c1::geschmissen}}.	彼女は古い物を全部捨てた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schneiden							動詞						B1		Er {{c1::hat}} das Brot in Scheiben {{c1::geschnitten}}.	彼はパンをスライスに切った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	schreien							動詞						B1		Die Menge {{c1::hat}} vor Freude {{c1::geschrien}}.	群衆は喜びで叫んだ。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	senden							動詞					強: sandte/gesandt（文語「送る」）、弱: sendete/gesendet（放送する）	B1		Er {{c1::hat}} die Nachricht {{c1::gesandt}}.	彼はメッセージを送った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	sinken							動詞						B1		Der Preis {{c1::ist}} stark {{c1::gesunken}}.	価格が大きく下がった。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	springen							動詞						B1		Der Hund {{c1::ist}} ins Wasser {{c1::gesprungen}}.	犬が水に飛び込んだ。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	stehlen							動詞					幹母音変化 e→ie	B1		Jemand {{c1::hat}} mein Fahrrad {{c1::gestohlen}}.	誰かが私の自転車を盗んだ。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	stinken							動詞						B1		Das Fisch {{c1::hat}} furchtbar {{c1::gestunken}}.	魚はひどい臭いがした。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	streiten							動詞						B1		Die Nachbarn {{c1::haben}} wegen des Lärms {{c1::gestritten}}.	隣人たちは騒音でもめた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	tragen							動詞					幹母音変化 a→ä	B1		Sie {{c1::hat}} das ganze Jahr ein Lächeln {{c1::getragen}}.	彼女は一年中笑顔を絶やさなかった。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	treten							動詞					幹母音変化 e→i。hat + 他動詞「踏む・蹴る」 / ist + 方向「入る」	B1		Sie {{c1::ist}} in einen Verein {{c1::getreten}}.	彼女はクラブに入会した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	trügen							動詞						B1		Die Hoffnung {{c1::hat}} ihn {{c1::getrogen}}.	希望が彼を惑わした。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	verzeihen							動詞					3格 (jemandem verzeihen)	B1		Er {{c1::hat}} ihr {{c1::verziehen}}.	彼は彼女を許した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	weisen							動詞						B1		Die Polizistin {{c1::hat}} ihm den Weg {{c1::gewiesen}}.	警察官が彼に道を教えた。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	werben							動詞					幹母音変化 e→i	B1		Er {{c1::hat}} neue Mitglieder für den Verein {{c1::geworben}}.	彼はクラブに新しい会員を勧誘した。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	wiegen							動詞						B1		Die Hebamme {{c1::hat}} das Neugeborene {{c1::gewogen}}.	助産師が新生児の体重を測った。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B1	zwingen							動詞						B1		Niemand {{c1::hat}} ihn dazu {{c1::gezwungen}}.	誰も彼にそれを強いていない。					B1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	bergen							動詞					幹母音変化 e→i	B2		Die Feuerwehr {{c1::hat}} die Verletzten {{c1::geborgen}}.	消防士たちは負傷者を救助した。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	blasen							動詞					幹母音変化 a→ä	B2		Er {{c1::hat}} in die Trompete {{c1::geblasen}}.	彼はトランペットを吹いた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	gebären							動詞					幹母音変化 a→ä (gebärt)	B2		Sie {{c1::hat}} Zwillinge {{c1::geboren}}.	彼女は双子を産んだ。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	pfeifen							動詞						B2		Er {{c1::hat}} laut {{c1::gepfiffen}}.	彼は大きな声で口笛を吹いた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	reißen							動詞					hat + 他動詞 / ist + 自動詞「切れる」	B2		Er {{c1::hat}} das Papier {{c1::gerissen}}.	彼は紙を引き裂いた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	ringen							動詞						B2		Die Sportlerin {{c1::hat}} um den Sieg {{c1::gerungen}}.	その選手は勝利のために戦った。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	saufen							動詞					幹母音変化 au→äu	B2		Der Betrunkene {{c1::hat}} die ganze Nacht {{c1::gesoffen}}.	酔っ払いは一晩中飲み続けた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schmelzen							動詞					幹母音変化 e→i。hat + 他動詞 / ist + 自動詞「溶ける」	B2		Der Schnee {{c1::ist}} in der Sonne {{c1::geschmolzen}}.	雪が太陽の下で溶けた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schreiten							動詞						B2		Er {{c1::ist}} feierlich durch die Tür {{c1::geschritten}}.	彼は厳かに扉を通り抜けた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schweigen							動詞						B2		Die Zeugin {{c1::hat}} während des Verhörs {{c1::geschwiegen}}.	証人は尋問の間ずっと黙っていた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schwellen							動詞					幹母音変化 e→i	B2		Sein Knöchel {{c1::ist}} stark {{c1::geschwollen}}.	彼の足首がひどく腫れた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schwinden							動詞						B2		Seine Kraft {{c1::ist}} in den letzten Wochen {{c1::geschwunden}}.	ここ数週間で彼の体力は弱まった。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	schwören							動詞						B2		Die Soldaten {{c1::haben}} der Flagge {{c1::geschworen}}.	兵士たちは国旗に誓った。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	spinnen							動詞						B2		Die Spinne {{c1::hat}} ein Netz {{c1::gesponnen}}.	クモが巣を張った。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	stechen							動詞					幹母音変化 e→i	B2		Der Dorn {{c1::hat}} in meinen Finger {{c1::gestochen}}.	とげが指に刺さった。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	stoßen							動詞					幹母音変化 o→ö。hat + 他動詞 / ist + 方向「ぶつかる」	B2		Das Kind {{c1::ist}} gegen den Tisch {{c1::gestoßen}}.	子供がテーブルにぶつかった。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	streichen							動詞					hat + 他動詞 / ist + 方向「去る」	B2		Er {{c1::hat}} seinen Namen von der Liste {{c1::gestrichen}}.	彼はリストから自分の名前を消した。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	verderben							動詞					幹母音変化 e→i。hat + 他動詞 / ist + 自動詞「腐る」	B2		Der Regen {{c1::hat}} den Ausflug {{c1::verdorben}}.	雨が遠足を台無しにした。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	weichen							動詞						B2		Er {{c1::ist}} keinen Schritt {{c1::gewichen}}.	彼は一歩も退かなかった。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	wenden							動詞					強: wandte/gewandt（向ける）、弱: wendete/gewendet（裏返す）	B2		Sie {{c1::hat}} sich an den Arzt {{c1::gewandt}}.	彼女は医師に相談した。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::B2	winden							動詞						B2		Er {{c1::hat}} das Seil um den Pfahl {{c1::gewunden}}.	彼はロープを柱に巻き付けた。					B2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	bewegen							動詞					強: bewog/bewogen（動機付ける）、弱: bewegte/bewegt（動かす）	C1		Das Schicksal {{c1::hat}} ihn tief {{c1::bewogen}}.	運命が彼を深く動かした。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	dringen							動詞					hat + 自動詞 / ist + 方向「押し進む」	C1		Wasser {{c1::ist}} in den Keller {{c1::gedrungen}}.	水が地下室に侵入した。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	erlöschen							動詞					幹母音変化 o→i (erlischt)。完全自動詞	C1		Die Fackel {{c1::ist}} im Wind {{c1::erloschen}}.	松明が風の中で消えた。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	fechten							動詞					幹母音変化 e→i (ficht)	C1		Er {{c1::hat}} jahrelang um seinen Glauben {{c1::gefochten}}.	彼は長年自分の信念のために戦ってきた。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	gedeihen							動詞						C1		Der Garten {{c1::ist}} prächtig {{c1::gediehen}}.	庭は見事に育った。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	genesen							動詞					幹母音変化 e→e (genest)。完全自動詞	C1		Sie {{c1::ist}} von der schweren Krankheit {{c1::genesen}}.	彼女は重い病気から回復した。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	gleiten							動詞						C1		Das Boot {{c1::ist}} lautlos über den See {{c1::geglitten}}.	ボートが静かに湖の上を滑っていった。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	klimmen							動詞					強: klomm/geklommen、弱: klimmte/geklimmt	C1		Er {{c1::ist}} mühsam auf den Gipfel {{c1::geklommen}}.	彼はやっとのことで山頂によじ登った。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	kneifen							動詞						C1		Sie {{c1::hat}} ihn im Arm {{c1::gekniffen}}.	彼女は彼の腕をつねった。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	kriechen							動詞						C1		Die Schnecke {{c1::ist}} langsam über den Weg {{c1::gekrochen}}.	カタツムリが道をゆっくりはっていった。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	melken							動詞						C1		Er {{c1::hat}} die Schafe {{c1::gemolken}}.	彼は羊の乳を搾った。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	preisen							動詞						C1		Das Volk {{c1::hat}} den Helden {{c1::gepriesen}}.	民衆は英雄を称えた。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	quellen							動詞					幹母音変化 e→i (quillt)	C1		Die Linsen {{c1::sind}} im Wasser {{c1::gequollen}}.	レンズ豆が水で膨らんだ。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	rinnen							動詞						C1		Blut {{c1::ist}} aus der Wunde {{c1::geronnen}}.	傷口から血が流れ落ちた。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	saugen							動詞					強: sog/gesogen（比喩的）、弱: saugte/gesaugt（掃除機で吸う）	C1		Der Schwamm {{c1::hat}} das Wasser {{c1::gesogen}}.	スポンジが水を吸い込んだ。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	schleichen							動詞						C1		Er {{c1::ist}} leise aus dem Zimmer {{c1::geschlichen}}.	彼はこっそり部屋から抜け出した。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	schleifen							動詞					強: schliff/geschliffen（研ぐ）、弱: schleifte/geschleift（引きずる）	C1		Er {{c1::hat}} das Messer {{c1::geschliffen}}.	彼はナイフを研いだ。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	schlingen							動詞						C1		Die Schlange {{c1::hat}} den Frosch {{c1::geschlungen}}.	蛇がカエルをのみ込んだ。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	schwingen							動詞					hat + 他動詞 / ist + 方向	C1		Die Turnerin {{c1::hat}} sich an den Ringen {{c1::geschwungen}}.	体操選手がリングで身体を振った。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	sinnen							動詞						C1		Er {{c1::hat}} lange über die Zukunft {{c1::gesonnen}}.	彼は将来についてじっくり考えた。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	sprießen							動詞						C1		Nach dem Regen {{c1::sind}} Pilze {{c1::gesprossen}}.	雨の後にキノコが生え出た。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C1	wringen							動詞						C1		Er {{c1::hat}} die Wäsche über der Wanne {{c1::gewrungen}}.	彼はバスタブの上で洗濯物を絞った。					C1_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	bersten							動詞					幹母音変化 e→i (birst)	C2		Der Fels {{c1::ist}} vor Kälte {{c1::geborsten}}.	岩が寒さで砕け散った。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	bleichen							動詞					強: blich/geblichen（色あせる）、弱: bleichte/gebleicht（漂白する）	C2		Die Farbe {{c1::ist}} im Lauf der Jahre {{c1::geblichen}}.	色が長年のうちに褪せた。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	dreschen							動詞					幹母音変化 e→i (drischt)	C2		Sie {{c1::haben}} den Weizen {{c1::gedroschen}}.	彼らは小麦を脱穀した。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	flechten							動詞					幹母音変化 e→i (flicht)	C2		Die Handwerkerin {{c1::hat}} einen Korb {{c1::geflochten}}.	職人がカゴを編んだ。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	glimmen							動詞					強: glomm/geglommen、弱: glimmte/geglimmt	C2		Ein letztes Licht {{c1::hat}} in der Dunkelheit {{c1::geglommen}}.	暗闇の中でかすかな光がくすぶっていた。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	hauen							動詞					強: hieb/gehauen（古風）、弱: haute/gehauen（現代口語「殴る」）	C2		Er {{c1::hat}} den Ast mit der Axt {{c1::gehauen}}.	彼は斧で枝を切り落とした。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	schelten							動詞					幹母音変化 e→i (schilt)	C2		Der Chef {{c1::hat}} den Mitarbeiter für den Fehler {{c1::gescholten}}.	上司はそのミスで部下を叱った。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	scheren							動詞					強: schor/geschoren（毛を刈る）、弱: scherte/geschert（「気にする」は弱）	C2		Er {{c1::hat}} dem Hund das Fell {{c1::geschoren}}.	彼は犬の毛を刈った。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	speien							動詞						C2		Er {{c1::hat}} vor Ekel {{c1::gespien}}.	彼は嫌悪感で吐いた。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	stieben							動詞					hat + 他動詞 / ist + 自動詞「飛び散る」	C2		Funken {{c1::sind}} aus dem Feuer {{c1::gestoben}}.	火から火花が飛び散った。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	verdrießen							動詞						C2		Die Undankbarkeit {{c1::hat}} sie {{c1::verdrossen}}.	恩知らずな態度が彼女を不快にさせた。					C2_不規則動詞_Cloze
+VerbCloze	ドイツ語 不規則動詞::C2	weben							動詞					強: wob/gewoben（文語）、弱: webte/gewebt（現代）	C2		Die Nomaden {{c1::haben}} kunstvolle Stoffe {{c1::gewoben}}.	遊牧民が精巧な布を織り上げた。					C2_不規則動詞_Cloze
