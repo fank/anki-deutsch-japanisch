@@ -65,3 +65,67 @@
   margin-top: 5px;
 }
 hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
+
+/* ========================================================= */
+/* Irregular-verbs deck (additive — does not affect A1/A2)   */
+/* ========================================================= */
+
+/* Level badges (6 colors, lighter → darker progression) */
+.level-badge {
+  font-size: 12px;
+  color: #fff;
+  padding: 2px 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.level-badge-a1 { background: #58b0e8; }
+.level-badge-a2 { background: #3498db; }
+.level-badge-b1 { background: #8e44ad; }
+.level-badge-b2 { background: #6c3483; }
+.level-badge-c1 { background: #4a235a; }
+.level-badge-c2 { background: #1b1633; }
+
+/* Stammform table */
+.form-table {
+  display: inline-block;
+  text-align: left;
+  margin: 12px auto;
+  border-spacing: 8px 4px;
+  font-size: 17px;
+}
+.form-table .form-label {
+  color: #777;
+  padding-right: 10px;
+  font-size: 14px;
+}
+.form-table .form-value { font-weight: bold; }
+.form-table .form-irregular { color: #c0392b; }  /* stem-vowel change */
+
+/* Auxiliary color-coding */
+.aux-hat     { color: #2471a3; font-weight: bold; }
+.aux-ist     { color: #27ae60; font-weight: bold; }
+.aux-hat-ist { color: #e67e22; font-weight: bold; }
+
+/* Cloze styling */
+.cloze {
+  font-weight: bold;
+  color: #c0392b;
+}
+
+/* Infinitive hint under cloze front */
+.infinitive-hint {
+  font-size: 14px;
+  color: #888;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Ablaut class tag */
+.ablaut-tag {
+  font-size: 11px;
+  color: #888;
+  font-style: italic;
+  margin-left: 8px;
+}
