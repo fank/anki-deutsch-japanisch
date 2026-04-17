@@ -26,6 +26,11 @@ from gtts import gTTS
 # ============================================================
 # Cloze conversion
 # ============================================================
+def auxiliary_class(auxiliary: str) -> str:
+    """Map auxiliary string to a CSS class name (slashes → hyphens)."""
+    return "aux-" + auxiliary.replace("/", "-")
+
+
 def to_cloze(sentence: str, aux: str, participle: str) -> str:
     """Wrap the auxiliary verb and past participle in {{c1::...}} for Anki Cloze.
 
@@ -263,16 +268,164 @@ def build_deck(level):
     print(f"  \U0001f4dd Notes: {note_count}  |  \U0001f3a7 Audio: {len(audio_files)}  |  \U0001f4e6 {file_size / 1024 / 1024:.1f} MB")
 
 
+def build_verbs_deck():
+    """Build the irregular-verbs deck (6 sub-decks A1-C2 in one .apkg)."""
+    cfg = read_config("verbs")
+    level_dir = os.path.join(SRC_DIR, "verbs")
+    audio_dir = os.path.join(level_dir, "media")
+    os.makedirs(audio_dir, exist_ok=True)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+    audio_files = []
+    audio_prefix = "de_verbs"
+    css = read_css()
+
+    _, _, verb_rows, cloze_rows = read_notes("verbs")
+
+    # Models
+    verb_model = genanki.Model(
+        cfg["model_verb_id"],
+        "German Irregular Verb (JP) + Audio",
+        fields=[
+            {"name": "Infinitive"}, {"name": "ThirdPerson"},
+            {"name": "Praeteritum"}, {"name": "Auxiliary"},
+            {"name": "AuxiliaryClass"}, {"name": "PastParticiple"},
+            {"name": "Japanese"}, {"name": "Reading"},
+            {"name": "Example_Present_DE"}, {"name": "Example_Present_JP"},
+            {"name": "Example_Perfect_DE"}, {"name": "Example_Perfect_JP"},
+            {"name": "GrammarNote"}, {"name": "Level"},
+            {"name": "AblautClass"},
+            {"name": "Audio_Infinitive"}, {"name": "Audio_Preterite"},
+            {"name": "Audio_Perfect"}, {"name": "Audio_ExamplePresent"},
+            {"name": "Audio_ExamplePerfect"},
+        ],
+        templates=[
+            {"name": "DE → JP",
+             "qfmt": read_template("verb_front.html"),
+             "afmt": read_template("verb_back.html")},
+            {"name": "JP → DE",
+             "qfmt": read_template("verb_reverse_front.html"),
+             "afmt": read_template("verb_reverse_back.html")},
+            {"name": "Partizip → Infinitiv",
+             "qfmt": read_template("verb_participle_front.html"),
+             "afmt": read_template("verb_participle_back.html")},
+        ],
+        css=css,
+    )
+
+    cloze_model = genanki.Model(
+        cfg["model_cloze_id"],
+        "German Verb Cloze (JP) + Audio",
+        fields=[
+            {"name": "Text"}, {"name": "Japanese"}, {"name": "Infinitive"},
+            {"name": "Level"}, {"name": "GrammarNote"},
+            {"name": "Audio_Sentence"},
+        ],
+        templates=[
+            {"name": "Cloze",
+             "qfmt": read_template("verb_cloze_front.html"),
+             "afmt": read_template("verb_cloze_back.html")},
+        ],
+        css=css,
+        model_type=genanki.Model.CLOZE,
+    )
+
+    # One sub-deck per level, deterministic IDs from base deck_id.
+    levels = ["A1", "A2", "B1", "B2", "C1", "C2"]
+    level_decks = {}
+    for i, lv in enumerate(levels, start=1):
+        sub = genanki.Deck(cfg["deck_id"] + i, f"{cfg['name']}::{lv}")
+        level_decks[lv] = sub
+
+    print(f"\n🎧 Building verbs deck from notes.csv...")
+    current_level = ""
+
+    for row in verb_rows:
+        lv = row["level"]
+        if lv != current_level:
+            current_level = lv
+            print(f"  📖 Niveau {lv}")
+
+        infinitive = row["infinitive"]
+        prat = row["praeteritum"]
+        pastp = row["past_participle"]
+        aux = row["auxiliary"]
+        # Perfect phrase: strip "/ist" for TTS (pick first aux if double)
+        tts_aux = aux.split("/")[0]
+        perfect_phrase = f"{tts_aux} {pastp}"
+
+        audio_inf = make_audio(infinitive, audio_dir, audio_prefix, audio_files)
+        audio_pret = make_audio(prat, audio_dir, audio_prefix, audio_files)
+        audio_perf = make_audio(perfect_phrase, audio_dir, audio_prefix, audio_files)
+        audio_ex_pres = make_audio(row["example_present_de"], audio_dir, audio_prefix, audio_files) if row["example_present_de"] else ""
+        audio_ex_perf = make_audio(row["example_perfect_de"], audio_dir, audio_prefix, audio_files) if row["example_perfect_de"] else ""
+
+        tag = f"{lv}_不規則動詞"
+        note = genanki.Note(
+            model=verb_model,
+            fields=[
+                infinitive, row["third_person"], prat, aux,
+                auxiliary_class(aux), pastp,
+                row["japanese"], row["reading"],
+                row["example_present_de"], row["example_present_jp"],
+                row["example_perfect_de"], row["example_perfect_jp"],
+                row["grammar_note"], lv, row["ablaut_class"],
+                audio_inf, audio_pret, audio_perf, audio_ex_pres, audio_ex_perf,
+            ],
+            tags=[tag],
+        )
+        level_decks[lv].add_note(note)
+
+    current_level = ""
+    for row in cloze_rows:
+        lv = row["level"]
+        if lv != current_level:
+            current_level = lv
+            print(f"  📖 Cloze Niveau {lv}")
+
+        # For cloze audio, synthesise the plain-text (without {{c1::}} wrapping).
+        plain = re.sub(r"\{\{c1::([^}]*)\}\}", r"\1", row["text"])
+        audio_sentence = make_audio(plain, audio_dir, audio_prefix, audio_files) if plain else ""
+
+        tag = f"{lv}_不規則動詞_Cloze"
+        note = genanki.Note(
+            model=cloze_model,
+            fields=[
+                row["text"], row["japanese"], row["infinitive"],
+                lv, row["grammar_note"], audio_sentence,
+            ],
+            tags=[tag],
+        )
+        level_decks[lv].add_note(note)
+
+    output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
+    package = genanki.Package(list(level_decks.values()))
+    package.media_files = audio_files
+    package.write_to_file(output_path)
+
+    file_size = os.path.getsize(output_path)
+    total_notes = sum(len(d.notes) for d in level_decks.values())
+    print(f"\n  ✅ Verbs deck: {output_path}")
+    print(f"  📝 Notes: {total_notes}  |  🎧 Audio: {len(audio_files)}  |  📦 {file_size/1024/1024:.1f} MB")
+
+
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "all"):
-        print("Usage: python src/generate.py <a1|a2|all>")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "verbs", "all"):
+        print("Usage: python src/generate.py <a1|a2|verbs|all>")
         sys.exit(1)
 
     target = sys.argv[1]
-    levels = ["a1", "a2"] if target == "all" else [target]
-    for level in levels:
-        build_deck(level)
-    print("\n\U0001f389 Done!")
+    if target == "all":
+        targets = ["a1", "a2", "verbs"]
+    else:
+        targets = [target]
+
+    for t in targets:
+        if t == "verbs":
+            build_verbs_deck()
+        else:
+            build_deck(t)
+    print("\n🎉 Done!")
 
 
 if __name__ == "__main__":
