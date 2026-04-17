@@ -14,12 +14,13 @@ def test_read_notes_returns_verb_and_cloze_rows(monkeypatch, tmp_path):
     monkeypatch.setattr(generate, "SRC_DIR", str(tmp_path))
 
     result = generate.read_notes("verbs")
-    # Expect 4 lists: (vocab, phrases, verbs, clozes)
-    assert len(result) == 4
-    vocab, phrases, verbs, clozes = result
+    # Expect 5 lists: (vocab, phrases, sentences, verbs, clozes)
+    assert len(result) == 5
+    vocab, phrases, sentences, verbs, clozes = result
 
     assert vocab == []
     assert phrases == []
+    assert sentences == []
     assert len(verbs) == 1
     assert len(clozes) == 1
 
@@ -50,6 +51,6 @@ def test_read_notes_returns_verb_and_cloze_rows(monkeypatch, tmp_path):
 def test_existing_vocab_phrase_still_parsed(tmp_path, monkeypatch):
     # Make sure A1 still reads correctly (regression check).
     result = generate.read_notes("a1")
-    # Don't assert exact counts (content may change), just structure.
+    # a1/a2 return 3-tuple (vocab, phrases, sentences); verbs returns 5-tuple.
     assert isinstance(result, tuple)
-    assert len(result) in (2, 4)  # backward-compat: old callers expect 2-tuple
+    assert len(result) == 3

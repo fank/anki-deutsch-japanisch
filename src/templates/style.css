@@ -66,6 +66,27 @@
 }
 hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
 
+/* Sentence notetype (A1/A2 decks) */
+.grammar-focus {
+  font-size: 13px;
+  color: #8e44ad;
+  background: #f5eef8;
+  padding: 3px 10px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+.german-sentence {
+  font-size: 26px;
+  color: #1a5276;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.german-sentence b {
+  color: #8e44ad;
+  text-decoration: underline;
+}
+
 /* ========================================================= */
 /* Irregular-verbs deck (additive — does not affect A1/A2)   */
 /* ========================================================= */
@@ -175,6 +196,11 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
 }
 
 .card.nightMode hr { border-top-color: #444; }
+
+/* Sentence notetype night-mode overrides */
+.card.nightMode .grammar-focus    { color: #d4a0e8; background: #3a2f40; }
+.card.nightMode .german-sentence  { color: #6ab0d8; }
+.card.nightMode .german-sentence b { color: #d4a0e8; }
 
 /* Verbs deck night-mode overrides */
 .card.nightMode .form-table .form-label     { color: #a0a0a0; }

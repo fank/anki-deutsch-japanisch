@@ -124,13 +124,14 @@ def read_config(level):
 def read_notes(level):
     """Read notes.csv (Anki-native TSV) for a given level.
 
-    For 'a1'/'a2': returns (vocab_rows, phrase_rows) — backward compatible.
-    For 'verbs': returns (vocab_rows, phrase_rows, verb_rows, cloze_rows).
-                 vocab_rows and phrase_rows will be empty lists.
+    For 'a1'/'a2': returns (vocab_rows, phrase_rows, sentence_rows).
+    For 'verbs': returns (vocab_rows, phrase_rows, sentence_rows, verb_rows, cloze_rows).
+                 vocab_rows, phrase_rows, and sentence_rows will be empty lists.
     """
     path = os.path.join(SRC_DIR, level, "notes.csv")
     vocab = []
     phrases = []
+    sentences = []
     verbs = []
     clozes = []
 
@@ -155,6 +156,12 @@ def read_notes(level):
                 "german": row[2], "japanese": row[5], "reading": row[6],
                 "grammar_note": row[10], "topic": row[11],
             })
+        elif notetype == "Sentence":
+            sentences.append({
+                "german": row[2], "grammar_focus": row[3],
+                "japanese": row[5], "grammar_note": row[10],
+                "topic": row[11], "tts_text": row[8],
+            })
         elif notetype == "Verb":
             verbs.append({
                 "infinitive": row[2], "third_person": row[3],
@@ -174,8 +181,8 @@ def read_notes(level):
             })
 
     if level == "verbs":
-        return vocab, phrases, verbs, clozes
-    return vocab, phrases
+        return vocab, phrases, sentences, verbs, clozes
+    return vocab, phrases, sentences
 
 
 # ============================================================
@@ -218,7 +225,7 @@ def build_deck(level):
     audio_prefix = f"de_{level}"
     css = read_css()
 
-    vocab_rows, phrase_rows = read_notes(level)
+    vocab_rows, phrase_rows, sentence_rows = read_notes(level)
 
     vocab_model = genanki.Model(
         cfg["model_vocab_id"],
@@ -250,6 +257,21 @@ def build_deck(level):
         ],
         css=css,
     )
+
+    if "model_sentence_id" in cfg:
+        sentence_model = genanki.Model(
+            cfg["model_sentence_id"],
+            f"German {level.upper()} Sentences (JP) + Audio",
+            fields=[
+                {"name": "German"}, {"name": "Japanese"}, {"name": "GrammarFocus"},
+                {"name": "GrammarNote"}, {"name": "Topic"}, {"name": "Level"},
+                {"name": "Audio"},
+            ],
+            templates=[
+                {"name": "DE \u2192 JP", "qfmt": read_template("sentence_front.html"), "afmt": read_template("sentence_back.html")},
+            ],
+            css=css,
+        )
 
     deck = genanki.Deck(cfg["deck_id"], cfg["name"])
     deck.description = cfg["description"]
@@ -298,6 +320,24 @@ def build_deck(level):
         deck.add_note(note)
         note_count += 1
 
+    if "model_sentence_id" in cfg:
+        for row in sentence_rows:
+            topic = row["topic"]
+            if topic != current_topic:
+                current_topic = topic
+                print(f"  \U0001f4d6 {topic}")
+
+            audio = make_audio(row["tts_text"], audio_dir, audio_prefix, audio_files)
+            tag = topic.replace(" ", "_").replace("&", "und")
+            note = genanki.Note(
+                model=sentence_model,
+                fields=[row["german"], row["japanese"], row["grammar_focus"],
+                        row["grammar_note"], topic, level, audio],
+                tags=[tag],
+            )
+            deck.add_note(note)
+            note_count += 1
+
     output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
     package = genanki.Package(deck)
     package.media_files = audio_files
@@ -320,7 +360,7 @@ def build_verbs_deck():
     audio_prefix = "de_verbs"
     css = read_css()
 
-    _, _, verb_rows, cloze_rows = read_notes("verbs")
+    _, _, _, verb_rows, cloze_rows = read_notes("verbs")
 
     # Models
     verb_model = genanki.Model(
