@@ -129,3 +129,46 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
   font-style: italic;
   margin-left: 8px;
 }
+
+/* ========================================================= */
+/* Night mode (Anki adds .nightMode class to .card)          */
+/* Lighter variants of all text colors for dark background   */
+/* ========================================================= */
+
+.card.nightMode {
+  color: #e5e5e5;
+  background-color: #2b2b2b;
+}
+
+.card.nightMode .german-word   { color: #6ab0d8; }
+.card.nightMode .article       { color: #aaa; }
+.card.nightMode .article-der   { color: #6ab0d8; }
+.card.nightMode .article-die   { color: #e87a6f; }
+.card.nightMode .article-das   { color: #7ed695; }
+
+.card.nightMode .japanese      { color: #e5e5e5; }
+.card.nightMode .reading       { color: #a8b0b2; }
+.card.nightMode .pos           { color: #999; }
+.card.nightMode .plural        { color: #bbb; }
+
+.card.nightMode .example {
+  color: #c8c8c8;
+  border-left-color: #555;
+}
+
+.card.nightMode .grammar-note {
+  color: #d4a0e8;
+  background: #3a2f40;
+}
+
+.card.nightMode hr { border-top-color: #444; }
+
+/* Verbs deck night-mode overrides */
+.card.nightMode .form-table .form-label     { color: #a0a0a0; }
+.card.nightMode .form-table .form-irregular { color: #e87a6f; }
+.card.nightMode .aux-hat                    { color: #6ab0d8; }
+.card.nightMode .aux-ist                    { color: #7ed695; }
+.card.nightMode .aux-hat-ist                { color: #f2a670; }
+.card.nightMode .cloze                      { color: #f2a670; }
+.card.nightMode .infinitive-hint            { color: #a8b0b2; }
+.card.nightMode .ablaut-tag                 { color: #a8b0b2; }
