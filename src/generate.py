@@ -32,6 +32,45 @@ def auxiliary_class(auxiliary: str) -> str:
     return "aux-" + auxiliary.replace("/", "-")
 
 
+def ablaut_display(infinitive: str, preterite: str, participle: str, ablaut_class: str) -> str:
+    """Render 'infinitive → preterite → participle' with stem vowels highlighted.
+
+    Takes an AblautClass like 'e-a-o' and produces HTML with each stem vowel
+    wrapped in <b class="stem-vowel">…</b>. Returns empty string if ablaut_class
+    is empty or malformed (e.g. fully-irregular verbs with no ablaut pattern).
+
+    Heuristic: find the LAST occurrence of the stem vowel BEFORE the '-en'
+    infinitive/participle ending. This correctly locates the stem vowel even
+    for verbs with an inseparable prefix whose own vowel would otherwise be
+    matched first (e.g. 'empfehlen' → 'empf<e>hlen', not '<e>mpfehlen').
+    Falls back to a full-word search if the stripped form doesn't contain
+    the vowel (covers short preterites like 'kam' and participles where the
+    digraph straddles the ending like 'geschrien').
+    """
+    if not ablaut_class:
+        return ""
+    parts = ablaut_class.split("-")
+    if len(parts) != 3:
+        return ""
+    v_inf, v_pret, v_past = parts
+
+    def highlight(word, vowel):
+        stripped = word[:-2] if len(word) > 2 else word
+        idx = stripped.rfind(vowel)
+        if idx == -1:
+            idx = word.rfind(vowel)
+        if idx == -1:
+            return word
+        end = idx + len(vowel)
+        return word[:idx] + '<b class="stem-vowel">' + word[idx:end] + '</b>' + word[end:]
+
+    return (
+        highlight(infinitive, v_inf)
+        + " → " + highlight(preterite, v_pret)
+        + " → " + highlight(participle, v_past)
+    )
+
+
 def to_cloze(sentence: str, aux: str, participle: str) -> str:
     """Wrap the auxiliary verb and past participle in {{c1::...}} for Anki Cloze.
 
@@ -295,7 +334,7 @@ def build_verbs_deck():
             {"name": "Example_Present_DE"}, {"name": "Example_Present_JP"},
             {"name": "Example_Perfect_DE"}, {"name": "Example_Perfect_JP"},
             {"name": "GrammarNote"}, {"name": "Level"},
-            {"name": "AblautClass"},
+            {"name": "AblautClass"}, {"name": "AblautDisplay"},
             {"name": "Audio_Infinitive"}, {"name": "Audio_Preterite"},
             {"name": "Audio_Perfect"}, {"name": "Audio_ExamplePresent"},
             {"name": "Audio_ExamplePerfect"},
@@ -362,6 +401,7 @@ def build_verbs_deck():
         audio_ex_perf = make_audio(row["example_perfect_de"], audio_dir, audio_prefix, audio_files) if row["example_perfect_de"] else ""
 
         tag = f"{lv}_不規則動詞"
+        ablaut_html = ablaut_display(infinitive, prat, pastp, row["ablaut_class"])
         note = genanki.Note(
             model=verb_model,
             fields=[
@@ -370,7 +410,7 @@ def build_verbs_deck():
                 row["japanese"], row["reading"],
                 row["example_present_de"], row["example_present_jp"],
                 row["example_perfect_de"], row["example_perfect_jp"],
-                row["grammar_note"], lv, row["ablaut_class"],
+                row["grammar_note"], lv, row["ablaut_class"], ablaut_html,
                 audio_inf, audio_pret, audio_perf, audio_ex_pres, audio_ex_perf,
             ],
             tags=[tag],

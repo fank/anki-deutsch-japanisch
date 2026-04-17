@@ -130,6 +130,19 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
   margin-left: 8px;
 }
 
+/* Ablaut display: infinitive → preterite → participle with stem vowels highlighted */
+.ablaut-display {
+  font-size: 16px;
+  color: #666;
+  margin-top: 12px;
+  font-style: italic;
+}
+.stem-vowel {
+  color: #c0392b;
+  font-weight: bold;
+  font-style: normal;
+}
+
 /* ========================================================= */
 /* Night mode (Anki adds .nightMode class to .card)          */
 /* Lighter variants of all text colors for dark background   */
@@ -172,3 +185,5 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
 .card.nightMode .cloze                      { color: #f2a670; }
 .card.nightMode .infinitive-hint            { color: #a8b0b2; }
 .card.nightMode .ablaut-tag                 { color: #a8b0b2; }
+.card.nightMode .ablaut-display             { color: #b8b8b8; }
+.card.nightMode .stem-vowel                 { color: #f2a670; }
