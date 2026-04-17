@@ -6,9 +6,10 @@ Reads card data from notes.csv (Anki-native TSV) and deck config from JSON,
 generates TTS audio, and builds .apkg decks.
 
 Usage:
-    python src/generate.py a1    # Build A1 deck
-    python src/generate.py a2    # Build A2 deck
-    python src/generate.py all   # Build both
+    python src/generate.py a1     # Build A1 deck
+    python src/generate.py a2     # Build A2 deck
+    python src/generate.py verbs  # Build irregular-verbs deck
+    python src/generate.py all    # Build all three decks
 """
 
 import csv
@@ -351,7 +352,7 @@ def build_verbs_deck():
         pastp = row["past_participle"]
         aux = row["auxiliary"]
         # Perfect phrase: strip "/ist" for TTS (pick first aux if double)
-        tts_aux = aux.split("/")[0]
+        tts_aux = aux.split("/")[0].strip()
         perfect_phrase = f"{tts_aux} {pastp}"
 
         audio_inf = make_audio(infinitive, audio_dir, audio_prefix, audio_files)
@@ -374,6 +375,8 @@ def build_verbs_deck():
             ],
             tags=[tag],
         )
+        if lv not in level_decks:
+            raise ValueError(f"Unknown level {lv!r} for verb {infinitive!r}; expected one of {list(level_decks)}")
         level_decks[lv].add_note(note)
 
     current_level = ""
@@ -396,6 +399,8 @@ def build_verbs_deck():
             ],
             tags=[tag],
         )
+        if lv not in level_decks:
+            raise ValueError(f"Unknown level {lv!r} in cloze row for {row['infinitive']!r}; expected one of {list(level_decks)}")
         level_decks[lv].add_note(note)
 
     output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
