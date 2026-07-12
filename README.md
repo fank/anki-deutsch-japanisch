@@ -63,6 +63,22 @@ Grab the pre-built `.apkg` files from the [Releases](../../releases) page and im
 | 21 | 形容詞・副詞 | A2 adjectives & adverbs |
 | 22 | 文法ポイント | Grammar summary cards |
 
+### B1 — 中級 (Mittelstufe) · 1,834 notes · 3,600+ cards
+
+The official **Goethe-Zertifikat B1 Wortliste**, fetched from the DWDS API. All German words, articles (for nouns), and part-of-speech tags are populated from the official source.
+
+| Type | Count |
+|------|-------|
+| 名詞 (Substantive) | 1,032 |
+| 動詞 (Verben) | 393 |
+| 形容詞 (Adjektive) | 225 |
+| 副詞 (Adverbien) | 69 |
+| その他 | 115 |
+
+**Note:** Japanese translations, readings, and example sentences are ready to be filled in — see the workflow below.
+
+Source: [DWDS — Wortschatz Goethe-Zertifikat B1](https://www.dwds.de/lemma/wortschatz-goethe-zertifikat/B1)
+
 ### 不規則動詞 — Unregelmäßige Verben · 348 notes · 696 cards · A1–C2
 
 Strong and irregular German verbs grouped by language level, with all principal parts (Infinitive, 3.P.Sg., Präteritum, Perfekt with auxiliary), Japanese meanings, katakana, and present- and perfect-tense example sentences.
@@ -105,6 +121,11 @@ Source: [deutschlernerblog.de — unregelmäßige und starke Verben nach Sprachn
 │   │   ├── notes.csv         # A2 card data
 │   │   ├── config.json
 │   │   └── media/            # A2 audio files
+│   ├── b1/
+│   │   ├── notes.csv         # B1 card data (from official Goethe Wortliste)
+│   │   ├── config.json
+│   │   ├── fetch_b1.py       # Fetches official B1 word list from DWDS
+│   │   └── media/            # B1 audio files
 │   └── verbs/
 │       ├── notes.csv         # Irregular verbs data (A1–C2)
 │       ├── config.json
@@ -122,13 +143,35 @@ Card data lives in `notes.csv` — a single tab-separated file per level using A
 ```bash
 pip install -r requirements.txt
 
-make all    # Build all three decks
+make all    # Build all four decks
 make a1     # Build A1 only
 make a2     # Build A2 only
+make b1     # Build B1 only
 make verbs  # Build irregular verbs only
+make fetch-b1   # Re-fetch official B1 word list from DWDS → updates notes.csv
 ```
 
 Output goes to `output/`. Audio files are cached in `src/*/media/` — subsequent builds skip existing audio.
+
+## 🗾 Filling in Japanese Translations for B1
+
+The B1 deck's `notes.csv` is generated from the official Goethe B1 Wortliste via DWDS. The German words, articles, and POS tags are complete, but the Japanese columns are empty. To fill them:
+
+1. Re-fetch the latest official word list:
+   ```bash
+   make fetch-b1
+   ```
+2. Fill in these columns in `src/b1/notes.csv`:
+   - **japanese** — Japanese translation
+   - **reading** — Katakana pronunciation guide
+   - **example_de** — German example sentence
+   - **example_jp** — Japanese translation of example sentence
+3. Build the deck:
+   ```bash
+   make b1
+   ```
+
+This separation keeps the word source authoritative (Goethe-Institut) while allowing translations to be added independently.
 
 ## 📱 Importing
 

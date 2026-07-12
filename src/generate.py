@@ -495,13 +495,13 @@ def build_verbs_deck():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "verbs", "all"):
-        print("Usage: python src/generate.py <a1|a2|verbs|all>")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "all"):
+        print("Usage: python src/generate.py <a1|a2|b1|verbs|all>")
         sys.exit(1)
 
     target = sys.argv[1]
     if target == "all":
-        targets = ["a1", "a2", "verbs"]
+        targets = ["a1", "a2", "b1", "verbs"]
     else:
         targets = [target]
 

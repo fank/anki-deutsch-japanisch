@@ -1,0 +1,10 @@
+{
+  "level": "B1",
+  "deck_id": 2059400440,
+  "model_vocab_id": 1607392519,
+  "model_phrase_id": 1607392520,
+  "model_sentence_id": 1607392521,
+  "name": "ドイツ語 B1 - Deutsch B1 für Japanischsprachige",
+  "description": "ドイツ語B1レベルの語彙（日本語話者向け）音声付き\nDeutsch B1 Wortschatz für japanische Muttersprachler mit Audio\n\n出典: Goethe-Zertifikat B1 Wortliste (DWDS)\nhttps://www.dwds.de/lemma/wortschatz-goethe-zertifikat/B1\n\nA2修了者向け。学習順序に沿って整理されています。",
+  "output_filename": "deutsch_b1_japanisch.apkg"
+}
