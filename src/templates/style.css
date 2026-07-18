@@ -213,3 +213,15 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
 .card.nightMode .ablaut-tag                 { color: #a8b0b2; }
 .card.nightMode .ablaut-display             { color: #b8b8b8; }
 .card.nightMode .stem-vowel                 { color: #f2a670; }
+
+/* Leben in Deutschland (multiple choice) */
+.lid-question { font-size: 1.3em; font-weight: bold; margin: 12px 0; }
+.lid-image img { max-width: 100%; margin: 8px 0; }
+.lid-options { text-align: left; margin: 12px auto; max-width: 480px; padding-left: 0; list-style: none; }
+.lid-options li { padding: 6px 10px; margin: 4px 0; border: 1px solid #ccc; border-radius: 6px; }
+.lid-options li::before { content: attr(data-letter) ") "; font-weight: bold; }
+.lid-options li.lid-correct { background: #d4edda; border-color: #28a745; }
+.lid-answer { font-weight: bold; color: #28a745; margin: 10px 0; }
+.card.nightMode .lid-options li             { border-color: #555; }
+.card.nightMode .lid-options li.lid-correct { background: #1e4620; border-color: #7ed695; }
+.card.nightMode .lid-answer                 { color: #7ed695; }
