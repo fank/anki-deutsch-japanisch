@@ -96,6 +96,18 @@ Each verb produces 4 cards: Infinitive → meaning+forms, meaning → Infinitive
 
 Source: [deutschlernerblog.de — unregelmäßige und starke Verben nach Sprachniveau](https://deutschlernerblog.de/1100-unregelmaessige-und-starke-deutsche-verben-nach-sprachniveau-a1-c2/).
 
+### Leben in Deutschland — 帰化・定住テスト対策 · 310 notes
+
+「Leben in Deutschland」テストの全310問（連邦300問＋バーデン＝ヴュルテンベルク州10問）。
+本番同様の4択形式（公式カタログの出題文・選択肢をそのまま使用、画像問題も収録）、裏面に日本語解説付き。音声なし。
+
+| Sub-deck | Count | Scope |
+|----------|-------|-------|
+| 01 Allgemein | 300 | 連邦共通の問題 (Fragen 1–300) |
+| 02 Baden-Württemberg | 10 | BW州の問題（他州の方はこのサブデッキを削除してください） |
+
+Source: [BAMF — Gesamtfragenkatalog zum Test „Leben in Deutschland"](https://www.bamf.de/)
+
 ## 🎴 Card Features
 
 - **Bidirectional vocabulary**: DE→JP (listening) and JP→DE (production)
@@ -126,10 +138,15 @@ Source: [deutschlernerblog.de — unregelmäßige und starke Verben nach Sprachn
 │   │   ├── config.json
 │   │   ├── fetch_b1.py       # Fetches official B1 word list from DWDS
 │   │   └── media/            # B1 audio files
-│   └── verbs/
-│       ├── notes.csv         # Irregular verbs data (A1–C2)
+│   ├── verbs/
+│   │   ├── notes.csv         # Irregular verbs data (A1–C2)
+│   │   ├── config.json
+│   │   └── media/            # Verbs audio files
+│   └── lid/
+│       ├── notes.csv         # Leben-in-Deutschland questions (310, with JP explanations)
 │       ├── config.json
-│       └── media/            # Verbs audio files
+│       ├── fetch_lid.py      # Fetches official BAMF question catalog PDF + images
+│       └── media/            # Question images (Wappen, Stimmzettel, …)
 ├── Makefile
 ├── requirements.txt
 └── .github/workflows/
@@ -143,12 +160,14 @@ Card data lives in `notes.csv` — a single tab-separated file per level using A
 ```bash
 pip install -r requirements.txt
 
-make all    # Build all four decks
+make all    # Build all five decks
 make a1     # Build A1 only
 make a2     # Build A2 only
 make b1     # Build B1 only
 make verbs  # Build irregular verbs only
+make lid    # Build Leben-in-Deutschland deck only
 make fetch-b1   # Re-fetch official B1 word list from DWDS → updates notes.csv
+make fetch-lid  # Re-fetch official BAMF question catalog PDF + extract images
 ```
 
 Output goes to `output/`. Audio files are cached in `src/*/media/` — subsequent builds skip existing audio.
