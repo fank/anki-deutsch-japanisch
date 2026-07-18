@@ -20,6 +20,9 @@ lid:
 fetch-b1:
 	python src/b1/fetch_b1.py
 
+fetch-lid:
+	python src/lid/fetch_lid.py
+
 clean:
 	rm -rf output/
 
