@@ -222,7 +222,7 @@ hr { border: none; border-top: 1px solid #eee; margin: 15px 0; }
 .lid-options li::before { content: attr(data-letter) ") "; font-weight: bold; }
 .lid-options li.lid-correct { background: #d4edda; border-color: #28a745; }
 .lid-answer { font-weight: bold; color: #28a745; margin: 10px 0; }
-.lid-explanation { font-size: 14px; color: #8e44ad; background: #f5eef8; padding: 8px 12px; border-radius: 5px; text-align: left; max-width: 480px; margin: 10px auto 0; }
+.lid-explanation { font-size: 14px; color: #8e44ad; background: #f5eef8; padding: 8px 12px; border-radius: 5px; text-align: left; width: fit-content; margin: 10px auto 0; }
 .card.nightMode .lid-options li             { border-color: #555; }
 .card.nightMode .lid-options li.lid-correct { background: #1e4620; border-color: #7ed695; }
 .card.nightMode .lid-answer                 { color: #7ed695; }
