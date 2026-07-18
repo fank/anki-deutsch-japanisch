@@ -1,6 +1,6 @@
-.PHONY: all a1 a2 b1 verbs fetch-b1 clean install
+.PHONY: all a1 a2 b1 verbs lid fetch-b1 fetch-lid clean install
 
-all: a1 a2 b1 verbs
+all: a1 a2 b1 verbs lid
 
 a1:
 	python src/generate.py a1
@@ -13,6 +13,9 @@ b1:
 
 verbs:
 	python src/generate.py verbs
+
+lid:
+	python src/generate.py lid
 
 fetch-b1:
 	python src/b1/fetch_b1.py

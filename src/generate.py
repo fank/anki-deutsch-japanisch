@@ -185,6 +185,27 @@ def read_notes(level):
     return vocab, phrases, sentences
 
 
+def read_lid_notes(path=None):
+    """Read the Leben-in-Deutschland notes.csv (Anki-native TSV)."""
+    if path is None:
+        path = os.path.join(SRC_DIR, "lid", "notes.csv")
+    rows_out = []
+    with open(path, "r", encoding="utf-8") as f:
+        rows = [line.rstrip("\n") for line in f if not line.startswith("#")]
+    reader = csv.reader(rows, delimiter="\t")
+    for row in reader:
+        if not row:
+            continue
+        if row[0] != "LiD":
+            raise ValueError(f"Unexpected notetype {row[0]!r} in LiD notes")
+        rows_out.append({
+            "deck": row[1], "nummer": row[2], "frage": row[3], "bild": row[4],
+            "a": row[5], "b": row[6], "c": row[7], "d": row[8],
+            "antwort": row[9], "erklaerung_jp": row[10], "tags": row[11],
+        })
+    return rows_out
+
+
 # ============================================================
 # Audio generation
 # ============================================================
@@ -494,20 +515,79 @@ def build_verbs_deck():
     print(f"  📝 Notes: {total_notes}  |  🎧 Audio: {len(audio_files)}  |  📦 {file_size/1024/1024:.1f} MB")
 
 
+def build_lid_deck():
+    """Build the Leben-in-Deutschland deck (2 sub-decks, images, no audio)."""
+    cfg = read_config("lid")
+    media_dir = os.path.join(SRC_DIR, "lid", "media")
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+    css = read_css()
+
+    mc_model = genanki.Model(
+        cfg["model_mc_id"],
+        "Leben in Deutschland (Multiple Choice, JP)",
+        fields=[
+            {"name": "Nummer"}, {"name": "Frage"}, {"name": "Bild"},
+            {"name": "A"}, {"name": "B"}, {"name": "C"}, {"name": "D"},
+            {"name": "Antwort"}, {"name": "ErklärungJP"},
+        ],
+        templates=[
+            {"name": "Multiple Choice",
+             "qfmt": read_template("lid_front.html"),
+             "afmt": read_template("lid_back.html")},
+        ],
+        css=css,
+    )
+
+    rows = read_lid_notes()
+    subdeck_names = sorted({r["deck"] for r in rows})
+    subdecks = {name: genanki.Deck(cfg["deck_id"] + i, name)
+                for i, name in enumerate(subdeck_names, start=1)}
+
+    media_files = []
+    print("\n📋 Building LiD deck from notes.csv...")
+    for r in rows:
+        if r["bild"]:
+            m = re.search(r'src="([^"]+)"', r["bild"])
+            img_path = os.path.join(media_dir, m.group(1))
+            if not os.path.exists(img_path):
+                raise FileNotFoundError(f"Image missing for Frage {r['nummer']}: {img_path}")
+            if img_path not in media_files:
+                media_files.append(img_path)
+        note = genanki.Note(
+            model=mc_model,
+            fields=[r["nummer"], r["frage"], r["bild"],
+                    r["a"], r["b"], r["c"], r["d"],
+                    r["antwort"], r["erklaerung_jp"]],
+            tags=[r["tags"]],
+        )
+        subdecks[r["deck"]].add_note(note)
+
+    output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
+    package = genanki.Package(list(subdecks.values()))
+    package.media_files = media_files
+    package.write_to_file(output_path)
+
+    total = sum(len(d.notes) for d in subdecks.values())
+    print(f"\n  ✅ LiD deck: {output_path}")
+    print(f"  📝 Notes: {total}  |  🖼 Images: {len(media_files)}")
+
+
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "all"):
-        print("Usage: python src/generate.py <a1|a2|b1|verbs|all>")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "lid", "all"):
+        print("Usage: python src/generate.py <a1|a2|b1|verbs|lid|all>")
         sys.exit(1)
 
     target = sys.argv[1]
     if target == "all":
-        targets = ["a1", "a2", "b1", "verbs"]
+        targets = ["a1", "a2", "b1", "verbs", "lid"]
     else:
         targets = [target]
 
     for t in targets:
         if t == "verbs":
             build_verbs_deck()
+        elif t == "lid":
+            build_lid_deck()
         else:
             build_deck(t)
     print("\n🎉 Done!")
