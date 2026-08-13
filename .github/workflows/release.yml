@@ -34,6 +34,7 @@ jobs:
             output/deutsch_a2_japanisch.apkg
             output/deutsch_verben_japanisch.apkg
             output/leben_in_deutschland.apkg
+            output/deutsch_praeteritum_japanisch.apkg
           body: |
             ## ドイツ語 Anki Decks for Japanese Speakers
 
@@ -42,5 +43,6 @@ jobs:
             - **A2** (初中級): `deutsch_a2_japanisch.apkg`
             - **不規則動詞** (A1–C2): `deutsch_verben_japanisch.apkg`
             - **Leben in Deutschland** (帰化・定住テスト＋BW州): `leben_in_deutschland.apkg`
+            - **過去形ドリル** (Präteritum, A1–C2): `deutsch_praeteritum_japanisch.apkg`
 
             Import into Anki: File → Import → select the `.apkg` file.
