@@ -108,6 +108,10 @@ Source: [deutschlernerblog.de — unregelmäßige und starke Verben nach Sprachn
 
 Source: [BAMF — Gesamtfragenkatalog zum Test „Leben in Deutschland"](https://www.bamf.de/)
 
+### 過去形ドリル — Präteritum · 204 notes · A1–C2
+
+Full Präteritum conjugation drill: front shows the infinitive with its Japanese meaning, back shows all six person forms (ich/du/er/wir/ihr/sie) with audio. Covers the 174 strong/irregular verbs from the verbs deck plus 30 common weak verbs as regular-conjugation (-te) pattern examples, grouped into A1–C2 sub-decks.
+
 ## 🎴 Card Features
 
 - **Bidirectional vocabulary**: DE→JP (listening) and JP→DE (production)
@@ -142,11 +146,16 @@ Source: [BAMF — Gesamtfragenkatalog zum Test „Leben in Deutschland"](https:/
 │   │   ├── notes.csv         # Irregular verbs data (A1–C2)
 │   │   ├── config.json
 │   │   └── media/            # Verbs audio files
-│   └── lid/
-│       ├── notes.csv         # Leben-in-Deutschland questions (310, with JP explanations)
+│   ├── lid/
+│   │   ├── notes.csv         # Leben-in-Deutschland questions (310, with JP explanations)
+│   │   ├── config.json
+│   │   ├── fetch_lid.py      # Fetches official BAMF question catalog PDF + images
+│   │   └── media/            # Question images (Wappen, Stimmzettel, …)
+│   └── praeteritum/
+│       ├── notes.csv         # Präteritum conjugation data (derived, checked in)
 │       ├── config.json
-│       ├── fetch_lid.py      # Fetches official BAMF question catalog PDF + images
-│       └── media/            # Question images (Wappen, Stimmzettel, …)
+│       ├── derive.py         # Derives all person forms from verbs/notes.csv
+│       └── media/            # Präteritum audio files
 ├── Makefile
 ├── requirements.txt
 └── .github/workflows/
@@ -160,12 +169,13 @@ Card data lives in `notes.csv` — a single tab-separated file per level using A
 ```bash
 pip install -r requirements.txt
 
-make all    # Build all five decks
+make all    # Build all six decks
 make a1     # Build A1 only
 make a2     # Build A2 only
 make b1     # Build B1 only
 make verbs  # Build irregular verbs only
 make lid    # Build Leben-in-Deutschland deck only
+make praeteritum  # Build Präteritum drill deck only
 make fetch-b1   # Re-fetch official B1 word list from DWDS → updates notes.csv
 make fetch-lid  # Re-fetch official BAMF question catalog PDF + extract images
 ```

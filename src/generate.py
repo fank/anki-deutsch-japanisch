@@ -185,6 +185,30 @@ def read_notes(level):
     return vocab, phrases, sentences
 
 
+def read_praeteritum_notes(path=None):
+    """Read the Präteritum drill notes.csv (Anki-native TSV)."""
+    if path is None:
+        path = os.path.join(SRC_DIR, "praeteritum", "notes.csv")
+    rows_out = []
+    with open(path, "r", encoding="utf-8") as f:
+        rows = [line.rstrip("\n") for line in f if not line.startswith("#")]
+    reader = csv.reader(rows, delimiter="\t")
+    for row in reader:
+        if not row:
+            continue
+        if row[0] != "Praeteritum":
+            raise ValueError(f"Unexpected notetype {row[0]!r} in Präteritum notes")
+        rows_out.append({
+            "deck": row[1], "infinitive": row[2],
+            "ich": row[3], "du": row[4], "er": row[5],
+            "wir": row[6], "ihr": row[7], "sie": row[8],
+            "japanese": row[9], "reading": row[10], "pattern": row[11],
+            "example_de": row[12], "example_jp": row[13],
+            "level": row[14], "tags": row[15],
+        })
+    return rows_out
+
+
 def read_lid_notes(path=None):
     """Read the Leben-in-Deutschland notes.csv (Anki-native TSV)."""
     if path is None:
@@ -515,6 +539,78 @@ def build_verbs_deck():
     print(f"  📝 Notes: {total_notes}  |  🎧 Audio: {len(audio_files)}  |  📦 {file_size/1024/1024:.1f} MB")
 
 
+def build_praeteritum_deck():
+    """Build the Präteritum conjugation-drill deck (6 sub-decks A1-C2)."""
+    cfg = read_config("praeteritum")
+    level_dir = os.path.join(SRC_DIR, "praeteritum")
+    audio_dir = os.path.join(level_dir, "media")
+    os.makedirs(audio_dir, exist_ok=True)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+    audio_files = []
+    audio_prefix = "de_praet"
+    css = read_css()
+
+    model = genanki.Model(
+        cfg["model_praeteritum_id"],
+        "German Präteritum Drill (JP) + Audio",
+        fields=[
+            {"name": "Infinitive"}, {"name": "Ich"}, {"name": "Du"},
+            {"name": "Er"}, {"name": "Wir"}, {"name": "Ihr"}, {"name": "Sie"},
+            {"name": "Japanese"}, {"name": "Reading"}, {"name": "Pattern"},
+            {"name": "Example_DE"}, {"name": "Example_JP"}, {"name": "Level"},
+            {"name": "Audio"}, {"name": "ExampleAudio"},
+        ],
+        templates=[
+            {"name": "Präteritum",
+             "qfmt": read_template("praeteritum_front.html"),
+             "afmt": read_template("praeteritum_back.html")},
+        ],
+        css=css,
+    )
+
+    levels = ["A1", "A2", "B1", "B2", "C1", "C2"]
+    level_decks = {lv: genanki.Deck(cfg["deck_id"] + i, f"{cfg['name']}::{lv}")
+                   for i, lv in enumerate(levels, start=1)}
+
+    rows = read_praeteritum_notes()
+    print("\n🎧 Building Präteritum deck from notes.csv...")
+    current_level = ""
+    for r in rows:
+        lv = r["level"]
+        if lv != current_level:
+            current_level = lv
+            print(f"  📖 Niveau {lv}")
+        if lv not in level_decks:
+            raise ValueError(f"Unknown level {lv!r} for verb {r['infinitive']!r}; expected one of {list(level_decks)}")
+
+        # Short conjugation audio: infinitive + singular forms.
+        tts = f"{r['infinitive']} – ich {r['ich']}, du {r['du']}, er {r['er']}"
+        audio = make_audio(tts, audio_dir, audio_prefix, audio_files)
+        ex_audio = make_audio(r["example_de"], audio_dir, audio_prefix, audio_files) if r["example_de"] else ""
+
+        note = genanki.Note(
+            model=model,
+            fields=[r["infinitive"], r["ich"], r["du"], r["er"],
+                    r["wir"], r["ihr"], r["sie"],
+                    r["japanese"], r["reading"], r["pattern"],
+                    r["example_de"], r["example_jp"], lv,
+                    audio, ex_audio],
+            tags=[r["tags"]],
+        )
+        level_decks[lv].add_note(note)
+
+    output_path = os.path.join(OUTPUT_DIR, cfg["output_filename"])
+    package = genanki.Package(list(level_decks.values()))
+    package.media_files = audio_files
+    package.write_to_file(output_path)
+
+    file_size = os.path.getsize(output_path)
+    total_notes = sum(len(d.notes) for d in level_decks.values())
+    print(f"\n  ✅ Präteritum deck: {output_path}")
+    print(f"  📝 Notes: {total_notes}  |  🎧 Audio: {len(audio_files)}  |  📦 {file_size/1024/1024:.1f} MB")
+
+
 def build_lid_deck():
     """Build the Leben-in-Deutschland deck (2 sub-decks, images, no audio)."""
     cfg = read_config("lid")
@@ -573,13 +669,13 @@ def build_lid_deck():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "lid", "all"):
-        print("Usage: python src/generate.py <a1|a2|b1|verbs|lid|all>")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "lid", "praeteritum", "all"):
+        print("Usage: python src/generate.py <a1|a2|b1|verbs|lid|praeteritum|all>")
         sys.exit(1)
 
     target = sys.argv[1]
     if target == "all":
-        targets = ["a1", "a2", "b1", "verbs", "lid"]
+        targets = ["a1", "a2", "b1", "verbs", "lid", "praeteritum"]
     else:
         targets = [target]
 
@@ -588,6 +684,8 @@ def main():
             build_verbs_deck()
         elif t == "lid":
             build_lid_deck()
+        elif t == "praeteritum":
+            build_praeteritum_deck()
         else:
             build_deck(t)
     print("\n🎉 Done!")
