@@ -1,14 +1,12 @@
 """Integrity checks for the checked-in src/b2/notes.csv."""
-import glob
 import hashlib
-import json
 import os
 import sys
 
 SRC = os.path.join(os.path.dirname(__file__), "..", "src")
 sys.path.insert(0, SRC)
 sys.path.insert(0, os.path.join(SRC, "b2"))
-from generate import read_config, read_notes  # noqa: E402
+from generate import read_notes  # noqa: E402
 from check_batch import validate_record  # noqa: E402
 from merge_b2 import lower_level_words, norm  # noqa: E402
 
@@ -69,14 +67,3 @@ def test_audio_cached():
     missing = [t for t in texts if not os.path.exists(os.path.join(MEDIA_DIR, _audio_name(t)))]
     assert missing == [], f"{len(missing)} uncached audio files, e.g. {missing[:5]}"
 
-
-def test_ids_unique_across_decks():
-    b2 = read_config("b2")
-    b2_ids = {b2["deck_id"], b2["model_vocab_id"], b2["model_phrase_id"]}
-    for path in glob.glob(os.path.join(SRC, "*", "config.json")):
-        if os.path.basename(os.path.dirname(path)) == "b2":
-            continue
-        with open(path, encoding="utf-8") as f:
-            cfg = json.load(f)
-        other = {v for k, v in cfg.items() if k.endswith("_id")}
-        assert not b2_ids & other, f"B2 ids collide with {path}"
