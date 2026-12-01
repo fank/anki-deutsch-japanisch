@@ -22,3 +22,6 @@ Thumbs.db
 # LiD source material (fetched, not redistributed)
 src/lid/gesamtfragenkatalog.pdf
 src/lid/media/raw/
+
+# B2 work batches (fetched community list + intermediate LLM output)
+src/b2/work/

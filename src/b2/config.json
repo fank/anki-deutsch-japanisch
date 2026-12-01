@@ -1,0 +1,9 @@
+{
+  "level": "B2",
+  "deck_id": 2059400550,
+  "model_vocab_id": 1607392619,
+  "model_phrase_id": 1607392620,
+  "name": "ドイツ語 B2 - Deutsch B2 für Japanischsprachige",
+  "description": "ドイツ語B2レベルの語彙・表現（日本語話者向け）音声付き\nDeutsch B2 Wortschatz & Redewendungen für japanische Muttersprachler mit Audio\n\n出典: Goethe-Zertifikat B2 Vocabulary Companion（非公式の学習者リスト）\nhttps://github.com/magdalena-trivina/goethe-zertifikat-b2-wortliste\n\nB1修了者向け。A1〜B1デッキと重複する単語は除外しています。",
+  "output_filename": "deutsch_b2_japanisch.apkg"
+}

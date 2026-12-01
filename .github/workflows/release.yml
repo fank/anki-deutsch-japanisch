@@ -32,6 +32,8 @@ jobs:
           files: |
             output/deutsch_a1_japanisch.apkg
             output/deutsch_a2_japanisch.apkg
+            output/deutsch_b1_japanisch.apkg
+            output/deutsch_b2_japanisch.apkg
             output/deutsch_verben_japanisch.apkg
             output/leben_in_deutschland.apkg
             output/deutsch_praeteritum_japanisch.apkg
@@ -41,6 +43,8 @@ jobs:
             ### Downloads
             - **A1** (初級): `deutsch_a1_japanisch.apkg`
             - **A2** (初中級): `deutsch_a2_japanisch.apkg`
+            - **B1** (中級): `deutsch_b1_japanisch.apkg`
+            - **B2** (中上級): `deutsch_b2_japanisch.apkg`
             - **不規則動詞** (A1–C2): `deutsch_verben_japanisch.apkg`
             - **Leben in Deutschland** (帰化・定住テスト＋BW州): `leben_in_deutschland.apkg`
             - **過去形ドリル** (Präteritum, A1–C2): `deutsch_praeteritum_japanisch.apkg`
