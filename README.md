@@ -2,7 +2,7 @@
 
 **ドイツ語学習用Ankiデッキ（日本語話者向け）— German Anki Decks for Japanese Speakers**
 
-Comprehensive Anki flashcard decks for learning German at A1 and A2 levels, specifically designed for native Japanese speakers. All cards include German audio pronunciation.
+Comprehensive Anki flashcard decks for learning German from A1 to B2, specifically designed for native Japanese speakers. All cards include German audio pronunciation.
 
 ## 📥 Download
 
@@ -79,6 +79,21 @@ The official **Goethe-Zertifikat B1 Wortliste**, fetched from the DWDS API. All 
 
 Source: [DWDS — Wortschatz Goethe-Zertifikat B1](https://www.dwds.de/lemma/wortschatz-goethe-zertifikat/B1)
 
+### B2 — 中上級 (Obere Mittelstufe) · 1,689 notes · 3,200+ cards
+
+About 1,700 B2 words and expressions, based on the community [Goethe-Zertifikat B2 Vocabulary Companion](https://github.com/magdalena-trivina/goethe-zertifikat-b2-wortliste). It is a learner's list collected from Easy German, Tagesschau, Lage der Nation and Deutschlandfunk, so it leans towards news, politics and economics. Goethe-Institut publishes no official B2 word list.
+
+The raw list was normalized to dictionary forms, with articles, plurals, Japanese translations, katakana, example sentences and grammar notes added. Words already in the A1–B1 decks were removed.
+
+| Type | Count |
+|------|-------|
+| 名詞 (Substantive) | 892 |
+| 形容詞 (Adjektive) | 293 |
+| 動詞 (Verben) | 286 |
+| 副詞・形容詞/副詞 (Adverbien) | 79 |
+| その他 | 5 |
+| 表現 (Redewendungen, Phrase cards) | 134 |
+
 ### 不規則動詞 — Unregelmäßige Verben · 348 notes · 696 cards · A1–C2
 
 Strong and irregular German verbs grouped by language level, with all principal parts (Infinitive, 3.P.Sg., Präteritum, Perfekt with auxiliary), Japanese meanings, katakana, and present- and perfect-tense example sentences.
@@ -142,6 +157,13 @@ Full Präteritum conjugation drill: front shows the infinitive with its Japanese
 │   │   ├── config.json
 │   │   ├── fetch_b1.py       # Fetches official B1 word list from DWDS
 │   │   └── media/            # B1 audio files
+│   ├── b2/
+│   │   ├── notes.csv         # B2 card data (normalized + translated, checked in)
+│   │   ├── config.json
+│   │   ├── fetch_b2.py       # Fetches the community B2 list → work batches
+│   │   ├── check_batch.py    # Validates a translated work batch
+│   │   ├── merge_b2.py       # Merges batches → notes.csv (drops A1–B1 overlap)
+│   │   └── media/            # B2 audio files
 │   ├── verbs/
 │   │   ├── notes.csv         # Irregular verbs data (A1–C2)
 │   │   ├── config.json
@@ -169,14 +191,17 @@ Card data lives in `notes.csv` — a single tab-separated file per level using A
 ```bash
 pip install -r requirements.txt
 
-make all    # Build all six decks
+make all    # Build all decks
 make a1     # Build A1 only
 make a2     # Build A2 only
 make b1     # Build B1 only
+make b2     # Build B2 only
 make verbs  # Build irregular verbs only
 make lid    # Build Leben-in-Deutschland deck only
 make praeteritum  # Build Präteritum drill deck only
 make fetch-b1   # Re-fetch official B1 word list from DWDS → updates notes.csv
+make fetch-b2   # Re-fetch community B2 list → src/b2/work/ batches
+make merge-b2   # Merge translated batches → src/b2/notes.csv
 make fetch-lid  # Re-fetch official BAMF question catalog PDF + extract images
 ```
 
@@ -201,6 +226,15 @@ The B1 deck's `notes.csv` is generated from the official Goethe B1 Wortliste via
    ```
 
 This separation keeps the word source authoritative (Goethe-Institut) while allowing translations to be added independently.
+
+## 🗾 Regenerating the B2 Deck
+
+`src/b2/notes.csv` is the checked-in result, so a rebuild needs only `make b2`. To regenerate it from the source list:
+
+1. `make fetch-b2` downloads the list at a pinned commit and splits it into `src/b2/work/input_NN.tsv` (gitignored).
+2. For each batch, write `src/b2/work/batch_NN.jsonl`: normalized lemma, article, plural, Japanese, katakana, example sentences and grammar note, or a drop reason. The format is in `src/b2/check_batch.py`. The current data was drafted by an LLM and then reviewed entry by entry by a second model.
+3. `python src/b2/check_batch.py src/b2/work/batch_*.jsonl` validates the batches.
+4. `make merge-b2 && make b2`
 
 ## 📱 Importing
 
