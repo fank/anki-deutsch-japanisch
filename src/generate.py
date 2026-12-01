@@ -8,8 +8,10 @@ generates TTS audio, and builds .apkg decks.
 Usage:
     python src/generate.py a1     # Build A1 deck
     python src/generate.py a2     # Build A2 deck
+    python src/generate.py b1     # Build B1 deck
+    python src/generate.py b2     # Build B2 deck
     python src/generate.py verbs  # Build irregular-verbs deck
-    python src/generate.py all    # Build all three decks
+    python src/generate.py all    # Build all decks
 """
 
 import csv
@@ -669,13 +671,13 @@ def build_lid_deck():
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "verbs", "lid", "praeteritum", "all"):
-        print("Usage: python src/generate.py <a1|a2|b1|verbs|lid|praeteritum|all>")
+    if len(sys.argv) < 2 or sys.argv[1] not in ("a1", "a2", "b1", "b2", "verbs", "lid", "praeteritum", "all"):
+        print("Usage: python src/generate.py <a1|a2|b1|b2|verbs|lid|praeteritum|all>")
         sys.exit(1)
 
     target = sys.argv[1]
     if target == "all":
-        targets = ["a1", "a2", "b1", "verbs", "lid", "praeteritum"]
+        targets = ["a1", "a2", "b1", "b2", "verbs", "lid", "praeteritum"]
     else:
         targets = [target]
 
