@@ -116,14 +116,6 @@ Each note is tagged with its topic and with `B2_exam`.
 | 20 ニュース・統計・変化 (news, statistics) | 84 |
 | 21 汎用語彙 (general vocabulary) | 75 |
 
-#### Updating from an earlier B2 deck
-
-Earlier releases shipped a different B2 word list. Importing this deck over it keeps the review history of the 144 words that both decks teach with the same meaning: those notes are updated in place. The remaining notes of the earlier deck are not removed by the import. To delete them:
-
-1. Import `deutsch_b2_japanisch.apkg` as usual (File → Import, default options).
-2. Open the Browser and search `"note:German B2*" -tag:B2_exam`. The results are exactly the notes that are no longer part of the deck.
-3. Select all results and delete them (Notes → Delete).
-
 ### 不規則動詞 — Unregelmäßige Verben · 348 notes · 696 cards · A1–C2
 
 Strong and irregular German verbs grouped by language level, with all principal parts (Infinitive, 3.P.Sg., Präteritum, Perfekt with auxiliary), Japanese meanings, katakana, and present- and perfect-tense example sentences.
@@ -194,7 +186,7 @@ Full Präteritum conjugation drill: front shows the infinitive with its Japanese
 │   │   ├── select_b2.py      # Candidate lists → deduplicated work batches
 │   │   ├── check_batch.py    # Validates a filled work batch
 │   │   ├── merge_b2.py       # Batches → notes.csv (overlap check, pinned GUIDs)
-│   │   ├── legacy.py         # GUIDs of the earlier B2 deck → legacy_guids.tsv
+│   │   ├── legacy.py         # Writes legacy_guids.tsv (GUIDs reused to keep review progress)
 │   │   ├── overlap_allowed.tsv  # A1–B1 headwords kept for a distinct meaning
 │   │   └── media/            # B2 audio files
 │   ├── verbs/
@@ -265,7 +257,7 @@ This separation keeps the word source authoritative (Goethe-Institut) while allo
 `src/b2/notes.csv` is the checked-in result, so a rebuild needs only `make b2`. To regenerate the content (work files live in the gitignored `src/b2/work/`):
 
 1. For each category in `src/b2/categories.json`, write `src/b2/work/candidates_NN.jsonl` with ranked candidate entries. The format is in `src/b2/select_b2.py`; `python src/b2/select_b2.py --check <file>` validates it.
-2. `make select-b2` merges duplicates, drops A1–B1 overlap without a reason, keeps priorities 1–2, attaches matching notes of the earlier deck and writes `input_NN.json` batches.
+2. `make select-b2` merges duplicates, drops A1–B1 overlap without a reason, keeps priorities 1–2, attaches GUIDs from `legacy_guids.tsv` for matching headwords and writes `input_NN.json` batches.
 3. For each batch, write `batch_NN.jsonl` with all card fields (format in `src/b2/check_batch.py`) and validate it with `python src/b2/check_batch.py src/b2/work/batch_*.jsonl`. The current data was drafted by an LLM and reviewed entry by entry by a second model.
 4. `make merge-b2 && make b2`, then `python src/b2/merge_b2.py --prune-media` removes audio no longer referenced.
 
