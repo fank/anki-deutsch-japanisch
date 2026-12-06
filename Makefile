@@ -1,4 +1,4 @@
-.PHONY: all a1 a2 b1 b2 verbs lid praeteritum fetch-b1 fetch-b2 merge-b2 fetch-lid clean install
+.PHONY: all a1 a2 b1 b2 verbs lid praeteritum fetch-b1 select-b2 merge-b2 fetch-lid clean install
 
 all: a1 a2 b1 b2 verbs lid praeteritum
 
@@ -26,8 +26,8 @@ praeteritum:
 fetch-b1:
 	python src/b1/fetch_b1.py
 
-fetch-b2:
-	python src/b2/fetch_b2.py
+select-b2:
+	python src/b2/select_b2.py
 
 merge-b2:
 	python src/b2/merge_b2.py
