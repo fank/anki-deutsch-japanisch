@@ -152,11 +152,13 @@ def read_notes(level):
                 "japanese": row[5], "reading": row[6], "pos": row[7],
                 "example_de": row[8], "example_jp": row[9],
                 "grammar_note": row[10], "topic": row[11],
+                "guid": row[12] if len(row) > 12 else "",
             })
         elif notetype == "Phrase":
             phrases.append({
                 "german": row[2], "japanese": row[5], "reading": row[6],
                 "grammar_note": row[10], "topic": row[11],
+                "guid": row[12] if len(row) > 12 else "",
             })
         elif notetype == "Sentence":
             sentences.append({
@@ -325,6 +327,9 @@ def build_deck(level):
 
     note_count = 0
     current_topic = ""
+    # Column 13 may pin a note's Anki GUID ("#guid column:13"). Without it,
+    # genanki derives the GUID from all field values.
+    extra_tags = cfg.get("extra_tags", [])
 
     print(f"\n\U0001f3a7 Building {level.upper()} deck from notes.csv...")
 
@@ -345,7 +350,8 @@ def build_deck(level):
             fields=[german, article, row["plural"], row["japanese"], row["reading"],
                     row["pos"], row["example_de"], row["example_jp"],
                     row["grammar_note"], topic, level, audio, ex_audio],
-            tags=[tag],
+            tags=[tag] + extra_tags,
+            guid=row["guid"] or None,
         )
         deck.add_note(note)
         note_count += 1
@@ -362,7 +368,8 @@ def build_deck(level):
             model=phrase_model,
             fields=[row["german"], row["japanese"], row["reading"],
                     row["grammar_note"], topic, level, audio],
-            tags=[tag],
+            tags=[tag] + extra_tags,
+            guid=row["guid"] or None,
         )
         deck.add_note(note)
         note_count += 1

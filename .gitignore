@@ -23,5 +23,5 @@ Thumbs.db
 src/lid/gesamtfragenkatalog.pdf
 src/lid/media/raw/
 
-# B2 work batches (fetched community list + intermediate LLM output)
+# B2 work files (candidate lists, batches, review logs)
 src/b2/work/

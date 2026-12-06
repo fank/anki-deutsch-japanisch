@@ -79,20 +79,50 @@ The official **Goethe-Zertifikat B1 Wortliste**, fetched from the DWDS API. All 
 
 Source: [DWDS — Wortschatz Goethe-Zertifikat B1](https://www.dwds.de/lemma/wortschatz-goethe-zertifikat/B1)
 
-### B2 — 中上級 (Obere Mittelstufe) · 1,689 notes · 3,200+ cards
+### B2 — 中上級 (Obere Mittelstufe) · 1,809 notes · 3,552 cards
 
-About 1,700 B2 words and expressions, based on the community [Goethe-Zertifikat B2 Vocabulary Companion](https://github.com/magdalena-trivina/goethe-zertifikat-b2-wortliste). It is a learner's list collected from Easy German, Tagesschau, Lage der Nation and Deutschlandfunk, so it leans towards news, politics and economics. Goethe-Institut publishes no official B2 word list.
+An exam-oriented B2 deck for adults preparing for **telc Deutsch B2** (primary) or the **Goethe-Zertifikat B2**: 1,743 vocabulary notes (two cards each, DE→JP and JP→DE) and 66 fixed expressions (one card each). Every note has German audio.
 
-The raw list was normalized to dictionary forms, with articles, plurals, Japanese translations, katakana, example sentences and grammar notes added. Words already in the A1–B1 decks were removed.
+The vocabulary was chosen for what the exams ask learners to do. The public model tests ([telc Deutsch B2 Übungstest 1](https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b2/), [Goethe-Zertifikat B2 Modellsatz Erwachsene](https://www.goethe.de/ins/de/de/prf/prf/gzb2/ue9.html)) were used only as a reference for task types and topics. No exam or textbook text is copied, and all examples are original. Selection rules:
 
-| Type | Count |
-|------|-------|
-| 名詞 (Substantive) | 892 |
-| 形容詞 (Adjektive) | 293 |
-| 動詞 (Verben) | 286 |
-| 副詞・形容詞/副詞 (Adverbien) | 79 |
-| その他 | 5 |
-| 表現 (Redewendungen, Phrase cards) | 134 |
+- **Understanding the exam**: instruction and question words, and connectors and discourse markers (contrast, cause, sequence, conclusion) that make long listening and reading texts easier to follow.
+- **Producing language**: reusable frames for giving an opinion, weighing pros and cons, responding to others, making and negotiating suggestions, structuring a short talk, and writing semi-formal letters (requests and complaints).
+- **General topics** with broadly useful words (*ein Attest vorlegen*, *einen Antrag stellen*); narrow professional terms are left out.
+- **No repetition of A1–B1**: a headword from the A1–B1 decks appears only when it teaches a distinct meaning, e.g. *laut* (according to) or *abnehmen* (decrease, in statistics). These are listed with their reason in `src/b2/overlap_allowed.tsv`.
+
+Each note is tagged with its topic and with `B2_exam`.
+
+| Topic | Notes |
+|-------|-------|
+| 01 試験の指示・設問 (exam instructions) | 73 |
+| 02 論理展開・談話標識 (connectors, discourse markers) | 108 |
+| 03 意見・賛否 (opinions, pros and cons) | 102 |
+| 04 提案・計画・合意 (suggestions, planning) | 88 |
+| 05 発表・経験を語る (talks, experiences) | 73 |
+| 06 手紙・メール (letters, emails) | 95 |
+| 07 名詞動詞結合 (Nomen-Verb-Verbindungen) | 87 |
+| 08 前置詞と結びつく動詞・形容詞 (fixed prepositions) | 88 |
+| 09 教育・学習 (education) | 83 |
+| 10 仕事・職業 (work) | 112 |
+| 11 住居・生活 (housing) | 88 |
+| 12 健康・医療 (health) | 110 |
+| 13 メディア・コミュニケーション (media) | 105 |
+| 14 テクノロジー・デジタル (technology) | 56 |
+| 15 環境・自然 (environment) | 91 |
+| 16 社会・共生 (society) | 85 |
+| 17 消費・サービス・お金 (consumers, money) | 84 |
+| 18 行政・手続き (authorities, forms) | 61 |
+| 19 旅行・交通・余暇・文化 (travel, leisure, culture) | 61 |
+| 20 ニュース・統計・変化 (news, statistics) | 84 |
+| 21 汎用語彙 (general vocabulary) | 75 |
+
+#### Updating from an earlier B2 deck
+
+Earlier releases shipped a different B2 word list. Importing this deck over it keeps the review history of the 144 words that both decks teach with the same meaning: those notes are updated in place. The remaining notes of the earlier deck are not removed by the import. To delete them:
+
+1. Import `deutsch_b2_japanisch.apkg` as usual (File → Import, default options).
+2. Open the Browser and search `"note:German B2*" -tag:B2_exam`. The results are exactly the notes that are no longer part of the deck.
+3. Select all results and delete them (Notes → Delete).
 
 ### 不規則動詞 — Unregelmäßige Verben · 348 notes · 696 cards · A1–C2
 
@@ -158,11 +188,14 @@ Full Präteritum conjugation drill: front shows the infinitive with its Japanese
 │   │   ├── fetch_b1.py       # Fetches official B1 word list from DWDS
 │   │   └── media/            # B1 audio files
 │   ├── b2/
-│   │   ├── notes.csv         # B2 card data (normalized + translated, checked in)
+│   │   ├── notes.csv         # B2 card data (checked in)
 │   │   ├── config.json
-│   │   ├── fetch_b2.py       # Fetches the community B2 list → work batches
-│   │   ├── check_batch.py    # Validates a translated work batch
-│   │   ├── merge_b2.py       # Merges batches → notes.csv (drops A1–B1 overlap)
+│   │   ├── categories.json   # Selection spec: exam task types + topic categories
+│   │   ├── select_b2.py      # Candidate lists → deduplicated work batches
+│   │   ├── check_batch.py    # Validates a filled work batch
+│   │   ├── merge_b2.py       # Batches → notes.csv (overlap check, pinned GUIDs)
+│   │   ├── legacy.py         # GUIDs of the earlier B2 deck → legacy_guids.tsv
+│   │   ├── overlap_allowed.tsv  # A1–B1 headwords kept for a distinct meaning
 │   │   └── media/            # B2 audio files
 │   ├── verbs/
 │   │   ├── notes.csv         # Irregular verbs data (A1–C2)
@@ -200,8 +233,8 @@ make verbs  # Build irregular verbs only
 make lid    # Build Leben-in-Deutschland deck only
 make praeteritum  # Build Präteritum drill deck only
 make fetch-b1   # Re-fetch official B1 word list from DWDS → updates notes.csv
-make fetch-b2   # Re-fetch community B2 list → src/b2/work/ batches
-make merge-b2   # Merge translated batches → src/b2/notes.csv
+make select-b2  # B2 candidate lists → src/b2/work/ batches
+make merge-b2   # Merge filled batches → src/b2/notes.csv
 make fetch-lid  # Re-fetch official BAMF question catalog PDF + extract images
 ```
 
@@ -229,12 +262,12 @@ This separation keeps the word source authoritative (Goethe-Institut) while allo
 
 ## 🗾 Regenerating the B2 Deck
 
-`src/b2/notes.csv` is the checked-in result, so a rebuild needs only `make b2`. To regenerate it from the source list:
+`src/b2/notes.csv` is the checked-in result, so a rebuild needs only `make b2`. To regenerate the content (work files live in the gitignored `src/b2/work/`):
 
-1. `make fetch-b2` downloads the list at a pinned commit and splits it into `src/b2/work/input_NN.tsv` (gitignored).
-2. For each batch, write `src/b2/work/batch_NN.jsonl`: normalized lemma, article, plural, Japanese, katakana, example sentences and grammar note, or a drop reason. The format is in `src/b2/check_batch.py`. The current data was drafted by an LLM and then reviewed entry by entry by a second model.
-3. `python src/b2/check_batch.py src/b2/work/batch_*.jsonl` validates the batches.
-4. `make merge-b2 && make b2`
+1. For each category in `src/b2/categories.json`, write `src/b2/work/candidates_NN.jsonl` with ranked candidate entries. The format is in `src/b2/select_b2.py`; `python src/b2/select_b2.py --check <file>` validates it.
+2. `make select-b2` merges duplicates, drops A1–B1 overlap without a reason, keeps priorities 1–2, attaches matching notes of the earlier deck and writes `input_NN.json` batches.
+3. For each batch, write `batch_NN.jsonl` with all card fields (format in `src/b2/check_batch.py`) and validate it with `python src/b2/check_batch.py src/b2/work/batch_*.jsonl`. The current data was drafted by an LLM and reviewed entry by entry by a second model.
+4. `make merge-b2 && make b2`, then `python src/b2/merge_b2.py --prune-media` removes audio no longer referenced.
 
 ## 📱 Importing
 

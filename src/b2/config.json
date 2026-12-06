@@ -4,6 +4,9 @@
   "model_vocab_id": 1607392619,
   "model_phrase_id": 1607392620,
   "name": "ドイツ語 B2 - Deutsch B2 für Japanischsprachige",
-  "description": "ドイツ語B2レベルの語彙・表現（日本語話者向け）音声付き\nDeutsch B2 Wortschatz & Redewendungen für japanische Muttersprachler mit Audio\n\n出典: Goethe-Zertifikat B2 Vocabulary Companion（非公式の学習者リスト）\nhttps://github.com/magdalena-trivina/goethe-zertifikat-b2-wortliste\n\nB1修了者向け。A1〜B1デッキと重複する単語は除外しています。",
-  "output_filename": "deutsch_b2_japanisch.apkg"
+  "description": "telc Deutsch B2・Goethe-Zertifikat B2 対策のドイツ語語彙・表現（日本語話者向け）音声付き\nPrüfungsorientierter B2-Wortschatz für japanische Muttersprachler mit Audio\n\n試験の指示文・論理展開の標識・意見表明・提案・手紙の定型表現と、教育・仕事・住居・健康・メディア・技術・環境などの一般的なテーマを収録。語彙の選定は telc Deutsch B2（主）と Goethe-Zertifikat B2（補助）の公開模擬試験の出題形式を参考にしています。例文はすべてオリジナルです。\n\nB1修了者向け。A1〜B1デッキの語は、新しい意味を学ぶ場合を除き重複させていません。",
+  "output_filename": "deutsch_b2_japanisch.apkg",
+  "extra_tags": [
+    "B2_exam"
+  ]
 }
